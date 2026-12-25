@@ -11,6 +11,7 @@ use regex::bytes::Regex;
 use tui_input::backend::crossterm::EventHandler;
 use tui_input::{Input, InputRequest};
 
+use crate::editor::Editor;
 use crate::format::{CSV, Format};
 use crate::keys::{self, Section};
 use crate::query::Query;
@@ -25,6 +26,7 @@ pub enum Mode {
     Insert(Input),
     Command(Input),
     Search(Input),
+    Sql,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq)]
@@ -77,6 +79,8 @@ pub struct App {
     pub message: Option<String>,
     pub page: usize,
     pub should_quit: bool,
+    /// Kept while the file is open, so a query can be refined after viewing its result.
+    pub editor: Editor,
     anchor: Pos,
     count: Option<usize>,
     /// A prefix key waiting for the key that completes it: `g`, `]` or `[`.
@@ -112,6 +116,7 @@ impl App {
             message: None,
             page: 1,
             should_quit: false,
+            editor: Editor::default(),
             anchor: start,
             count: None,
             pending: None,
@@ -145,6 +150,9 @@ impl App {
         let query = self.query.take_if(|query| query.is_finished())?;
         match query.finish() {
             Ok(source) => {
+                if let Mode::Sql = self.mode {
+                    self.mode = Mode::Normal;
+                }
                 let mut result = App::new(Table::new(source), None, true, None);
                 result.take_clipboard(self);
                 Some(result)
@@ -188,6 +196,7 @@ impl App {
                 match self.mode {
                     Mode::Insert(_) => self.insert_key(event, key),
                     Mode::Command(_) | Mode::Search(_) => self.prompt_key(event, key),
+                    Mode::Sql => self.editor_key(event, key),
                     Mode::Normal | Mode::Select => self.normal_key(key),
                 }
             }
@@ -197,6 +206,7 @@ impl App {
                         input.handle(InputRequest::InsertChar(c));
                     }
                 }
+                Mode::Sql => self.editor.paste(text),
                 Mode::Normal | Mode::Select => {
                     self.message = None;
                     self.search = None;
@@ -271,9 +281,7 @@ impl App {
             }
             KeyCode::Esc => {
                 self.mode = Mode::Normal;
-                if self.query.take().is_some() {
-                    self.message = Some("Query cancelled".into());
-                }
+                self.cancel_query();
             }
             KeyCode::Char('x') => self.select_lines(Kind::Rows, count),
             KeyCode::Char('X') => self.select_lines(Kind::Cols, count),
@@ -345,7 +353,7 @@ impl App {
                 let result = match std::mem::replace(&mut self.mode, Mode::Normal) {
                     Mode::Search(input) => self.set_pattern(input.value()),
                     Mode::Command(input) => self.run_command(input.value().trim()),
-                    Mode::Normal | Mode::Select | Mode::Insert(_) => Ok(()),
+                    Mode::Normal | Mode::Select | Mode::Insert(_) | Mode::Sql => Ok(()),
                 };
                 if let Err(error) = result {
                     self.message = Some(format!("{error:#}"));
@@ -421,6 +429,7 @@ impl App {
                 self.save(None, name.ends_with('!'))?;
                 self.should_quit = true;
             }
+            "sql" if arg.trim().is_empty() => self.mode = Mode::Sql,
             "sql" => self.start_query(arg.trim())?,
             "header" => {
                 self.has_header = !self.has_header;
@@ -433,9 +442,34 @@ impl App {
         Ok(())
     }
 
+    fn editor_key(&mut self, event: &Event, key: &KeyEvent) {
+        let ctrl = key.modifiers.contains(KeyModifiers::CONTROL);
+        match key.code {
+            KeyCode::Esc => {
+                if !self.cancel_query() {
+                    self.mode = Mode::Normal;
+                }
+            }
+            KeyCode::Char('r') if ctrl => {
+                if let Err(error) = self.start_query(self.editor.text().trim()) {
+                    self.message = Some(error.to_string());
+                }
+            }
+            _ => self.editor.input(event),
+        }
+    }
+
+    fn cancel_query(&mut self) -> bool {
+        let was_running = self.query.take().is_some();
+        if was_running {
+            self.message = Some("Query cancelled".into());
+        }
+        was_running
+    }
+
     fn start_query(&mut self, sql: &str) -> Result<()> {
         if sql.is_empty() {
-            bail!("Usage: :sql select * from this");
+            bail!("Nothing to run");
         }
         if self.query.is_some() {
             bail!("A query is already running, esc to cancel it");
@@ -932,6 +966,16 @@ pub mod tests {
 
     fn query(app: &mut App, sql: &str) -> Option<App> {
         keys(app, &format!(":sql {sql}<ret>"));
+        query_result(app)
+    }
+
+    fn run_editor(app: &mut App) -> Option<App> {
+        let ctrl_r = KeyEvent::new(KeyCode::Char('r'), KeyModifiers::CONTROL);
+        app.handle(&Event::Key(ctrl_r));
+        query_result(app)
+    }
+
+    fn query_result(app: &mut App) -> Option<App> {
         while app.query.as_ref().is_some_and(|query| !query.is_finished()) {
             std::thread::yield_now();
         }
@@ -952,6 +996,35 @@ pub mod tests {
         assert_eq!(output(&nested.table), "top\n13\n");
         keys(&mut result, ":w<ret>");
         assert!(result.message.unwrap().contains("No file name"));
+    }
+
+    #[test]
+    fn editor_keeps_its_query_while_the_file_is_open() {
+        let mut app = app(ABC);
+        keys(&mut app, ":sql<ret>select sum(a) as n<ret>from this");
+        let sql = "select sum(a) as n\nfrom this";
+        assert_eq!(output(&run_editor(&mut app).unwrap().table), "n\n5\n");
+        assert!(matches!(app.mode, Mode::Normal));
+
+        assert!(query(&mut app, "select 1 as x").is_some());
+        assert_eq!(app.editor.text(), sql);
+
+        keys(&mut app, ":sql<ret>x");
+        assert!(run_editor(&mut app).is_none());
+        assert!(matches!(app.mode, Mode::Sql));
+        assert!(app.message.as_ref().unwrap().contains("thisx"));
+        keys(&mut app, "<esc>");
+        assert!(matches!(app.mode, Mode::Normal));
+        assert_eq!(output(&app.table), ABC);
+    }
+
+    #[test]
+    fn a_finished_query_leaves_a_cell_edit_in_progress() {
+        let mut app = app(ABC);
+        keys(&mut app, ":sql select 1 as x<ret>cnew");
+        assert!(query_result(&mut app).is_some());
+        keys(&mut app, "er<esc>");
+        assert_eq!(output(&app.table), "a,b,c\nnewer,2,3\n4,5,6\n");
     }
 
     #[test]

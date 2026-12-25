@@ -158,7 +158,7 @@ impl View {
         let prompt = match &app.mode {
             Mode::Command(input) => Some((":", input)),
             Mode::Search(input) => Some(("/", input)),
-            Mode::Normal | Mode::Select | Mode::Insert(_) => None,
+            Mode::Normal | Mode::Select | Mode::Insert(_) | Mode::Sql => None,
         };
         if let Some((symbol, input)) = prompt {
             buffer.set_string(0, prompt_y as u16, symbol, Style::new());
@@ -182,6 +182,9 @@ impl View {
         if let Some(caret) = caret {
             frame.set_cursor_position(caret);
         }
+        if let Mode::Sql = app.mode {
+            app.editor.draw(frame, above_status);
+        }
     }
 }
 
@@ -192,6 +195,7 @@ fn status(app: &App) -> String {
         Mode::Insert(_) => "INS",
         Mode::Command(_) => "CMD",
         Mode::Search(_) => "FND",
+        Mode::Sql => "SQL",
     };
     let name = match &app.path {
         Some(path) => path.file_name().unwrap_or_default().to_string_lossy(),

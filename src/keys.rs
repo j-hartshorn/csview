@@ -33,7 +33,7 @@ pub const COMMANDS: Section = Section {
         (":wq", "save and close"),
         (":123", "go to row 123"),
         (":header", "toggle header row"),
-        (":sql select", "query, table is `this`"),
+        (":sql [query]", "editor, or run directly"),
     ],
 };
 

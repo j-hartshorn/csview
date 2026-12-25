@@ -15,6 +15,7 @@ csview --help   # flags and the full key map
 - `format.rs` handles delimiters and quoting. The delimiter is detected from the first rows unless `-d` is given.
 - `search.rs` runs regex searches in short slices between redraws, spread across threads.
 - `query.rs` runs DuckDB on its own thread. The result is written to a temporary CSV and opened like any other file.
+- `editor.rs` is the SQL editor, highlighted with tree-sitter.
 - `app.rs` is the modal key handling, `ui.rs` the drawing.
 
 Saving writes a temporary file and renames it over the original. Fields you didn't edit keep their exact original bytes, including quoting and line endings.
@@ -24,6 +25,8 @@ Saving writes a temporary file and renames it over the original. Fields you didn
 ```
 :sql select city, count(*) as n from this group by city order by n desc
 ```
+
+`:sql` on its own opens an editor for longer queries: ctrl-r runs, esc closes. It keeps its text while the file is open.
 
 The open table is available as `this`, including unsaved edits. The result opens as its own table: `:w path` saves it, `:q` goes back. Without a header, columns are named `column0`, `column1` and so on.
 
