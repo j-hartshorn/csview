@@ -86,11 +86,13 @@ pub const ALL: &[Section] = &[
 ];
 
 pub fn help_text() -> String {
-    let mut text = String::from("Keys (^ is ctrl, press ? in csview to see these):\n");
+    use std::fmt::Write;
+    let mut text = String::with_capacity(1024);
+    text.push_str("Keys (^ is ctrl, press ? in csview to see these):\n");
     for section in ALL {
-        text += &format!("\n  {}\n", section.title);
+        let _ = write!(text, "\n  {}\n", section.title);
         for (keys, action) in section.keys {
-            text += &format!("    {keys:<12}{action}\n");
+            let _ = writeln!(text, "    {keys:<12}{action}");
         }
     }
     text

@@ -15,3 +15,7 @@ regex = "1.13.2"
 tempfile = "3.27.0"
 tui-input = "0.15.6"
 unicode-width = "0.2.3"
+
+[profile.release.package.csview]
+codegen-units = 1
+strip = "symbols"

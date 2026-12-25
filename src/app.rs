@@ -1,20 +1,22 @@
+use std::borrow::Cow;
 use std::fs::{self, Permissions};
 use std::io::{BufWriter, Write};
 use std::os::unix::fs::PermissionsExt;
 use std::path::{Path, PathBuf};
+use std::sync::OnceLock;
 use std::time::SystemTime;
 
 use anyhow::{Context, Result, bail};
 use arboard::Clipboard;
 use ratatui::crossterm::event::{Event, KeyCode, KeyEvent, KeyEventKind, KeyModifiers};
-use regex::bytes::Regex;
+use tempfile::TempDir;
 use tui_input::backend::crossterm::EventHandler;
 use tui_input::{Input, InputRequest};
 
 use crate::format::{CSV, Format};
 use crate::keys::{self, Section};
 use crate::query::Query;
-use crate::search::{self, Progress, Scope, Search};
+use crate::search::{self, Pattern, Progress, Scope, Search};
 use crate::table::Table;
 
 const MAX_COPY_CELLS: usize = 5_000_000;
@@ -66,6 +68,12 @@ struct Register {
     text: String,
 }
 
+enum ClipboardSlot {
+    Uninit,
+    Ready(Clipboard),
+    Disabled,
+}
+
 pub struct App {
     pub table: Table,
     /// `None` for query results, which have no file until saved.
@@ -83,10 +91,12 @@ pub struct App {
     pending: Option<char>,
     show_keys: bool,
     register: Option<Register>,
-    clipboard: Option<Clipboard>,
+    clipboard: ClipboardSlot,
     modified_at: Option<SystemTime>,
+    /// Declared before `query_file` so running queries are interrupted before temp dirs drop.
     query: Option<Query>,
-    pattern: Option<Regex>,
+    query_file: Option<(TempDir, PathBuf)>,
+    pattern: Option<Pattern>,
     search: Option<Search>,
 }
 
@@ -117,10 +127,35 @@ impl App {
             pending: None,
             show_keys: false,
             register: None,
-            clipboard,
+            clipboard: match clipboard {
+                Some(c) => ClipboardSlot::Ready(c),
+                None => ClipboardSlot::Disabled,
+            },
             query: None,
+            query_file: None,
             pattern: None,
             search: None,
+        }
+    }
+
+    /// Defers system clipboard initialization until the first copy or paste.
+    pub fn with_lazy_clipboard(mut self) -> Self {
+        if matches!(self.clipboard, ClipboardSlot::Disabled) {
+            self.clipboard = ClipboardSlot::Uninit;
+        }
+        self
+    }
+
+    fn clipboard_mut(&mut self) -> Option<&mut Clipboard> {
+        if matches!(self.clipboard, ClipboardSlot::Uninit) {
+            self.clipboard = match Clipboard::new() {
+                Ok(c) => ClipboardSlot::Ready(c),
+                Err(_) => ClipboardSlot::Disabled,
+            };
+        }
+        match &mut self.clipboard {
+            ClipboardSlot::Ready(c) => Some(c),
+            ClipboardSlot::Uninit | ClipboardSlot::Disabled => None,
         }
     }
 
@@ -143,9 +178,10 @@ impl App {
     /// Returns a finished query's result as a new app, or reports its error.
     pub fn take_query_result(&mut self) -> Option<App> {
         let query = self.query.take_if(|query| query.is_finished())?;
-        match query.finish() {
-            Ok(source) => {
-                let mut result = App::new(Table::new(source), None, true, None);
+        match query.finish_with_file() {
+            Ok(output) => {
+                let mut result = App::new(Table::new(output.source), None, true, None);
+                result.query_file = output.backing;
                 result.take_clipboard(self);
                 Some(result)
             }
@@ -159,7 +195,7 @@ impl App {
 
     pub fn take_clipboard(&mut self, from: &mut App) {
         self.register = from.register.take();
-        self.clipboard = from.clipboard.take();
+        self.clipboard = std::mem::replace(&mut from.clipboard, ClipboardSlot::Disabled);
     }
 
     pub fn selection(&self) -> Rect {
@@ -193,7 +229,7 @@ impl App {
             }
             Event::Paste(text) => match &mut self.mode {
                 Mode::Insert(input) | Mode::Command(input) | Mode::Search(input) => {
-                    for c in text.replace("\r\n", "\n").replace('\r', "\n").chars() {
+                    for c in normalize_newlines(text).chars() {
                         input.handle(InputRequest::InsertChar(c));
                     }
                 }
@@ -366,6 +402,8 @@ impl App {
     }
 
     fn go_to_blank(&mut self, blank: bool, direction: KeyCode) {
+        static BLANK_RE: OnceLock<Pattern> = OnceLock::new();
+        static FILLED_RE: OnceLock<Pattern> = OnceLock::new();
         let (scope, forward) = match direction {
             KeyCode::Char('h') | KeyCode::Left => (Scope::Row, false),
             KeyCode::Char('l') | KeyCode::Right => (Scope::Row, true),
@@ -373,9 +411,12 @@ impl App {
             KeyCode::Char('j') | KeyCode::Down => (Scope::Col, true),
             _ => return,
         };
-        let pattern = if blank { r"^\s*$" } else { r"\S" };
-        let regex = Regex::new(pattern).expect("pattern is valid");
-        self.search = Some(Search::new(regex, forward, self.cursor).within(scope));
+        let pattern = if blank {
+            BLANK_RE.get_or_init(|| search::compile(r"^\s*$").expect("pattern is valid"))
+        } else {
+            FILLED_RE.get_or_init(|| search::compile(r"\S").expect("pattern is valid"))
+        };
+        self.search = Some(Search::new(pattern.clone(), forward, self.cursor).within(scope));
     }
 
     fn start_search(&mut self, forward: bool) {
@@ -440,9 +481,13 @@ impl App {
         if self.query.is_some() {
             bail!("A query is already running, esc to cancel it");
         }
-        let is_current =
-            |path: &&Path| !self.table.is_modified() && modified_at(path) == self.modified_at;
-        let file = self.path.as_deref().filter(is_current);
+        let file = if self.table.is_modified() {
+            None
+        } else if let Some(path) = self.path.as_deref() {
+            (modified_at(path) == self.modified_at).then_some(path)
+        } else {
+            self.query_file.as_ref().map(|(_, path)| path.as_path())
+        };
         self.query = Some(Query::start(&self.table, file, self.has_header, sql)?);
         Ok(())
     }
@@ -547,7 +592,8 @@ impl App {
     fn finish_insert(&mut self) {
         if let Mode::Insert(input) = std::mem::replace(&mut self.mode, Mode::Normal) {
             let Pos { row, col } = self.cursor;
-            if input.value() != self.table.text(row, col) {
+            let col_id = self.table.cols()[col];
+            if self.table.row(row).text(col_id).as_ref() != input.value() {
                 self.table.set(row, col, input.value().to_string());
             }
         }
@@ -593,21 +639,21 @@ impl App {
             bail!("Selection is too large to copy ({} cells)", rect.cells());
         }
         let cols = &self.table.cols()[rect.from.col..=rect.to.col];
-        let mut data = Vec::new();
-        for row in rect.from.row..=rect.to.row {
-            let row = self.table.row(row);
-            data.push(
-                cols.iter()
-                    .map(|&col| row.text(col).into_owned())
-                    .collect::<Vec<_>>(),
-            );
+        let row_count = rect.to.row - rect.from.row + 1;
+        let mut data = Vec::with_capacity(row_count);
+        for row in self.table.rows_in(rect.from.row..rect.to.row + 1) {
+            let mut cells = Vec::with_capacity(cols.len());
+            for &col in cols {
+                cells.push(row.text(col).into_owned());
+            }
+            data.push(cells);
         }
         let text = match data.as_slice() {
             [row] if row.len() == 1 => row[0].clone(),
             _ => to_csv(&data)?,
         };
         let message = format!("Copied {} × {}", data.len(), cols.len());
-        self.message = Some(match self.clipboard.as_mut().map(|c| c.set_text(&text)) {
+        self.message = Some(match self.clipboard_mut().map(|c| c.set_text(&text)) {
             Some(Err(error)) => format!("{message} (not to the system clipboard: {error})"),
             _ => message,
         });
@@ -653,7 +699,7 @@ impl App {
     }
 
     fn paste_clipboard(&mut self, after: bool) {
-        let clipboard = self.clipboard.as_mut().and_then(|c| c.get_text().ok());
+        let clipboard = self.clipboard_mut().and_then(|c| c.get_text().ok());
         let register = match (clipboard, self.register.take()) {
             (Some(text), Some(own)) if text == own.text => own,
             (Some(text), _) => external_register(&text),
@@ -709,16 +755,65 @@ impl App {
 }
 
 fn to_csv(data: &[Vec<String>]) -> Result<String> {
-    let mut lines = Vec::with_capacity(data.len());
-    for row in data {
-        let fields: Result<Vec<_>> = row.iter().map(|value| CSV.encode(value)).collect();
-        lines.push(fields?.join(&CSV.delimiter));
+    let est: usize = data
+        .iter()
+        .map(|row| row.iter().map(|s| s.len() + 1).sum::<usize>())
+        .sum();
+    let mut out = String::with_capacity(est);
+    let delim = CSV.delimiter as char;
+    let quote_byte = CSV.quote.unwrap();
+    let quote_char = quote_byte as char;
+    for (r, row) in data.iter().enumerate() {
+        if r > 0 {
+            out.push('\n');
+        }
+        for (c, value) in row.iter().enumerate() {
+            if c > 0 {
+                out.push(delim);
+            }
+            let needs_quote = value
+                .bytes()
+                .any(|b| b == CSV.delimiter || b == b'\n' || b == b'\r' || b == quote_byte);
+            if !needs_quote {
+                out.push_str(value);
+            } else {
+                out.push(quote_char);
+                let mut rest = value.as_str();
+                while let Some(i) = rest.find(quote_char) {
+                    out.push_str(&rest[..i]);
+                    out.push(quote_char);
+                    out.push(quote_char);
+                    rest = &rest[i + 1..];
+                }
+                out.push_str(rest);
+                out.push(quote_char);
+            }
+        }
     }
-    Ok(String::from_utf8(lines.join(&b'\n'))?)
+    Ok(out)
+}
+
+fn normalize_newlines(text: &str) -> Cow<'_, str> {
+    if !text.contains('\r') {
+        return Cow::Borrowed(text);
+    }
+    let mut out = String::with_capacity(text.len());
+    let mut chars = text.chars().peekable();
+    while let Some(c) = chars.next() {
+        if c == '\r' {
+            if chars.peek() == Some(&'\n') {
+                chars.next();
+            }
+            out.push('\n');
+        } else {
+            out.push(c);
+        }
+    }
+    Cow::Owned(out)
 }
 
 fn external_register(text: &str) -> Register {
-    let text = text.replace("\r\n", "\n").replace('\r', "\n");
+    let text = normalize_newlines(text).into_owned();
     let delimiter = Format::sniff_delimiter(text.as_bytes(), CSV.quote);
     let data = Format { delimiter, ..CSV }.parse(&text);
     Register {
@@ -999,6 +1094,25 @@ pub mod tests {
         keys(&mut app, "<esc>");
         assert!(!app.is_querying());
         assert!(query(&mut app, "select 1 as x").is_some());
+    }
+
+    #[test]
+    fn queries_snapshot_when_file_changed_externally() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("ext.csv");
+        fs::write(&path, "n\n1\n2\n").unwrap();
+        let source = Source::open(&path, None, CSV.quote).unwrap();
+        source.wait_until_indexed();
+        let mut app = App::new(Table::new(source), Some(path.clone()), true, None);
+
+        // Simulate an external atomic replacement (rename) so the original mmapped inode
+        // still holds 1+2=3 while the path on disk now holds 99.
+        let replacement = dir.path().join("ext.csv.new");
+        fs::write(&replacement, "n\n99\n").unwrap();
+        fs::rename(&replacement, &path).unwrap();
+        app.modified_at = None;
+        let result = query(&mut app, "select sum(n) as total from this").unwrap();
+        assert_eq!(output(&result.table), "total\n3\n");
     }
 
     #[test]
