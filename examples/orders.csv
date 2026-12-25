@@ -1,0 +1,2194 @@
+order_id,date,customer,city,country,item,quantity,unit_price,status,notes
+00001,2026-01-01,Niamh O'Brien,Zürich,CH,Desk lamp,1,42.50,shipped,"Gift, please wrap"
+00002,2026-01-01,Ada Lovelace,London,UK,"27"" monitor",9,289.99,shipped,
+00003,2026-01-01,Niamh O'Brien,London,UK,"Notebook, A5",2,6.75,shipped,
+00004,2026-01-01,Ada Lovelace,東京,JP,"Notebook, A5",2,6.75,shipped,"Ring bell twice
+then call"
+00005,2026-01-01,Ada Lovelace,Dublin,IE,Mechanical keyboard,7,129.00,shipped,
+00006,2026-01-02,Alan Turing,London,UK,Mechanical keyboard,5,129.00,returned,
+00007,2026-01-02,José Álvarez,東京,JP,Espresso machine,9,349.00,shipped,
+00008,2026-01-02,Zoë Müller,東京,JP,Mechanical keyboard,6,129.00,shipped,"Gift, please wrap"
+00009,2026-01-02,Ada Lovelace,Dublin,IE,Espresso machine,4,349.00,returned,"Ring bell twice
+then call"
+00010,2026-01-02,山田 太郎,東京,JP,"Notebook, A5",8,6.75,returned,
+00011,2026-01-02,Alan Turing,Zürich,CH,Desk lamp,4,42.50,shipped,"Customer said ""leave with neighbour"""
+00012,2026-01-03,Katherine Johnson,Zürich,CH,Mechanical keyboard,6,129.00,returned,
+00013,2026-01-03,Grace Hopper,東京,JP,Espresso machine,9,349.00,returned,
+00014,2026-01-03,Katherine Johnson,Zürich,CH,Desk lamp,7,42.50,shipped,"Ring bell twice
+then call"
+00015,2026-01-03,山田 太郎,London,UK,Mechanical keyboard,6,129.00,pending,"Customer said ""leave with neighbour"""
+00016,2026-01-03,Katherine Johnson,Madrid,ES,Mechanical keyboard,2,129.00,shipped,
+00017,2026-01-03,Grace Hopper,Madrid,ES,"USB-C cable, 2m",1,11.20,pending,"Ring bell twice
+then call"
+00018,2026-01-04,Katherine Johnson,東京,JP,"USB-C cable, 2m",5,11.20,returned,"Ring bell twice
+then call"
+00019,2026-01-04,Katherine Johnson,Zürich,CH,Espresso machine,6,349.00,shipped,"Customer said ""leave with neighbour"""
+00020,2026-01-04,Ada Lovelace,London,UK,"Notebook, A5",4,6.75,pending,
+00021,2026-01-04,Niamh O'Brien,Dublin,IE,Desk lamp,7,42.50,returned,
+00022,2026-01-04,Niamh O'Brien,New York,US,"Notebook, A5",9,6.75,pending,
+00023,2026-01-05,José Álvarez,Madrid,ES,Mechanical keyboard,7,129.00,pending,"Ring bell twice
+then call"
+00024,2026-01-05,Alan Turing,Madrid,ES,Desk lamp,2,42.50,shipped,
+00025,2026-01-05,Zoë Müller,New York,US,"USB-C cable, 2m",1,11.20,returned,"Customer said ""leave with neighbour"""
+00026,2026-01-05,José Álvarez,New York,US,"27"" monitor",1,289.99,shipped,
+00027,2026-01-05,山田 太郎,東京,JP,"27"" monitor",3,289.99,shipped,
+00028,2026-01-05,Niamh O'Brien,Dublin,IE,Mechanical keyboard,7,129.00,returned,
+00029,2026-01-06,Niamh O'Brien,London,UK,"Notebook, A5",1,6.75,shipped,
+00030,2026-01-06,Alan Turing,New York,US,"Notebook, A5",2,6.75,pending,"Customer said ""leave with neighbour"""
+00031,2026-01-06,Ada Lovelace,London,UK,Espresso machine,3,349.00,shipped,
+00032,2026-01-06,Grace Hopper,東京,JP,Espresso machine,4,349.00,returned,
+00033,2026-01-06,山田 太郎,Dublin,IE,"27"" monitor",6,289.99,returned,
+00034,2026-01-06,Katherine Johnson,London,UK,"Notebook, A5",8,6.75,returned,
+00035,2026-01-07,Grace Hopper,London,UK,Desk lamp,6,42.50,pending,
+00036,2026-01-07,Ada Lovelace,Dublin,IE,Desk lamp,4,42.50,pending,
+00037,2026-01-07,Ada Lovelace,Dublin,IE,Mechanical keyboard,9,129.00,pending,"Ring bell twice
+then call"
+00038,2026-01-07,José Álvarez,London,UK,"USB-C cable, 2m",9,11.20,pending,
+00039,2026-01-07,山田 太郎,Zürich,CH,Desk lamp,4,42.50,shipped,
+00040,2026-01-08,Zoë Müller,Madrid,ES,"USB-C cable, 2m",4,11.20,returned,
+00041,2026-01-08,Ada Lovelace,Dublin,IE,Espresso machine,5,349.00,returned,
+00042,2026-01-08,山田 太郎,New York,US,"USB-C cable, 2m",8,11.20,pending,
+00043,2026-01-08,Grace Hopper,London,UK,Desk lamp,4,42.50,returned,
+00044,2026-01-08,Katherine Johnson,Zürich,CH,Desk lamp,1,42.50,returned,"Ring bell twice
+then call"
+00045,2026-01-08,Grace Hopper,Zürich,CH,"USB-C cable, 2m",2,11.20,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00046,2026-01-09,Alan Turing,New York,US,"Notebook, A5",7,6.75,pending,
+00047,2026-01-09,Katherine Johnson,Dublin,IE,"Notebook, A5",7,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00048,2026-01-09,Alan Turing,New York,US,Desk lamp,1,42.50,shipped,"Customer said ""leave with neighbour"""
+00049,2026-01-09,Alan Turing,Madrid,ES,"USB-C cable, 2m",8,11.20,pending,
+00050,2026-01-09,Alan Turing,東京,JP,Mechanical keyboard,1,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00051,2026-01-09,Alan Turing,Dublin,IE,Espresso machine,7,349.00,shipped,
+00052,2026-01-10,Zoë Müller,London,UK,"27"" monitor",5,289.99,shipped,"Customer said ""leave with neighbour"""
+00053,2026-01-10,Niamh O'Brien,Zürich,CH,"27"" monitor",3,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00054,2026-01-10,Niamh O'Brien,Zürich,CH,"Notebook, A5",9,6.75,shipped,"Gift, please wrap"
+00055,2026-01-10,Ada Lovelace,New York,US,Mechanical keyboard,8,129.00,shipped,"Customer said ""leave with neighbour"""
+00056,2026-01-10,Alan Turing,London,UK,Desk lamp,3,42.50,returned,"Customer said ""leave with neighbour"""
+00057,2026-01-10,Ada Lovelace,Dublin,IE,Espresso machine,6,349.00,returned,
+00058,2026-01-11,Zoë Müller,東京,JP,Espresso machine,4,349.00,pending,
+00059,2026-01-11,Katherine Johnson,London,UK,Mechanical keyboard,9,129.00,shipped,
+00060,2026-01-11,Zoë Müller,Madrid,ES,"27"" monitor",5,289.99,returned,"Gift, please wrap"
+00061,2026-01-11,Zoë Müller,東京,JP,"Notebook, A5",9,6.75,pending,"Gift, please wrap"
+00062,2026-01-11,Alan Turing,New York,US,"Notebook, A5",7,6.75,shipped,
+00063,2026-01-12,Grace Hopper,Madrid,ES,"27"" monitor",4,289.99,returned,
+00064,2026-01-12,José Álvarez,New York,US,"USB-C cable, 2m",2,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00065,2026-01-12,山田 太郎,Dublin,IE,"USB-C cable, 2m",3,11.20,pending,
+00066,2026-01-12,Grace Hopper,Madrid,ES,Desk lamp,7,42.50,returned,
+00067,2026-01-12,Alan Turing,Dublin,IE,Desk lamp,7,42.50,returned,
+00068,2026-01-12,山田 太郎,Madrid,ES,Desk lamp,6,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00069,2026-01-13,山田 太郎,Zürich,CH,Espresso machine,9,349.00,returned,
+00070,2026-01-13,Niamh O'Brien,Dublin,IE,Espresso machine,6,349.00,pending,"Gift, please wrap"
+00071,2026-01-13,Zoë Müller,London,UK,Espresso machine,2,349.00,shipped,
+00072,2026-01-13,Alan Turing,Zürich,CH,Espresso machine,5,349.00,shipped,
+00073,2026-01-13,Niamh O'Brien,Dublin,IE,"27"" monitor",3,289.99,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00074,2026-01-13,José Álvarez,Zürich,CH,Espresso machine,1,349.00,shipped,
+00075,2026-01-14,Ada Lovelace,London,UK,"27"" monitor",2,289.99,pending,
+00076,2026-01-14,Grace Hopper,東京,JP,Desk lamp,5,42.50,shipped,
+00077,2026-01-14,Niamh O'Brien,London,UK,"27"" monitor",5,289.99,shipped,
+00078,2026-01-14,Zoë Müller,東京,JP,"USB-C cable, 2m",2,11.20,shipped,
+00079,2026-01-14,Zoë Müller,London,UK,Desk lamp,5,42.50,pending,"Gift, please wrap"
+00080,2026-01-15,Katherine Johnson,New York,US,"27"" monitor",9,289.99,shipped,
+00081,2026-01-15,José Álvarez,Zürich,CH,Espresso machine,1,349.00,shipped,
+00082,2026-01-15,Zoë Müller,Dublin,IE,Mechanical keyboard,9,129.00,returned,
+00083,2026-01-15,Niamh O'Brien,Madrid,ES,Espresso machine,8,349.00,returned,"Gift, please wrap"
+00084,2026-01-15,Zoë Müller,Zürich,CH,"USB-C cable, 2m",4,11.20,pending,
+00085,2026-01-15,Alan Turing,Dublin,IE,"USB-C cable, 2m",7,11.20,pending,
+00086,2026-01-16,Grace Hopper,New York,US,Espresso machine,5,349.00,returned,
+00087,2026-01-16,Niamh O'Brien,London,UK,Espresso machine,9,349.00,pending,"Customer said ""leave with neighbour"""
+00088,2026-01-16,José Álvarez,New York,US,"USB-C cable, 2m",1,11.20,returned,
+00089,2026-01-16,Katherine Johnson,New York,US,"27"" monitor",1,289.99,pending,
+00090,2026-01-16,山田 太郎,Zürich,CH,Mechanical keyboard,4,129.00,shipped,
+00091,2026-01-16,Alan Turing,New York,US,"27"" monitor",1,289.99,pending,
+00092,2026-01-17,José Álvarez,London,UK,"Notebook, A5",9,6.75,shipped,
+00093,2026-01-17,Grace Hopper,東京,JP,Espresso machine,5,349.00,shipped,
+00094,2026-01-17,Ada Lovelace,Madrid,ES,Mechanical keyboard,7,129.00,shipped,
+00095,2026-01-17,Zoë Müller,Zürich,CH,"USB-C cable, 2m",2,11.20,shipped,"Ring bell twice
+then call"
+00096,2026-01-17,Niamh O'Brien,Dublin,IE,Mechanical keyboard,6,129.00,returned,
+00097,2026-01-17,Alan Turing,Zürich,CH,"USB-C cable, 2m",1,11.20,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00098,2026-01-18,Alan Turing,Dublin,IE,Mechanical keyboard,9,129.00,shipped,"Ring bell twice
+then call"
+00099,2026-01-18,Zoë Müller,東京,JP,"USB-C cable, 2m",2,11.20,shipped,
+00100,2026-01-18,山田 太郎,New York,US,"USB-C cable, 2m",2,11.20,returned,
+00101,2026-01-18,Ada Lovelace,東京,JP,Espresso machine,9,349.00,shipped,
+00102,2026-01-18,Katherine Johnson,Zürich,CH,Espresso machine,2,349.00,shipped,"Ring bell twice
+then call"
+00103,2026-01-19,Katherine Johnson,東京,JP,Espresso machine,5,349.00,shipped,
+00104,2026-01-19,Zoë Müller,New York,US,"USB-C cable, 2m",4,11.20,returned,
+00105,2026-01-19,Katherine Johnson,Madrid,ES,Espresso machine,5,349.00,shipped,"Customer said ""leave with neighbour"""
+00106,2026-01-19,Zoë Müller,Dublin,IE,"USB-C cable, 2m",2,11.20,shipped,
+00107,2026-01-19,José Álvarez,Zürich,CH,"USB-C cable, 2m",3,11.20,shipped,
+00108,2026-01-19,José Álvarez,London,UK,"Notebook, A5",2,6.75,shipped,"Ring bell twice
+then call"
+00109,2026-01-20,José Álvarez,Madrid,ES,"27"" monitor",8,289.99,returned,
+00110,2026-01-20,Zoë Müller,London,UK,Mechanical keyboard,5,129.00,shipped,
+00111,2026-01-20,Katherine Johnson,London,UK,"27"" monitor",2,289.99,returned,
+00112,2026-01-20,Zoë Müller,Madrid,ES,Desk lamp,2,42.50,shipped,
+00113,2026-01-20,José Álvarez,Dublin,IE,Mechanical keyboard,6,129.00,shipped,"Customer said ""leave with neighbour"""
+00114,2026-01-20,José Álvarez,Dublin,IE,Mechanical keyboard,2,129.00,pending,
+00115,2026-01-21,Niamh O'Brien,Madrid,ES,"Notebook, A5",1,6.75,shipped,
+00116,2026-01-21,Katherine Johnson,Madrid,ES,"USB-C cable, 2m",7,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00117,2026-01-21,山田 太郎,New York,US,"Notebook, A5",7,6.75,pending,
+00118,2026-01-21,山田 太郎,Zürich,CH,Espresso machine,6,349.00,returned,
+00119,2026-01-21,Ada Lovelace,New York,US,"USB-C cable, 2m",5,11.20,pending,
+00120,2026-01-22,Niamh O'Brien,London,UK,"Notebook, A5",2,6.75,pending,
+00121,2026-01-22,José Álvarez,Zürich,CH,Espresso machine,2,349.00,shipped,"Ring bell twice
+then call"
+00122,2026-01-22,Alan Turing,Zürich,CH,"USB-C cable, 2m",4,11.20,pending,
+00123,2026-01-22,Zoë Müller,東京,JP,"27"" monitor",6,289.99,returned,
+00124,2026-01-22,Zoë Müller,Dublin,IE,"Notebook, A5",2,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00125,2026-01-22,Alan Turing,Madrid,ES,"Notebook, A5",5,6.75,returned,
+00126,2026-01-23,Alan Turing,東京,JP,Desk lamp,8,42.50,returned,
+00127,2026-01-23,José Álvarez,Zürich,CH,"27"" monitor",5,289.99,returned,"Ring bell twice
+then call"
+00128,2026-01-23,Katherine Johnson,New York,US,"27"" monitor",9,289.99,returned,
+00129,2026-01-23,Alan Turing,New York,US,"USB-C cable, 2m",2,11.20,shipped,"Gift, please wrap"
+00130,2026-01-23,Zoë Müller,Madrid,ES,Mechanical keyboard,8,129.00,pending,
+00131,2026-01-23,Zoë Müller,Madrid,ES,Desk lamp,4,42.50,shipped,
+00132,2026-01-24,Grace Hopper,Zürich,CH,Mechanical keyboard,6,129.00,shipped,
+00133,2026-01-24,Zoë Müller,Zürich,CH,Mechanical keyboard,1,129.00,returned,
+00134,2026-01-24,Zoë Müller,Madrid,ES,"USB-C cable, 2m",7,11.20,pending,
+00135,2026-01-24,José Álvarez,London,UK,"Notebook, A5",6,6.75,shipped,"Ring bell twice
+then call"
+00136,2026-01-24,Zoë Müller,東京,JP,Mechanical keyboard,2,129.00,pending,
+00137,2026-01-24,Katherine Johnson,Madrid,ES,"Notebook, A5",7,6.75,pending,
+00138,2026-01-25,Niamh O'Brien,New York,US,Espresso machine,8,349.00,returned,
+00139,2026-01-25,Katherine Johnson,London,UK,"Notebook, A5",8,6.75,shipped,
+00140,2026-01-25,Alan Turing,New York,US,Desk lamp,9,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00141,2026-01-25,Katherine Johnson,Dublin,IE,"USB-C cable, 2m",2,11.20,shipped,
+00142,2026-01-25,Ada Lovelace,New York,US,Desk lamp,5,42.50,shipped,"Ring bell twice
+then call"
+00143,2026-01-26,Niamh O'Brien,Zürich,CH,Mechanical keyboard,2,129.00,shipped,
+00144,2026-01-26,Zoë Müller,Zürich,CH,Mechanical keyboard,7,129.00,pending,
+00145,2026-01-26,Ada Lovelace,東京,JP,Espresso machine,9,349.00,pending,
+00146,2026-01-26,Zoë Müller,Zürich,CH,"27"" monitor",8,289.99,shipped,"Gift, please wrap"
+00147,2026-01-26,Niamh O'Brien,New York,US,Espresso machine,5,349.00,shipped,
+00148,2026-01-26,Niamh O'Brien,New York,US,"Notebook, A5",2,6.75,pending,
+00149,2026-01-27,山田 太郎,Dublin,IE,"Notebook, A5",4,6.75,returned,
+00150,2026-01-27,Niamh O'Brien,Dublin,IE,"27"" monitor",6,289.99,returned,
+00151,2026-01-27,Grace Hopper,London,UK,"27"" monitor",4,289.99,returned,
+00152,2026-01-27,Zoë Müller,Zürich,CH,Desk lamp,8,42.50,shipped,
+00153,2026-01-27,Katherine Johnson,Zürich,CH,Espresso machine,3,349.00,shipped,
+00154,2026-01-27,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",3,11.20,returned,
+00155,2026-01-28,Alan Turing,New York,US,Espresso machine,7,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00156,2026-01-28,Niamh O'Brien,London,UK,Desk lamp,8,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00157,2026-01-28,Alan Turing,London,UK,Espresso machine,6,349.00,shipped,
+00158,2026-01-28,Katherine Johnson,Dublin,IE,Mechanical keyboard,1,129.00,pending,"Ring bell twice
+then call"
+00159,2026-01-28,山田 太郎,Dublin,IE,"Notebook, A5",6,6.75,returned,
+00160,2026-01-29,Grace Hopper,London,UK,Espresso machine,5,349.00,shipped,
+00161,2026-01-29,Zoë Müller,Madrid,ES,Espresso machine,7,349.00,pending,
+00162,2026-01-29,Ada Lovelace,Madrid,ES,Espresso machine,8,349.00,shipped,
+00163,2026-01-29,Zoë Müller,東京,JP,"Notebook, A5",6,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00164,2026-01-29,Niamh O'Brien,Madrid,ES,Espresso machine,4,349.00,returned,
+00165,2026-01-29,Katherine Johnson,Madrid,ES,Espresso machine,2,349.00,shipped,
+00166,2026-01-30,Grace Hopper,New York,US,"USB-C cable, 2m",6,11.20,pending,
+00167,2026-01-30,Ada Lovelace,Zürich,CH,Mechanical keyboard,5,129.00,pending,
+00168,2026-01-30,Grace Hopper,Zürich,CH,Espresso machine,1,349.00,shipped,
+00169,2026-01-30,Katherine Johnson,Madrid,ES,"USB-C cable, 2m",7,11.20,pending,
+00170,2026-01-30,Katherine Johnson,Madrid,ES,Desk lamp,3,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00171,2026-01-30,Alan Turing,Zürich,CH,"USB-C cable, 2m",4,11.20,pending,
+00172,2026-01-31,Grace Hopper,Madrid,ES,"27"" monitor",9,289.99,shipped,
+00173,2026-01-31,Niamh O'Brien,New York,US,Desk lamp,2,42.50,shipped,
+00174,2026-01-31,山田 太郎,東京,JP,Mechanical keyboard,3,129.00,returned,
+00175,2026-01-31,Grace Hopper,London,UK,"27"" monitor",4,289.99,shipped,
+00176,2026-01-31,Katherine Johnson,Madrid,ES,"USB-C cable, 2m",3,11.20,shipped,
+00177,2026-01-31,Zoë Müller,Madrid,ES,"Notebook, A5",9,6.75,shipped,
+00178,2026-02-01,José Álvarez,Zürich,CH,"27"" monitor",6,289.99,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00179,2026-02-01,Katherine Johnson,Zürich,CH,Desk lamp,4,42.50,shipped,
+00180,2026-02-01,José Álvarez,New York,US,Desk lamp,4,42.50,pending,
+00181,2026-02-01,Zoë Müller,Madrid,ES,"27"" monitor",9,289.99,shipped,"Ring bell twice
+then call"
+00182,2026-02-01,Katherine Johnson,London,UK,"USB-C cable, 2m",1,11.20,shipped,
+00183,2026-02-02,Katherine Johnson,Madrid,ES,Desk lamp,6,42.50,shipped,
+00184,2026-02-02,Ada Lovelace,New York,US,Espresso machine,4,349.00,shipped,
+00185,2026-02-02,Alan Turing,Zürich,CH,Mechanical keyboard,8,129.00,pending,"Ring bell twice
+then call"
+00186,2026-02-02,山田 太郎,London,UK,Espresso machine,4,349.00,shipped,
+00187,2026-02-02,Ada Lovelace,Zürich,CH,Desk lamp,4,42.50,pending,
+00188,2026-02-02,Zoë Müller,東京,JP,"USB-C cable, 2m",1,11.20,pending,
+00189,2026-02-03,Alan Turing,Dublin,IE,"27"" monitor",5,289.99,shipped,
+00190,2026-02-03,Katherine Johnson,London,UK,"Notebook, A5",2,6.75,returned,
+00191,2026-02-03,Alan Turing,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,"Ring bell twice
+then call"
+00192,2026-02-03,José Álvarez,New York,US,"Notebook, A5",7,6.75,pending,"Ring bell twice
+then call"
+00193,2026-02-03,Ada Lovelace,Zürich,CH,"Notebook, A5",5,6.75,pending,
+00194,2026-02-03,山田 太郎,Madrid,ES,Espresso machine,4,349.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00195,2026-02-04,Ada Lovelace,Madrid,ES,Desk lamp,7,42.50,shipped,
+00196,2026-02-04,Niamh O'Brien,London,UK,Espresso machine,6,349.00,returned,
+00197,2026-02-04,Ada Lovelace,New York,US,Espresso machine,9,349.00,shipped,"Ring bell twice
+then call"
+00198,2026-02-04,山田 太郎,Madrid,ES,Espresso machine,9,349.00,shipped,
+00199,2026-02-04,Alan Turing,Zürich,CH,"27"" monitor",9,289.99,shipped,
+00200,2026-02-05,Katherine Johnson,London,UK,"Notebook, A5",4,6.75,pending,
+00201,2026-02-05,山田 太郎,London,UK,"Notebook, A5",1,6.75,returned,
+00202,2026-02-05,Alan Turing,Dublin,IE,Mechanical keyboard,4,129.00,returned,"Customer said ""leave with neighbour"""
+00203,2026-02-05,Alan Turing,New York,US,"Notebook, A5",4,6.75,shipped,
+00204,2026-02-05,Niamh O'Brien,東京,JP,Desk lamp,6,42.50,shipped,
+00205,2026-02-05,Zoë Müller,New York,US,"USB-C cable, 2m",1,11.20,shipped,"Ring bell twice
+then call"
+00206,2026-02-06,Niamh O'Brien,Zürich,CH,Espresso machine,8,349.00,pending,"Ring bell twice
+then call"
+00207,2026-02-06,Zoë Müller,Madrid,ES,"27"" monitor",7,289.99,returned,"Ring bell twice
+then call"
+00208,2026-02-06,Katherine Johnson,Zürich,CH,"Notebook, A5",3,6.75,shipped,
+00209,2026-02-06,Katherine Johnson,東京,JP,"Notebook, A5",4,6.75,returned,"Customer said ""leave with neighbour"""
+00210,2026-02-06,Katherine Johnson,Madrid,ES,Desk lamp,7,42.50,shipped,
+00211,2026-02-06,Niamh O'Brien,New York,US,"27"" monitor",6,289.99,shipped,
+00212,2026-02-07,Ada Lovelace,東京,JP,Mechanical keyboard,1,129.00,shipped,
+00213,2026-02-07,Grace Hopper,Dublin,IE,"27"" monitor",1,289.99,returned,"Ring bell twice
+then call"
+00214,2026-02-07,Grace Hopper,New York,US,Espresso machine,2,349.00,shipped,
+00215,2026-02-07,Alan Turing,Madrid,ES,"27"" monitor",4,289.99,shipped,
+00216,2026-02-07,Alan Turing,東京,JP,"27"" monitor",6,289.99,pending,
+00217,2026-02-07,Katherine Johnson,New York,US,"27"" monitor",4,289.99,pending,"Customer said ""leave with neighbour"""
+00218,2026-02-08,山田 太郎,東京,JP,Desk lamp,6,42.50,shipped,
+00219,2026-02-08,Alan Turing,New York,US,"Notebook, A5",5,6.75,pending,
+00220,2026-02-08,Grace Hopper,New York,US,"27"" monitor",9,289.99,shipped,"Ring bell twice
+then call"
+00221,2026-02-08,Grace Hopper,Zürich,CH,"Notebook, A5",5,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00222,2026-02-08,Niamh O'Brien,Zürich,CH,"27"" monitor",6,289.99,shipped,
+00223,2026-02-09,Katherine Johnson,Zürich,CH,Espresso machine,4,349.00,shipped,"Customer said ""leave with neighbour"""
+00224,2026-02-09,José Álvarez,Dublin,IE,Espresso machine,9,349.00,pending,
+00225,2026-02-09,山田 太郎,Dublin,IE,Mechanical keyboard,1,129.00,shipped,
+00226,2026-02-09,Niamh O'Brien,New York,US,"27"" monitor",7,289.99,pending,
+00227,2026-02-09,Zoë Müller,New York,US,"Notebook, A5",1,6.75,shipped,
+00228,2026-02-09,山田 太郎,London,UK,Mechanical keyboard,5,129.00,shipped,"Gift, please wrap"
+00229,2026-02-10,Zoë Müller,Zürich,CH,Mechanical keyboard,7,129.00,pending,"Customer said ""leave with neighbour"""
+00230,2026-02-10,山田 太郎,New York,US,Desk lamp,8,42.50,shipped,
+00231,2026-02-10,Alan Turing,London,UK,Desk lamp,8,42.50,shipped,
+00232,2026-02-10,José Álvarez,Dublin,IE,Desk lamp,7,42.50,pending,
+00233,2026-02-10,山田 太郎,London,UK,"USB-C cable, 2m",8,11.20,returned,
+00234,2026-02-10,Ada Lovelace,New York,US,Espresso machine,1,349.00,shipped,
+00235,2026-02-11,Alan Turing,New York,US,Desk lamp,1,42.50,shipped,
+00236,2026-02-11,Zoë Müller,東京,JP,Mechanical keyboard,3,129.00,returned,
+00237,2026-02-11,Niamh O'Brien,東京,JP,Mechanical keyboard,3,129.00,pending,
+00238,2026-02-11,Ada Lovelace,Zürich,CH,"USB-C cable, 2m",8,11.20,shipped,
+00239,2026-02-11,Katherine Johnson,Madrid,ES,"USB-C cable, 2m",2,11.20,returned,
+00240,2026-02-12,José Álvarez,New York,US,Espresso machine,4,349.00,shipped,
+00241,2026-02-12,José Álvarez,Zürich,CH,"USB-C cable, 2m",1,11.20,pending,"Ring bell twice
+then call"
+00242,2026-02-12,Niamh O'Brien,東京,JP,"USB-C cable, 2m",9,11.20,pending,
+00243,2026-02-12,Grace Hopper,Dublin,IE,Desk lamp,9,42.50,shipped,
+00244,2026-02-12,Zoë Müller,Zürich,CH,Desk lamp,3,42.50,pending,
+00245,2026-02-12,Zoë Müller,Madrid,ES,"27"" monitor",7,289.99,returned,
+00246,2026-02-13,Ada Lovelace,東京,JP,"USB-C cable, 2m",1,11.20,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00247,2026-02-13,José Álvarez,New York,US,Mechanical keyboard,4,129.00,returned,"Customer said ""leave with neighbour"""
+00248,2026-02-13,Alan Turing,東京,JP,Espresso machine,3,349.00,shipped,
+00249,2026-02-13,Alan Turing,London,UK,Espresso machine,6,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00250,2026-02-13,Ada Lovelace,London,UK,Espresso machine,3,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00251,2026-02-13,Ada Lovelace,London,UK,"USB-C cable, 2m",2,11.20,pending,
+00252,2026-02-14,Grace Hopper,東京,JP,"USB-C cable, 2m",7,11.20,shipped,
+00253,2026-02-14,Grace Hopper,New York,US,Desk lamp,1,42.50,shipped,"Ring bell twice
+then call"
+00254,2026-02-14,José Álvarez,London,UK,"USB-C cable, 2m",8,11.20,shipped,
+00255,2026-02-14,Zoë Müller,London,UK,"USB-C cable, 2m",5,11.20,pending,
+00256,2026-02-14,Ada Lovelace,Madrid,ES,"27"" monitor",6,289.99,pending,
+00257,2026-02-14,山田 太郎,London,UK,"USB-C cable, 2m",6,11.20,returned,
+00258,2026-02-15,Ada Lovelace,東京,JP,"USB-C cable, 2m",7,11.20,shipped,
+00259,2026-02-15,山田 太郎,東京,JP,Espresso machine,8,349.00,shipped,"Gift, please wrap"
+00260,2026-02-15,Grace Hopper,東京,JP,Desk lamp,5,42.50,shipped,
+00261,2026-02-15,Zoë Müller,London,UK,Mechanical keyboard,5,129.00,shipped,
+00262,2026-02-15,Grace Hopper,Zürich,CH,"Notebook, A5",8,6.75,shipped,
+00263,2026-02-16,José Álvarez,東京,JP,"27"" monitor",3,289.99,pending,
+00264,2026-02-16,Katherine Johnson,Dublin,IE,Desk lamp,3,42.50,shipped,"Ring bell twice
+then call"
+00265,2026-02-16,Grace Hopper,London,UK,"Notebook, A5",6,6.75,pending,
+00266,2026-02-16,Grace Hopper,Madrid,ES,"Notebook, A5",7,6.75,shipped,
+00267,2026-02-16,José Álvarez,New York,US,"27"" monitor",7,289.99,shipped,
+00268,2026-02-16,Katherine Johnson,Dublin,IE,Desk lamp,3,42.50,shipped,
+00269,2026-02-17,Alan Turing,東京,JP,"27"" monitor",8,289.99,pending,
+00270,2026-02-17,José Álvarez,Madrid,ES,"Notebook, A5",4,6.75,shipped,
+00271,2026-02-17,Zoë Müller,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,
+00272,2026-02-17,Alan Turing,Zürich,CH,"USB-C cable, 2m",3,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00273,2026-02-17,山田 太郎,Zürich,CH,Mechanical keyboard,3,129.00,shipped,
+00274,2026-02-17,Grace Hopper,New York,US,"27"" monitor",3,289.99,shipped,
+00275,2026-02-18,Alan Turing,Madrid,ES,Desk lamp,5,42.50,pending,
+00276,2026-02-18,Grace Hopper,Zürich,CH,Desk lamp,2,42.50,pending,
+00277,2026-02-18,Ada Lovelace,Madrid,ES,"Notebook, A5",1,6.75,returned,
+00278,2026-02-18,José Álvarez,Dublin,IE,Desk lamp,8,42.50,shipped,
+00279,2026-02-18,Niamh O'Brien,Zürich,CH,Mechanical keyboard,1,129.00,shipped,
+00280,2026-02-19,Niamh O'Brien,Dublin,IE,Mechanical keyboard,4,129.00,shipped,"Ring bell twice
+then call"
+00281,2026-02-19,Grace Hopper,New York,US,"USB-C cable, 2m",8,11.20,returned,
+00282,2026-02-19,Grace Hopper,Zürich,CH,"USB-C cable, 2m",7,11.20,shipped,
+00283,2026-02-19,Alan Turing,Dublin,IE,"USB-C cable, 2m",5,11.20,returned,
+00284,2026-02-19,Niamh O'Brien,Madrid,ES,Espresso machine,9,349.00,shipped,"Ring bell twice
+then call"
+00285,2026-02-19,Niamh O'Brien,Zürich,CH,Espresso machine,8,349.00,shipped,
+00286,2026-02-20,Zoë Müller,Zürich,CH,Mechanical keyboard,3,129.00,shipped,"Gift, please wrap"
+00287,2026-02-20,Katherine Johnson,Zürich,CH,Espresso machine,9,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00288,2026-02-20,Ada Lovelace,Madrid,ES,Mechanical keyboard,6,129.00,pending,
+00289,2026-02-20,Zoë Müller,Dublin,IE,"Notebook, A5",3,6.75,returned,"Gift, please wrap"
+00290,2026-02-20,山田 太郎,London,UK,"USB-C cable, 2m",1,11.20,pending,
+00291,2026-02-20,Ada Lovelace,Madrid,ES,"Notebook, A5",1,6.75,shipped,
+00292,2026-02-21,山田 太郎,Madrid,ES,"USB-C cable, 2m",5,11.20,shipped,
+00293,2026-02-21,Niamh O'Brien,Zürich,CH,"USB-C cable, 2m",9,11.20,shipped,
+00294,2026-02-21,Alan Turing,Madrid,ES,Desk lamp,3,42.50,shipped,"Ring bell twice
+then call"
+00295,2026-02-21,Zoë Müller,New York,US,"Notebook, A5",3,6.75,pending,"Ring bell twice
+then call"
+00296,2026-02-21,Katherine Johnson,Dublin,IE,"Notebook, A5",5,6.75,shipped,
+00297,2026-02-21,José Álvarez,Zürich,CH,Desk lamp,7,42.50,pending,
+00298,2026-02-22,Katherine Johnson,Dublin,IE,Desk lamp,1,42.50,pending,
+00299,2026-02-22,José Álvarez,New York,US,"USB-C cable, 2m",6,11.20,returned,
+00300,2026-02-22,Grace Hopper,Madrid,ES,Mechanical keyboard,6,129.00,shipped,
+00301,2026-02-22,Grace Hopper,Madrid,ES,Espresso machine,6,349.00,shipped,"Gift, please wrap"
+00302,2026-02-22,Ada Lovelace,Zürich,CH,"USB-C cable, 2m",1,11.20,shipped,
+00303,2026-02-23,José Álvarez,Dublin,IE,"27"" monitor",2,289.99,shipped,
+00304,2026-02-23,山田 太郎,New York,US,"Notebook, A5",3,6.75,shipped,
+00305,2026-02-23,Grace Hopper,東京,JP,Desk lamp,9,42.50,pending,
+00306,2026-02-23,Zoë Müller,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00307,2026-02-23,Grace Hopper,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,
+00308,2026-02-23,Alan Turing,Madrid,ES,Desk lamp,8,42.50,returned,"Gift, please wrap"
+00309,2026-02-24,Katherine Johnson,London,UK,"Notebook, A5",3,6.75,returned,
+00310,2026-02-24,Ada Lovelace,Madrid,ES,Desk lamp,3,42.50,pending,
+00311,2026-02-24,Katherine Johnson,Dublin,IE,Mechanical keyboard,5,129.00,returned,
+00312,2026-02-24,Grace Hopper,Madrid,ES,"Notebook, A5",3,6.75,pending,"Ring bell twice
+then call"
+00313,2026-02-24,Ada Lovelace,Dublin,IE,Espresso machine,1,349.00,pending,
+00314,2026-02-24,Katherine Johnson,東京,JP,"Notebook, A5",3,6.75,shipped,
+00315,2026-02-25,Alan Turing,Dublin,IE,"Notebook, A5",6,6.75,shipped,"Ring bell twice
+then call"
+00316,2026-02-25,Katherine Johnson,Zürich,CH,"27"" monitor",9,289.99,shipped,
+00317,2026-02-25,Niamh O'Brien,Madrid,ES,"27"" monitor",5,289.99,shipped,
+00318,2026-02-25,Katherine Johnson,Zürich,CH,"27"" monitor",7,289.99,pending,"Gift, please wrap"
+00319,2026-02-25,山田 太郎,Zürich,CH,Mechanical keyboard,4,129.00,returned,
+00320,2026-02-26,山田 太郎,Zürich,CH,Desk lamp,5,42.50,shipped,"Customer said ""leave with neighbour"""
+00321,2026-02-26,Ada Lovelace,Dublin,IE,Espresso machine,7,349.00,returned,"Gift, please wrap"
+00322,2026-02-26,Niamh O'Brien,東京,JP,Espresso machine,5,349.00,shipped,
+00323,2026-02-26,Katherine Johnson,London,UK,Desk lamp,1,42.50,returned,"Customer said ""leave with neighbour"""
+00324,2026-02-26,Grace Hopper,New York,US,"USB-C cable, 2m",4,11.20,shipped,"Ring bell twice
+then call"
+00325,2026-02-26,Alan Turing,Dublin,IE,"Notebook, A5",2,6.75,shipped,
+00326,2026-02-27,Ada Lovelace,Madrid,ES,Espresso machine,6,349.00,shipped,
+00327,2026-02-27,José Álvarez,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+00328,2026-02-27,Ada Lovelace,London,UK,"27"" monitor",7,289.99,shipped,
+00329,2026-02-27,Ada Lovelace,東京,JP,Mechanical keyboard,2,129.00,returned,"Customer said ""leave with neighbour"""
+00330,2026-02-27,Katherine Johnson,Dublin,IE,"Notebook, A5",2,6.75,shipped,"Ring bell twice
+then call"
+00331,2026-02-27,Alan Turing,Madrid,ES,Mechanical keyboard,8,129.00,returned,"Gift, please wrap"
+00332,2026-02-28,Katherine Johnson,London,UK,Espresso machine,4,349.00,shipped,"Ring bell twice
+then call"
+00333,2026-02-28,Ada Lovelace,London,UK,"Notebook, A5",1,6.75,shipped,
+00334,2026-02-28,Alan Turing,New York,US,Espresso machine,8,349.00,shipped,
+00335,2026-02-28,Zoë Müller,Dublin,IE,Mechanical keyboard,8,129.00,shipped,
+00336,2026-02-28,Alan Turing,Zürich,CH,"USB-C cable, 2m",2,11.20,pending,"Ring bell twice
+then call"
+00337,2026-02-28,Katherine Johnson,東京,JP,"USB-C cable, 2m",8,11.20,pending,
+00338,2026-03-01,Ada Lovelace,Dublin,IE,Espresso machine,1,349.00,shipped,"Ring bell twice
+then call"
+00339,2026-03-01,Grace Hopper,Dublin,IE,Mechanical keyboard,7,129.00,pending,
+00340,2026-03-01,Alan Turing,Dublin,IE,Mechanical keyboard,8,129.00,shipped,
+00341,2026-03-01,Katherine Johnson,Zürich,CH,Mechanical keyboard,8,129.00,shipped,
+00342,2026-03-01,Alan Turing,London,UK,"27"" monitor",7,289.99,returned,
+00343,2026-03-02,山田 太郎,Madrid,ES,"27"" monitor",5,289.99,pending,
+00344,2026-03-02,山田 太郎,東京,JP,"USB-C cable, 2m",1,11.20,shipped,"Customer said ""leave with neighbour"""
+00345,2026-03-02,Niamh O'Brien,Zürich,CH,Mechanical keyboard,4,129.00,returned,
+00346,2026-03-02,Zoë Müller,Dublin,IE,"Notebook, A5",8,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00347,2026-03-02,José Álvarez,London,UK,"27"" monitor",5,289.99,returned,
+00348,2026-03-02,José Álvarez,東京,JP,Espresso machine,3,349.00,shipped,
+00349,2026-03-03,Katherine Johnson,東京,JP,"USB-C cable, 2m",6,11.20,shipped,"Gift, please wrap"
+00350,2026-03-03,Niamh O'Brien,東京,JP,"Notebook, A5",4,6.75,shipped,
+00351,2026-03-03,Niamh O'Brien,東京,JP,Espresso machine,8,349.00,shipped,
+00352,2026-03-03,Niamh O'Brien,東京,JP,Espresso machine,8,349.00,shipped,"Gift, please wrap"
+00353,2026-03-03,Zoë Müller,Zürich,CH,Espresso machine,7,349.00,pending,"Gift, please wrap"
+00354,2026-03-03,Zoë Müller,Zürich,CH,"Notebook, A5",4,6.75,shipped,
+00355,2026-03-04,José Álvarez,London,UK,Desk lamp,6,42.50,pending,
+00356,2026-03-04,Zoë Müller,東京,JP,Desk lamp,1,42.50,returned,
+00357,2026-03-04,Katherine Johnson,London,UK,"27"" monitor",2,289.99,shipped,
+00358,2026-03-04,山田 太郎,東京,JP,Espresso machine,5,349.00,shipped,
+00359,2026-03-04,Katherine Johnson,London,UK,Desk lamp,4,42.50,pending,
+00360,2026-03-05,Katherine Johnson,Madrid,ES,Espresso machine,3,349.00,pending,
+00361,2026-03-05,Alan Turing,Zürich,CH,Desk lamp,7,42.50,shipped,
+00362,2026-03-05,山田 太郎,London,UK,Espresso machine,8,349.00,returned,
+00363,2026-03-05,Niamh O'Brien,東京,JP,"USB-C cable, 2m",2,11.20,shipped,
+00364,2026-03-05,Zoë Müller,Zürich,CH,Mechanical keyboard,2,129.00,returned,
+00365,2026-03-05,山田 太郎,Madrid,ES,Desk lamp,4,42.50,shipped,
+00366,2026-03-06,山田 太郎,London,UK,"27"" monitor",1,289.99,shipped,
+00367,2026-03-06,Katherine Johnson,Zürich,CH,Mechanical keyboard,1,129.00,shipped,
+00368,2026-03-06,Zoë Müller,Zürich,CH,Espresso machine,5,349.00,returned,"Ring bell twice
+then call"
+00369,2026-03-06,山田 太郎,London,UK,"Notebook, A5",6,6.75,pending,
+00370,2026-03-06,Katherine Johnson,London,UK,"27"" monitor",7,289.99,shipped,
+00371,2026-03-06,Ada Lovelace,New York,US,Desk lamp,8,42.50,shipped,
+00372,2026-03-07,Grace Hopper,New York,US,Desk lamp,6,42.50,shipped,
+00373,2026-03-07,Ada Lovelace,London,UK,"Notebook, A5",2,6.75,returned,
+00374,2026-03-07,Katherine Johnson,Zürich,CH,Desk lamp,2,42.50,pending,
+00375,2026-03-07,Ada Lovelace,Zürich,CH,Desk lamp,3,42.50,returned,"Gift, please wrap"
+00376,2026-03-07,Alan Turing,New York,US,"Notebook, A5",5,6.75,returned,
+00377,2026-03-07,Ada Lovelace,New York,US,Desk lamp,5,42.50,pending,
+00378,2026-03-08,Katherine Johnson,New York,US,"27"" monitor",2,289.99,pending,
+00379,2026-03-08,Alan Turing,Madrid,ES,Espresso machine,9,349.00,shipped,"Ring bell twice
+then call"
+00380,2026-03-08,Katherine Johnson,Dublin,IE,Desk lamp,5,42.50,shipped,
+00381,2026-03-08,Niamh O'Brien,New York,US,"27"" monitor",5,289.99,shipped,
+00382,2026-03-08,José Álvarez,London,UK,"Notebook, A5",7,6.75,shipped,
+00383,2026-03-09,Alan Turing,Dublin,IE,"27"" monitor",1,289.99,returned,"Gift, please wrap"
+00384,2026-03-09,Alan Turing,Zürich,CH,Mechanical keyboard,8,129.00,shipped,"Gift, please wrap"
+00385,2026-03-09,山田 太郎,Zürich,CH,Desk lamp,7,42.50,shipped,
+00386,2026-03-09,Alan Turing,New York,US,"27"" monitor",3,289.99,shipped,"Gift, please wrap"
+00387,2026-03-09,Alan Turing,New York,US,"USB-C cable, 2m",4,11.20,shipped,
+00388,2026-03-09,Katherine Johnson,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+00389,2026-03-10,Zoë Müller,New York,US,Mechanical keyboard,5,129.00,shipped,
+00390,2026-03-10,Niamh O'Brien,London,UK,"USB-C cable, 2m",1,11.20,pending,
+00391,2026-03-10,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",2,11.20,shipped,
+00392,2026-03-10,José Álvarez,Madrid,ES,Desk lamp,4,42.50,shipped,"Customer said ""leave with neighbour"""
+00393,2026-03-10,Alan Turing,Zürich,CH,Espresso machine,6,349.00,shipped,
+00394,2026-03-10,Grace Hopper,東京,JP,"Notebook, A5",2,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00395,2026-03-11,Niamh O'Brien,New York,US,"27"" monitor",1,289.99,pending,
+00396,2026-03-11,Katherine Johnson,Dublin,IE,"Notebook, A5",9,6.75,shipped,"Gift, please wrap"
+00397,2026-03-11,Ada Lovelace,東京,JP,Desk lamp,4,42.50,shipped,
+00398,2026-03-11,Alan Turing,東京,JP,Desk lamp,2,42.50,pending,
+00399,2026-03-11,Ada Lovelace,東京,JP,Espresso machine,2,349.00,shipped,
+00400,2026-03-12,Katherine Johnson,London,UK,Mechanical keyboard,9,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00401,2026-03-12,山田 太郎,Madrid,ES,Espresso machine,2,349.00,shipped,
+00402,2026-03-12,Katherine Johnson,Zürich,CH,Espresso machine,8,349.00,pending,
+00403,2026-03-12,Niamh O'Brien,London,UK,Espresso machine,3,349.00,shipped,
+00404,2026-03-12,Katherine Johnson,New York,US,"USB-C cable, 2m",7,11.20,shipped,
+00405,2026-03-12,Niamh O'Brien,Dublin,IE,"Notebook, A5",9,6.75,shipped,
+00406,2026-03-13,山田 太郎,London,UK,"27"" monitor",7,289.99,shipped,
+00407,2026-03-13,山田 太郎,Dublin,IE,"Notebook, A5",7,6.75,shipped,
+00408,2026-03-13,山田 太郎,東京,JP,Desk lamp,4,42.50,returned,"Ring bell twice
+then call"
+00409,2026-03-13,山田 太郎,Dublin,IE,Espresso machine,2,349.00,shipped,
+00410,2026-03-13,Zoë Müller,Zürich,CH,"Notebook, A5",9,6.75,shipped,
+00411,2026-03-13,Niamh O'Brien,New York,US,"Notebook, A5",8,6.75,shipped,
+00412,2026-03-14,José Álvarez,London,UK,"USB-C cable, 2m",5,11.20,shipped,"Customer said ""leave with neighbour"""
+00413,2026-03-14,Grace Hopper,London,UK,"27"" monitor",9,289.99,shipped,
+00414,2026-03-14,José Álvarez,New York,US,Espresso machine,2,349.00,pending,
+00415,2026-03-14,Grace Hopper,Dublin,IE,Desk lamp,1,42.50,pending,
+00416,2026-03-14,Alan Turing,Madrid,ES,Mechanical keyboard,8,129.00,shipped,"Gift, please wrap"
+00417,2026-03-14,Niamh O'Brien,New York,US,"27"" monitor",5,289.99,pending,
+00418,2026-03-15,José Álvarez,Dublin,IE,Espresso machine,8,349.00,shipped,"Ring bell twice
+then call"
+00419,2026-03-15,山田 太郎,Madrid,ES,Desk lamp,8,42.50,pending,"Customer said ""leave with neighbour"""
+00420,2026-03-15,José Álvarez,Madrid,ES,"Notebook, A5",1,6.75,shipped,
+00421,2026-03-15,Niamh O'Brien,New York,US,Desk lamp,7,42.50,shipped,
+00422,2026-03-15,山田 太郎,New York,US,Desk lamp,9,42.50,pending,
+00423,2026-03-16,Zoë Müller,Zürich,CH,"27"" monitor",5,289.99,shipped,
+00424,2026-03-16,Grace Hopper,New York,US,Mechanical keyboard,6,129.00,returned,"Ring bell twice
+then call"
+00425,2026-03-16,Niamh O'Brien,London,UK,Mechanical keyboard,8,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00426,2026-03-16,Zoë Müller,London,UK,Mechanical keyboard,3,129.00,returned,
+00427,2026-03-16,Alan Turing,Dublin,IE,"27"" monitor",4,289.99,pending,"Gift, please wrap"
+00428,2026-03-16,Katherine Johnson,London,UK,"USB-C cable, 2m",5,11.20,shipped,
+00429,2026-03-17,Niamh O'Brien,London,UK,Espresso machine,9,349.00,shipped,
+00430,2026-03-17,Alan Turing,Madrid,ES,Mechanical keyboard,7,129.00,pending,"Customer said ""leave with neighbour"""
+00431,2026-03-17,Niamh O'Brien,東京,JP,Espresso machine,8,349.00,returned,
+00432,2026-03-17,José Álvarez,Dublin,IE,"27"" monitor",6,289.99,returned,"Gift, please wrap"
+00433,2026-03-17,Niamh O'Brien,東京,JP,Mechanical keyboard,6,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00434,2026-03-17,Katherine Johnson,Madrid,ES,"Notebook, A5",5,6.75,shipped,"Gift, please wrap"
+00435,2026-03-18,Niamh O'Brien,Zürich,CH,Desk lamp,7,42.50,shipped,
+00436,2026-03-18,Zoë Müller,Zürich,CH,"27"" monitor",6,289.99,shipped,
+00437,2026-03-18,Ada Lovelace,London,UK,Espresso machine,5,349.00,returned,
+00438,2026-03-18,Niamh O'Brien,東京,JP,"27"" monitor",9,289.99,returned,
+00439,2026-03-18,Ada Lovelace,Madrid,ES,"27"" monitor",6,289.99,returned,
+00440,2026-03-19,Zoë Müller,Dublin,IE,Espresso machine,2,349.00,returned,
+00441,2026-03-19,Alan Turing,東京,JP,"Notebook, A5",4,6.75,returned,
+00442,2026-03-19,山田 太郎,Madrid,ES,"Notebook, A5",9,6.75,shipped,
+00443,2026-03-19,山田 太郎,Zürich,CH,"27"" monitor",2,289.99,pending,"Gift, please wrap"
+00444,2026-03-19,José Álvarez,New York,US,Espresso machine,6,349.00,returned,"Ring bell twice
+then call"
+00445,2026-03-19,José Álvarez,New York,US,Mechanical keyboard,9,129.00,shipped,"Gift, please wrap"
+00446,2026-03-20,Alan Turing,New York,US,"Notebook, A5",1,6.75,shipped,
+00447,2026-03-20,Ada Lovelace,東京,JP,"USB-C cable, 2m",7,11.20,shipped,
+00448,2026-03-20,Ada Lovelace,Zürich,CH,"USB-C cable, 2m",5,11.20,returned,
+00449,2026-03-20,Ada Lovelace,東京,JP,Espresso machine,4,349.00,shipped,
+00450,2026-03-20,José Álvarez,東京,JP,Mechanical keyboard,9,129.00,shipped,"Customer said ""leave with neighbour"""
+00451,2026-03-20,Grace Hopper,New York,US,"Notebook, A5",3,6.75,shipped,"Gift, please wrap"
+00452,2026-03-21,Ada Lovelace,東京,JP,Espresso machine,2,349.00,shipped,
+00453,2026-03-21,Katherine Johnson,東京,JP,"Notebook, A5",7,6.75,shipped,"Ring bell twice
+then call"
+00454,2026-03-21,山田 太郎,London,UK,"USB-C cable, 2m",3,11.20,shipped,
+00455,2026-03-21,Ada Lovelace,Zürich,CH,Desk lamp,5,42.50,shipped,"Customer said ""leave with neighbour"""
+00456,2026-03-21,Zoë Müller,London,UK,"27"" monitor",8,289.99,returned,
+00457,2026-03-21,Niamh O'Brien,London,UK,Desk lamp,1,42.50,returned,
+00458,2026-03-22,Zoë Müller,東京,JP,Desk lamp,4,42.50,shipped,
+00459,2026-03-22,山田 太郎,東京,JP,Desk lamp,1,42.50,returned,
+00460,2026-03-22,José Álvarez,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+00461,2026-03-22,Zoë Müller,Dublin,IE,"Notebook, A5",7,6.75,pending,
+00462,2026-03-22,Ada Lovelace,Dublin,IE,"Notebook, A5",4,6.75,shipped,
+00463,2026-03-23,Niamh O'Brien,New York,US,"27"" monitor",3,289.99,shipped,
+00464,2026-03-23,山田 太郎,Madrid,ES,Mechanical keyboard,2,129.00,pending,"Gift, please wrap"
+00465,2026-03-23,Niamh O'Brien,Madrid,ES,"27"" monitor",2,289.99,shipped,
+00466,2026-03-23,Zoë Müller,Zürich,CH,Mechanical keyboard,7,129.00,shipped,
+00467,2026-03-23,Zoë Müller,Zürich,CH,"27"" monitor",7,289.99,shipped,
+00468,2026-03-23,山田 太郎,Dublin,IE,Espresso machine,3,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00469,2026-03-24,Zoë Müller,New York,US,Espresso machine,5,349.00,shipped,"Gift, please wrap"
+00470,2026-03-24,Zoë Müller,Madrid,ES,"Notebook, A5",3,6.75,pending,
+00471,2026-03-24,Niamh O'Brien,New York,US,"USB-C cable, 2m",7,11.20,shipped,
+00472,2026-03-24,Zoë Müller,Madrid,ES,Mechanical keyboard,4,129.00,returned,"Ring bell twice
+then call"
+00473,2026-03-24,José Álvarez,New York,US,"USB-C cable, 2m",8,11.20,pending,"Gift, please wrap"
+00474,2026-03-24,Zoë Müller,New York,US,"Notebook, A5",3,6.75,shipped,"Ring bell twice
+then call"
+00475,2026-03-25,José Álvarez,東京,JP,Espresso machine,7,349.00,shipped,"Ring bell twice
+then call"
+00476,2026-03-25,Alan Turing,Dublin,IE,Mechanical keyboard,5,129.00,shipped,
+00477,2026-03-25,Alan Turing,Dublin,IE,Espresso machine,4,349.00,pending,
+00478,2026-03-25,Grace Hopper,Dublin,IE,Espresso machine,9,349.00,pending,"Gift, please wrap"
+00479,2026-03-25,Grace Hopper,Zürich,CH,Desk lamp,5,42.50,shipped,
+00480,2026-03-26,Niamh O'Brien,Zürich,CH,Desk lamp,5,42.50,pending,
+00481,2026-03-26,Alan Turing,Madrid,ES,"USB-C cable, 2m",5,11.20,shipped,
+00482,2026-03-26,山田 太郎,Zürich,CH,"USB-C cable, 2m",7,11.20,shipped,"Ring bell twice
+then call"
+00483,2026-03-26,Katherine Johnson,Dublin,IE,"USB-C cable, 2m",4,11.20,returned,
+00484,2026-03-26,Alan Turing,Dublin,IE,Espresso machine,5,349.00,shipped,
+00485,2026-03-26,Zoë Müller,東京,JP,"USB-C cable, 2m",1,11.20,returned,
+00486,2026-03-27,Niamh O'Brien,東京,JP,Desk lamp,4,42.50,pending,
+00487,2026-03-27,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",9,11.20,pending,"Ring bell twice
+then call"
+00488,2026-03-27,Zoë Müller,Dublin,IE,Desk lamp,8,42.50,pending,
+00489,2026-03-27,山田 太郎,Dublin,IE,"USB-C cable, 2m",1,11.20,shipped,"Ring bell twice
+then call"
+00490,2026-03-27,Ada Lovelace,Zürich,CH,Espresso machine,4,349.00,shipped,
+00491,2026-03-27,山田 太郎,Zürich,CH,Desk lamp,2,42.50,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00492,2026-03-28,Zoë Müller,Dublin,IE,"Notebook, A5",5,6.75,shipped,
+00493,2026-03-28,山田 太郎,Madrid,ES,"Notebook, A5",9,6.75,returned,"Gift, please wrap"
+00494,2026-03-28,Zoë Müller,London,UK,"USB-C cable, 2m",7,11.20,shipped,
+00495,2026-03-28,José Álvarez,New York,US,Espresso machine,3,349.00,shipped,"Ring bell twice
+then call"
+00496,2026-03-28,José Álvarez,New York,US,Mechanical keyboard,4,129.00,shipped,
+00497,2026-03-28,Niamh O'Brien,Zürich,CH,"27"" monitor",2,289.99,shipped,"Ring bell twice
+then call"
+00498,2026-03-29,Alan Turing,Zürich,CH,Desk lamp,8,42.50,returned,
+00499,2026-03-29,Ada Lovelace,Dublin,IE,Desk lamp,9,42.50,returned,
+00500,2026-03-29,José Álvarez,Dublin,IE,"27"" monitor",3,289.99,shipped,"Customer said ""leave with neighbour"""
+00501,2026-03-29,山田 太郎,東京,JP,Desk lamp,2,42.50,returned,
+00502,2026-03-29,Alan Turing,Dublin,IE,"USB-C cable, 2m",8,11.20,returned,
+00503,2026-03-30,José Álvarez,London,UK,"USB-C cable, 2m",1,11.20,pending,
+00504,2026-03-30,Ada Lovelace,New York,US,Espresso machine,5,349.00,pending,
+00505,2026-03-30,José Álvarez,London,UK,"USB-C cable, 2m",8,11.20,shipped,
+00506,2026-03-30,Katherine Johnson,Zürich,CH,"Notebook, A5",6,6.75,pending,
+00507,2026-03-30,Ada Lovelace,東京,JP,Espresso machine,1,349.00,returned,
+00508,2026-03-30,山田 太郎,London,UK,"USB-C cable, 2m",5,11.20,shipped,"Ring bell twice
+then call"
+00509,2026-03-31,Katherine Johnson,Madrid,ES,"Notebook, A5",4,6.75,pending,
+00510,2026-03-31,José Álvarez,Zürich,CH,Espresso machine,5,349.00,shipped,
+00511,2026-03-31,Ada Lovelace,New York,US,"USB-C cable, 2m",1,11.20,returned,
+00512,2026-03-31,Alan Turing,Zürich,CH,"27"" monitor",9,289.99,shipped,
+00513,2026-03-31,山田 太郎,Dublin,IE,"27"" monitor",7,289.99,shipped,"Ring bell twice
+then call"
+00514,2026-03-31,Zoë Müller,Zürich,CH,"27"" monitor",6,289.99,shipped,"Gift, please wrap"
+00515,2026-04-01,Zoë Müller,Zürich,CH,"27"" monitor",1,289.99,shipped,
+00516,2026-04-01,Niamh O'Brien,東京,JP,"USB-C cable, 2m",1,11.20,shipped,
+00517,2026-04-01,Alan Turing,Madrid,ES,"Notebook, A5",5,6.75,shipped,
+00518,2026-04-01,Alan Turing,Dublin,IE,Desk lamp,3,42.50,returned,"Ring bell twice
+then call"
+00519,2026-04-01,Ada Lovelace,Madrid,ES,Espresso machine,8,349.00,returned,
+00520,2026-04-02,山田 太郎,New York,US,"USB-C cable, 2m",1,11.20,shipped,"Customer said ""leave with neighbour"""
+00521,2026-04-02,Alan Turing,東京,JP,"Notebook, A5",5,6.75,shipped,"Ring bell twice
+then call"
+00522,2026-04-02,Niamh O'Brien,London,UK,Mechanical keyboard,6,129.00,shipped,
+00523,2026-04-02,Alan Turing,London,UK,"USB-C cable, 2m",3,11.20,returned,
+00524,2026-04-02,山田 太郎,London,UK,"Notebook, A5",4,6.75,returned,
+00525,2026-04-02,Katherine Johnson,東京,JP,"27"" monitor",7,289.99,shipped,
+00526,2026-04-03,Grace Hopper,東京,JP,Mechanical keyboard,1,129.00,pending,"Customer said ""leave with neighbour"""
+00527,2026-04-03,Niamh O'Brien,Dublin,IE,"27"" monitor",6,289.99,returned,"Ring bell twice
+then call"
+00528,2026-04-03,José Álvarez,Dublin,IE,Desk lamp,6,42.50,shipped,
+00529,2026-04-03,Katherine Johnson,New York,US,"USB-C cable, 2m",2,11.20,shipped,"Ring bell twice
+then call"
+00530,2026-04-03,Niamh O'Brien,東京,JP,"27"" monitor",6,289.99,shipped,"Customer said ""leave with neighbour"""
+00531,2026-04-03,José Álvarez,Madrid,ES,"Notebook, A5",2,6.75,shipped,
+00532,2026-04-04,Grace Hopper,New York,US,Mechanical keyboard,4,129.00,pending,"Ring bell twice
+then call"
+00533,2026-04-04,José Álvarez,London,UK,Desk lamp,8,42.50,shipped,"Gift, please wrap"
+00534,2026-04-04,Grace Hopper,Madrid,ES,Desk lamp,9,42.50,shipped,
+00535,2026-04-04,Katherine Johnson,Dublin,IE,Espresso machine,3,349.00,shipped,"Ring bell twice
+then call"
+00536,2026-04-04,Grace Hopper,Dublin,IE,Mechanical keyboard,8,129.00,returned,"Gift, please wrap"
+00537,2026-04-04,Katherine Johnson,New York,US,Desk lamp,2,42.50,shipped,
+00538,2026-04-05,Niamh O'Brien,東京,JP,Espresso machine,4,349.00,shipped,
+00539,2026-04-05,Zoë Müller,London,UK,Espresso machine,8,349.00,pending,
+00540,2026-04-05,Niamh O'Brien,Dublin,IE,Desk lamp,2,42.50,shipped,"Customer said ""leave with neighbour"""
+00541,2026-04-05,山田 太郎,London,UK,"USB-C cable, 2m",3,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00542,2026-04-05,Ada Lovelace,Zürich,CH,"USB-C cable, 2m",5,11.20,shipped,
+00543,2026-04-06,山田 太郎,Zürich,CH,Mechanical keyboard,8,129.00,shipped,"Customer said ""leave with neighbour"""
+00544,2026-04-06,山田 太郎,Zürich,CH,Espresso machine,9,349.00,pending,"Customer said ""leave with neighbour"""
+00545,2026-04-06,Zoë Müller,London,UK,Espresso machine,5,349.00,pending,
+00546,2026-04-06,Ada Lovelace,Dublin,IE,"Notebook, A5",8,6.75,shipped,
+00547,2026-04-06,Grace Hopper,Madrid,ES,Espresso machine,5,349.00,shipped,
+00548,2026-04-06,Niamh O'Brien,東京,JP,"27"" monitor",3,289.99,pending,"Gift, please wrap"
+00549,2026-04-07,Katherine Johnson,Dublin,IE,"27"" monitor",1,289.99,shipped,
+00550,2026-04-07,Katherine Johnson,New York,US,"Notebook, A5",1,6.75,shipped,
+00551,2026-04-07,Niamh O'Brien,New York,US,Mechanical keyboard,8,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00552,2026-04-07,Zoë Müller,Madrid,ES,"Notebook, A5",9,6.75,shipped,
+00553,2026-04-07,Zoë Müller,Zürich,CH,Mechanical keyboard,5,129.00,shipped,"Customer said ""leave with neighbour"""
+00554,2026-04-07,Zoë Müller,東京,JP,Espresso machine,3,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00555,2026-04-08,Katherine Johnson,Madrid,ES,"27"" monitor",7,289.99,pending,
+00556,2026-04-08,Katherine Johnson,London,UK,"27"" monitor",6,289.99,shipped,
+00557,2026-04-08,Ada Lovelace,New York,US,"Notebook, A5",3,6.75,shipped,
+00558,2026-04-08,Grace Hopper,Madrid,ES,"27"" monitor",9,289.99,pending,
+00559,2026-04-08,Alan Turing,東京,JP,Mechanical keyboard,1,129.00,shipped,
+00560,2026-04-09,Grace Hopper,Madrid,ES,"USB-C cable, 2m",6,11.20,pending,
+00561,2026-04-09,Grace Hopper,New York,US,"USB-C cable, 2m",5,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00562,2026-04-09,Zoë Müller,Zürich,CH,Mechanical keyboard,6,129.00,returned,
+00563,2026-04-09,山田 太郎,London,UK,"USB-C cable, 2m",6,11.20,returned,"Gift, please wrap"
+00564,2026-04-09,Zoë Müller,Zürich,CH,Desk lamp,6,42.50,shipped,
+00565,2026-04-09,Katherine Johnson,New York,US,Espresso machine,7,349.00,returned,
+00566,2026-04-10,Alan Turing,東京,JP,"27"" monitor",2,289.99,shipped,
+00567,2026-04-10,José Álvarez,Dublin,IE,"27"" monitor",9,289.99,pending,
+00568,2026-04-10,Grace Hopper,New York,US,Mechanical keyboard,3,129.00,pending,"Customer said ""leave with neighbour"""
+00569,2026-04-10,山田 太郎,Zürich,CH,"Notebook, A5",7,6.75,shipped,
+00570,2026-04-10,José Álvarez,Zürich,CH,Desk lamp,5,42.50,shipped,
+00571,2026-04-10,Zoë Müller,Dublin,IE,"27"" monitor",1,289.99,shipped,
+00572,2026-04-11,Zoë Müller,Madrid,ES,"Notebook, A5",5,6.75,shipped,
+00573,2026-04-11,Ada Lovelace,New York,US,"USB-C cable, 2m",3,11.20,shipped,
+00574,2026-04-11,山田 太郎,London,UK,Mechanical keyboard,3,129.00,shipped,
+00575,2026-04-11,Ada Lovelace,Zürich,CH,Mechanical keyboard,6,129.00,shipped,
+00576,2026-04-11,Ada Lovelace,Zürich,CH,"27"" monitor",8,289.99,returned,"Customer said ""leave with neighbour"""
+00577,2026-04-11,Alan Turing,Dublin,IE,"27"" monitor",1,289.99,returned,
+00578,2026-04-12,山田 太郎,London,UK,"USB-C cable, 2m",8,11.20,returned,
+00579,2026-04-12,Ada Lovelace,Madrid,ES,Espresso machine,6,349.00,pending,
+00580,2026-04-12,山田 太郎,Madrid,ES,Mechanical keyboard,3,129.00,shipped,
+00581,2026-04-12,Alan Turing,New York,US,Desk lamp,9,42.50,shipped,
+00582,2026-04-12,山田 太郎,Zürich,CH,"Notebook, A5",9,6.75,shipped,"Ring bell twice
+then call"
+00583,2026-04-13,山田 太郎,東京,JP,Mechanical keyboard,4,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00584,2026-04-13,José Álvarez,Madrid,ES,Espresso machine,9,349.00,returned,"Gift, please wrap"
+00585,2026-04-13,José Álvarez,Zürich,CH,"27"" monitor",3,289.99,pending,
+00586,2026-04-13,Grace Hopper,東京,JP,"Notebook, A5",6,6.75,shipped,"Ring bell twice
+then call"
+00587,2026-04-13,Grace Hopper,New York,US,"Notebook, A5",1,6.75,shipped,
+00588,2026-04-13,Zoë Müller,London,UK,Mechanical keyboard,9,129.00,shipped,
+00589,2026-04-14,Alan Turing,東京,JP,"27"" monitor",3,289.99,shipped,"Gift, please wrap"
+00590,2026-04-14,Zoë Müller,London,UK,"27"" monitor",8,289.99,returned,
+00591,2026-04-14,Niamh O'Brien,Dublin,IE,"27"" monitor",8,289.99,shipped,
+00592,2026-04-14,Ada Lovelace,London,UK,Espresso machine,2,349.00,returned,"Ring bell twice
+then call"
+00593,2026-04-14,Zoë Müller,Zürich,CH,Espresso machine,7,349.00,returned,
+00594,2026-04-14,Zoë Müller,Dublin,IE,"USB-C cable, 2m",1,11.20,pending,
+00595,2026-04-15,Niamh O'Brien,Zürich,CH,"USB-C cable, 2m",4,11.20,shipped,
+00596,2026-04-15,Niamh O'Brien,New York,US,"27"" monitor",5,289.99,pending,
+00597,2026-04-15,Alan Turing,New York,US,Mechanical keyboard,8,129.00,pending,
+00598,2026-04-15,Grace Hopper,Zürich,CH,"27"" monitor",6,289.99,shipped,
+00599,2026-04-15,山田 太郎,New York,US,Desk lamp,8,42.50,shipped,"Customer said ""leave with neighbour"""
+00600,2026-04-16,山田 太郎,London,UK,Desk lamp,1,42.50,returned,
+00601,2026-04-16,José Álvarez,Madrid,ES,Desk lamp,1,42.50,shipped,
+00602,2026-04-16,José Álvarez,London,UK,Desk lamp,3,42.50,pending,
+00603,2026-04-16,Niamh O'Brien,New York,US,"Notebook, A5",2,6.75,returned,
+00604,2026-04-16,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",6,11.20,shipped,"Customer said ""leave with neighbour"""
+00605,2026-04-16,Ada Lovelace,New York,US,Desk lamp,1,42.50,shipped,"Gift, please wrap"
+00606,2026-04-17,Niamh O'Brien,東京,JP,Desk lamp,2,42.50,shipped,
+00607,2026-04-17,Grace Hopper,Zürich,CH,Espresso machine,2,349.00,returned,
+00608,2026-04-17,Ada Lovelace,東京,JP,"Notebook, A5",3,6.75,shipped,"Ring bell twice
+then call"
+00609,2026-04-17,Grace Hopper,東京,JP,Desk lamp,9,42.50,pending,
+00610,2026-04-17,Zoë Müller,London,UK,"27"" monitor",4,289.99,shipped,
+00611,2026-04-17,Ada Lovelace,Dublin,IE,Desk lamp,5,42.50,pending,
+00612,2026-04-18,Ada Lovelace,London,UK,Desk lamp,7,42.50,pending,
+00613,2026-04-18,Ada Lovelace,London,UK,"27"" monitor",8,289.99,pending,"Gift, please wrap"
+00614,2026-04-18,Niamh O'Brien,Zürich,CH,"USB-C cable, 2m",5,11.20,returned,
+00615,2026-04-18,Niamh O'Brien,Zürich,CH,Mechanical keyboard,7,129.00,shipped,
+00616,2026-04-18,Alan Turing,Madrid,ES,"Notebook, A5",1,6.75,shipped,"Customer said ""leave with neighbour"""
+00617,2026-04-18,Niamh O'Brien,東京,JP,"27"" monitor",4,289.99,shipped,"Ring bell twice
+then call"
+00618,2026-04-19,Ada Lovelace,London,UK,Espresso machine,1,349.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00619,2026-04-19,Katherine Johnson,東京,JP,"27"" monitor",9,289.99,pending,
+00620,2026-04-19,Katherine Johnson,東京,JP,Espresso machine,8,349.00,pending,"Customer said ""leave with neighbour"""
+00621,2026-04-19,Zoë Müller,東京,JP,"Notebook, A5",7,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00622,2026-04-19,José Álvarez,London,UK,"Notebook, A5",6,6.75,shipped,"Ring bell twice
+then call"
+00623,2026-04-20,Zoë Müller,東京,JP,"USB-C cable, 2m",5,11.20,pending,
+00624,2026-04-20,Katherine Johnson,Dublin,IE,"27"" monitor",4,289.99,shipped,
+00625,2026-04-20,Zoë Müller,東京,JP,"27"" monitor",9,289.99,shipped,
+00626,2026-04-20,Alan Turing,New York,US,"USB-C cable, 2m",3,11.20,returned,
+00627,2026-04-20,Ada Lovelace,Dublin,IE,"USB-C cable, 2m",6,11.20,returned,
+00628,2026-04-20,Niamh O'Brien,Madrid,ES,Espresso machine,3,349.00,pending,
+00629,2026-04-21,山田 太郎,London,UK,"27"" monitor",9,289.99,pending,
+00630,2026-04-21,José Álvarez,Dublin,IE,Espresso machine,7,349.00,pending,
+00631,2026-04-21,Katherine Johnson,Dublin,IE,Espresso machine,8,349.00,shipped,"Gift, please wrap"
+00632,2026-04-21,Alan Turing,New York,US,Espresso machine,6,349.00,returned,"Gift, please wrap"
+00633,2026-04-21,山田 太郎,Dublin,IE,Desk lamp,9,42.50,pending,
+00634,2026-04-21,Zoë Müller,Zürich,CH,Espresso machine,1,349.00,pending,
+00635,2026-04-22,José Álvarez,東京,JP,Desk lamp,9,42.50,pending,
+00636,2026-04-22,José Álvarez,Zürich,CH,Desk lamp,8,42.50,shipped,"Gift, please wrap"
+00637,2026-04-22,Grace Hopper,Dublin,IE,"Notebook, A5",4,6.75,shipped,
+00638,2026-04-22,山田 太郎,Zürich,CH,Mechanical keyboard,1,129.00,returned,
+00639,2026-04-22,José Álvarez,Zürich,CH,Espresso machine,7,349.00,returned,"Ring bell twice
+then call"
+00640,2026-04-23,山田 太郎,東京,JP,"27"" monitor",4,289.99,returned,"Customer said ""leave with neighbour"""
+00641,2026-04-23,Zoë Müller,New York,US,Mechanical keyboard,6,129.00,shipped,"Ring bell twice
+then call"
+00642,2026-04-23,Grace Hopper,New York,US,"27"" monitor",2,289.99,returned,
+00643,2026-04-23,Niamh O'Brien,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+00644,2026-04-23,Katherine Johnson,東京,JP,Mechanical keyboard,8,129.00,returned,
+00645,2026-04-23,Grace Hopper,Madrid,ES,Desk lamp,8,42.50,returned,
+00646,2026-04-24,Ada Lovelace,New York,US,Mechanical keyboard,4,129.00,shipped,
+00647,2026-04-24,José Álvarez,東京,JP,Espresso machine,9,349.00,pending,
+00648,2026-04-24,Grace Hopper,Madrid,ES,Espresso machine,4,349.00,shipped,"Customer said ""leave with neighbour"""
+00649,2026-04-24,Katherine Johnson,London,UK,Espresso machine,2,349.00,shipped,"Customer said ""leave with neighbour"""
+00650,2026-04-24,Zoë Müller,Madrid,ES,Espresso machine,6,349.00,returned,
+00651,2026-04-24,Niamh O'Brien,東京,JP,"USB-C cable, 2m",3,11.20,returned,
+00652,2026-04-25,山田 太郎,Dublin,IE,Desk lamp,6,42.50,shipped,"Gift, please wrap"
+00653,2026-04-25,José Álvarez,London,UK,Desk lamp,9,42.50,pending,
+00654,2026-04-25,José Álvarez,Zürich,CH,"Notebook, A5",5,6.75,returned,"Gift, please wrap"
+00655,2026-04-25,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",5,11.20,pending,
+00656,2026-04-25,José Álvarez,Madrid,ES,"Notebook, A5",5,6.75,shipped,
+00657,2026-04-25,山田 太郎,London,UK,Desk lamp,8,42.50,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00658,2026-04-26,山田 太郎,東京,JP,Desk lamp,6,42.50,shipped,
+00659,2026-04-26,Ada Lovelace,Dublin,IE,Mechanical keyboard,6,129.00,shipped,"Gift, please wrap"
+00660,2026-04-26,山田 太郎,London,UK,"Notebook, A5",1,6.75,pending,
+00661,2026-04-26,Zoë Müller,Madrid,ES,"27"" monitor",4,289.99,returned,
+00662,2026-04-26,Zoë Müller,Dublin,IE,"Notebook, A5",4,6.75,shipped,
+00663,2026-04-27,Grace Hopper,Madrid,ES,"USB-C cable, 2m",1,11.20,shipped,
+00664,2026-04-27,Alan Turing,東京,JP,"Notebook, A5",1,6.75,shipped,
+00665,2026-04-27,José Álvarez,New York,US,"USB-C cable, 2m",4,11.20,shipped,
+00666,2026-04-27,Grace Hopper,Dublin,IE,Desk lamp,8,42.50,shipped,
+00667,2026-04-27,Niamh O'Brien,London,UK,Espresso machine,4,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00668,2026-04-27,Niamh O'Brien,Madrid,ES,"USB-C cable, 2m",3,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00669,2026-04-28,Alan Turing,New York,US,Espresso machine,8,349.00,pending,
+00670,2026-04-28,Alan Turing,東京,JP,"27"" monitor",5,289.99,pending,
+00671,2026-04-28,Alan Turing,東京,JP,Desk lamp,4,42.50,returned,
+00672,2026-04-28,Alan Turing,Zürich,CH,"Notebook, A5",5,6.75,shipped,"Ring bell twice
+then call"
+00673,2026-04-28,Grace Hopper,東京,JP,"USB-C cable, 2m",4,11.20,returned,
+00674,2026-04-28,Niamh O'Brien,Dublin,IE,Desk lamp,6,42.50,returned,
+00675,2026-04-29,Grace Hopper,London,UK,"27"" monitor",4,289.99,shipped,
+00676,2026-04-29,Ada Lovelace,Madrid,ES,"27"" monitor",8,289.99,shipped,
+00677,2026-04-29,José Álvarez,Madrid,ES,"27"" monitor",9,289.99,shipped,
+00678,2026-04-29,José Álvarez,New York,US,"Notebook, A5",4,6.75,pending,
+00679,2026-04-29,Grace Hopper,東京,JP,Mechanical keyboard,1,129.00,pending,
+00680,2026-04-30,José Álvarez,New York,US,"USB-C cable, 2m",1,11.20,shipped,
+00681,2026-04-30,Katherine Johnson,Zürich,CH,"Notebook, A5",4,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00682,2026-04-30,Grace Hopper,Zürich,CH,Desk lamp,5,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00683,2026-04-30,Grace Hopper,東京,JP,"Notebook, A5",9,6.75,shipped,
+00684,2026-04-30,Katherine Johnson,東京,JP,"Notebook, A5",1,6.75,shipped,
+00685,2026-04-30,Grace Hopper,東京,JP,Mechanical keyboard,7,129.00,shipped,
+00686,2026-05-01,Grace Hopper,東京,JP,"27"" monitor",6,289.99,shipped,
+00687,2026-05-01,Grace Hopper,New York,US,"USB-C cable, 2m",6,11.20,shipped,"Ring bell twice
+then call"
+00688,2026-05-01,Alan Turing,Madrid,ES,"27"" monitor",5,289.99,shipped,
+00689,2026-05-01,Alan Turing,New York,US,Espresso machine,8,349.00,pending,"Gift, please wrap"
+00690,2026-05-01,山田 太郎,東京,JP,Espresso machine,8,349.00,shipped,
+00691,2026-05-01,Ada Lovelace,東京,JP,Mechanical keyboard,9,129.00,pending,
+00692,2026-05-02,Niamh O'Brien,New York,US,"27"" monitor",9,289.99,shipped,
+00693,2026-05-02,Zoë Müller,New York,US,"USB-C cable, 2m",2,11.20,shipped,
+00694,2026-05-02,Zoë Müller,London,UK,"Notebook, A5",4,6.75,shipped,
+00695,2026-05-02,Ada Lovelace,New York,US,"27"" monitor",7,289.99,returned,"Customer said ""leave with neighbour"""
+00696,2026-05-02,José Álvarez,東京,JP,Espresso machine,2,349.00,shipped,"Ring bell twice
+then call"
+00697,2026-05-02,Zoë Müller,東京,JP,Desk lamp,4,42.50,shipped,
+00698,2026-05-03,山田 太郎,London,UK,Mechanical keyboard,2,129.00,shipped,
+00699,2026-05-03,Alan Turing,東京,JP,"USB-C cable, 2m",5,11.20,pending,
+00700,2026-05-03,Alan Turing,Madrid,ES,Mechanical keyboard,1,129.00,pending,
+00701,2026-05-03,Grace Hopper,Madrid,ES,Espresso machine,4,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00702,2026-05-03,Alan Turing,東京,JP,"USB-C cable, 2m",3,11.20,pending,
+00703,2026-05-04,Zoë Müller,New York,US,Desk lamp,6,42.50,shipped,
+00704,2026-05-04,Katherine Johnson,Madrid,ES,Espresso machine,9,349.00,pending,
+00705,2026-05-04,Grace Hopper,東京,JP,"USB-C cable, 2m",4,11.20,shipped,
+00706,2026-05-04,山田 太郎,Madrid,ES,Espresso machine,3,349.00,returned,"Ring bell twice
+then call"
+00707,2026-05-04,Alan Turing,Dublin,IE,"Notebook, A5",5,6.75,pending,
+00708,2026-05-04,Alan Turing,Dublin,IE,"Notebook, A5",7,6.75,returned,"Ring bell twice
+then call"
+00709,2026-05-05,Grace Hopper,東京,JP,"27"" monitor",2,289.99,pending,
+00710,2026-05-05,Katherine Johnson,New York,US,Desk lamp,9,42.50,shipped,
+00711,2026-05-05,Ada Lovelace,東京,JP,"USB-C cable, 2m",7,11.20,returned,"Ring bell twice
+then call"
+00712,2026-05-05,Niamh O'Brien,Dublin,IE,"27"" monitor",7,289.99,shipped,
+00713,2026-05-05,山田 太郎,Dublin,IE,"USB-C cable, 2m",7,11.20,pending,
+00714,2026-05-05,Ada Lovelace,Zürich,CH,"Notebook, A5",2,6.75,returned,
+00715,2026-05-06,José Álvarez,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+00716,2026-05-06,Grace Hopper,東京,JP,Desk lamp,6,42.50,returned,
+00717,2026-05-06,José Álvarez,東京,JP,Espresso machine,6,349.00,shipped,
+00718,2026-05-06,Katherine Johnson,New York,US,"USB-C cable, 2m",7,11.20,shipped,
+00719,2026-05-06,Ada Lovelace,New York,US,"USB-C cable, 2m",7,11.20,shipped,
+00720,2026-05-07,Alan Turing,Zürich,CH,"27"" monitor",6,289.99,shipped,
+00721,2026-05-07,Niamh O'Brien,Zürich,CH,Mechanical keyboard,5,129.00,returned,
+00722,2026-05-07,Zoë Müller,東京,JP,Mechanical keyboard,3,129.00,returned,"Gift, please wrap"
+00723,2026-05-07,Alan Turing,London,UK,Espresso machine,2,349.00,shipped,
+00724,2026-05-07,José Álvarez,東京,JP,"USB-C cable, 2m",6,11.20,shipped,"Gift, please wrap"
+00725,2026-05-07,Niamh O'Brien,Dublin,IE,Mechanical keyboard,3,129.00,pending,"Ring bell twice
+then call"
+00726,2026-05-08,山田 太郎,Madrid,ES,Espresso machine,8,349.00,pending,
+00727,2026-05-08,Niamh O'Brien,Zürich,CH,"27"" monitor",9,289.99,shipped,"Ring bell twice
+then call"
+00728,2026-05-08,山田 太郎,Madrid,ES,"Notebook, A5",1,6.75,shipped,"Ring bell twice
+then call"
+00729,2026-05-08,Niamh O'Brien,London,UK,Mechanical keyboard,8,129.00,pending,"Gift, please wrap"
+00730,2026-05-08,Katherine Johnson,New York,US,"USB-C cable, 2m",1,11.20,pending,
+00731,2026-05-08,José Álvarez,New York,US,Espresso machine,3,349.00,shipped,"Customer said ""leave with neighbour"""
+00732,2026-05-09,Ada Lovelace,東京,JP,Mechanical keyboard,7,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00733,2026-05-09,José Álvarez,東京,JP,"USB-C cable, 2m",4,11.20,pending,"Gift, please wrap"
+00734,2026-05-09,Niamh O'Brien,London,UK,"Notebook, A5",2,6.75,returned,
+00735,2026-05-09,José Álvarez,Dublin,IE,"27"" monitor",6,289.99,shipped,"Customer said ""leave with neighbour"""
+00736,2026-05-09,山田 太郎,Madrid,ES,Espresso machine,3,349.00,shipped,"Gift, please wrap"
+00737,2026-05-09,José Álvarez,London,UK,Desk lamp,9,42.50,shipped,"Ring bell twice
+then call"
+00738,2026-05-10,José Álvarez,Zürich,CH,Espresso machine,7,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00739,2026-05-10,José Álvarez,New York,US,"27"" monitor",8,289.99,shipped,"Customer said ""leave with neighbour"""
+00740,2026-05-10,Niamh O'Brien,Zürich,CH,"Notebook, A5",2,6.75,pending,
+00741,2026-05-10,Niamh O'Brien,Madrid,ES,"27"" monitor",8,289.99,pending,
+00742,2026-05-10,Katherine Johnson,New York,US,Mechanical keyboard,9,129.00,returned,"Ring bell twice
+then call"
+00743,2026-05-11,Ada Lovelace,New York,US,"27"" monitor",3,289.99,pending,"Gift, please wrap"
+00744,2026-05-11,Niamh O'Brien,Madrid,ES,"USB-C cable, 2m",2,11.20,pending,
+00745,2026-05-11,Niamh O'Brien,Zürich,CH,"USB-C cable, 2m",9,11.20,pending,"Ring bell twice
+then call"
+00746,2026-05-11,Katherine Johnson,London,UK,"27"" monitor",1,289.99,shipped,"Gift, please wrap"
+00747,2026-05-11,José Álvarez,Dublin,IE,Mechanical keyboard,6,129.00,pending,
+00748,2026-05-11,Grace Hopper,New York,US,Espresso machine,7,349.00,shipped,
+00749,2026-05-12,Alan Turing,New York,US,"USB-C cable, 2m",2,11.20,returned,
+00750,2026-05-12,Niamh O'Brien,Dublin,IE,"27"" monitor",7,289.99,returned,
+00751,2026-05-12,Alan Turing,Zürich,CH,Desk lamp,9,42.50,returned,"Ring bell twice
+then call"
+00752,2026-05-12,Zoë Müller,Zürich,CH,Desk lamp,6,42.50,shipped,
+00753,2026-05-12,Ada Lovelace,London,UK,Mechanical keyboard,4,129.00,returned,
+00754,2026-05-12,José Álvarez,New York,US,Mechanical keyboard,3,129.00,shipped,
+00755,2026-05-13,Grace Hopper,Dublin,IE,Desk lamp,5,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00756,2026-05-13,José Álvarez,Dublin,IE,"Notebook, A5",3,6.75,returned,"Customer said ""leave with neighbour"""
+00757,2026-05-13,Grace Hopper,Zürich,CH,"USB-C cable, 2m",9,11.20,pending,"Customer said ""leave with neighbour"""
+00758,2026-05-13,José Álvarez,New York,US,Desk lamp,2,42.50,pending,"Ring bell twice
+then call"
+00759,2026-05-13,山田 太郎,東京,JP,Espresso machine,1,349.00,shipped,
+00760,2026-05-14,Ada Lovelace,Zürich,CH,Desk lamp,8,42.50,shipped,
+00761,2026-05-14,Ada Lovelace,Zürich,CH,Mechanical keyboard,8,129.00,shipped,
+00762,2026-05-14,Grace Hopper,東京,JP,"Notebook, A5",8,6.75,shipped,
+00763,2026-05-14,山田 太郎,Dublin,IE,"27"" monitor",9,289.99,shipped,
+00764,2026-05-14,José Álvarez,東京,JP,Desk lamp,9,42.50,shipped,
+00765,2026-05-14,José Álvarez,New York,US,Espresso machine,7,349.00,pending,
+00766,2026-05-15,Grace Hopper,Dublin,IE,"27"" monitor",2,289.99,returned,
+00767,2026-05-15,Niamh O'Brien,東京,JP,Mechanical keyboard,4,129.00,shipped,
+00768,2026-05-15,José Álvarez,東京,JP,"27"" monitor",2,289.99,returned,"Customer said ""leave with neighbour"""
+00769,2026-05-15,Katherine Johnson,New York,US,"Notebook, A5",8,6.75,shipped,
+00770,2026-05-15,Grace Hopper,東京,JP,Desk lamp,7,42.50,shipped,
+00771,2026-05-15,Ada Lovelace,New York,US,Espresso machine,8,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00772,2026-05-16,José Álvarez,Dublin,IE,Desk lamp,4,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00773,2026-05-16,Ada Lovelace,London,UK,"USB-C cable, 2m",2,11.20,pending,
+00774,2026-05-16,José Álvarez,Madrid,ES,Espresso machine,9,349.00,pending,"Ring bell twice
+then call"
+00775,2026-05-16,山田 太郎,New York,US,Mechanical keyboard,6,129.00,pending,
+00776,2026-05-16,Alan Turing,London,UK,"USB-C cable, 2m",6,11.20,returned,
+00777,2026-05-16,Grace Hopper,Dublin,IE,"Notebook, A5",6,6.75,shipped,
+00778,2026-05-17,Katherine Johnson,Zürich,CH,"Notebook, A5",2,6.75,pending,
+00779,2026-05-17,Grace Hopper,Madrid,ES,Desk lamp,9,42.50,pending,"Gift, please wrap"
+00780,2026-05-17,山田 太郎,Madrid,ES,Desk lamp,5,42.50,shipped,
+00781,2026-05-17,Niamh O'Brien,Dublin,IE,"27"" monitor",7,289.99,shipped,
+00782,2026-05-17,Ada Lovelace,New York,US,Desk lamp,2,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00783,2026-05-18,Niamh O'Brien,東京,JP,Mechanical keyboard,1,129.00,shipped,
+00784,2026-05-18,Zoë Müller,Madrid,ES,Espresso machine,9,349.00,shipped,
+00785,2026-05-18,Katherine Johnson,Zürich,CH,Mechanical keyboard,8,129.00,shipped,
+00786,2026-05-18,山田 太郎,New York,US,Desk lamp,7,42.50,shipped,
+00787,2026-05-18,Zoë Müller,東京,JP,Desk lamp,8,42.50,returned,"Customer said ""leave with neighbour"""
+00788,2026-05-18,Katherine Johnson,東京,JP,"USB-C cable, 2m",2,11.20,shipped,
+00789,2026-05-19,Zoë Müller,New York,US,"Notebook, A5",8,6.75,returned,"Customer said ""leave with neighbour"""
+00790,2026-05-19,Katherine Johnson,New York,US,Espresso machine,7,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00791,2026-05-19,Ada Lovelace,New York,US,Desk lamp,7,42.50,shipped,"Ring bell twice
+then call"
+00792,2026-05-19,Ada Lovelace,Dublin,IE,"USB-C cable, 2m",4,11.20,shipped,
+00793,2026-05-19,Katherine Johnson,London,UK,Espresso machine,1,349.00,returned,
+00794,2026-05-19,Ada Lovelace,New York,US,"USB-C cable, 2m",9,11.20,returned,
+00795,2026-05-20,Katherine Johnson,London,UK,Desk lamp,1,42.50,returned,
+00796,2026-05-20,Alan Turing,Dublin,IE,Espresso machine,3,349.00,shipped,"Customer said ""leave with neighbour"""
+00797,2026-05-20,Grace Hopper,東京,JP,"27"" monitor",9,289.99,returned,
+00798,2026-05-20,Grace Hopper,London,UK,Espresso machine,9,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00799,2026-05-20,José Álvarez,London,UK,"USB-C cable, 2m",8,11.20,returned,"Ring bell twice
+then call"
+00800,2026-05-21,Zoë Müller,London,UK,Mechanical keyboard,1,129.00,shipped,"Gift, please wrap"
+00801,2026-05-21,Grace Hopper,Madrid,ES,Desk lamp,4,42.50,returned,
+00802,2026-05-21,山田 太郎,東京,JP,Espresso machine,2,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00803,2026-05-21,Grace Hopper,New York,US,Espresso machine,6,349.00,pending,
+00804,2026-05-21,Alan Turing,Zürich,CH,"27"" monitor",8,289.99,pending,
+00805,2026-05-21,Grace Hopper,London,UK,Espresso machine,1,349.00,shipped,"Ring bell twice
+then call"
+00806,2026-05-22,Zoë Müller,Dublin,IE,Mechanical keyboard,9,129.00,returned,
+00807,2026-05-22,Zoë Müller,Madrid,ES,Mechanical keyboard,2,129.00,shipped,
+00808,2026-05-22,Ada Lovelace,Dublin,IE,"USB-C cable, 2m",3,11.20,returned,
+00809,2026-05-22,José Álvarez,New York,US,Mechanical keyboard,8,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00810,2026-05-22,José Álvarez,New York,US,"27"" monitor",6,289.99,shipped,
+00811,2026-05-22,Alan Turing,Madrid,ES,Espresso machine,8,349.00,shipped,"Ring bell twice
+then call"
+00812,2026-05-23,山田 太郎,Dublin,IE,"Notebook, A5",5,6.75,shipped,
+00813,2026-05-23,Ada Lovelace,Madrid,ES,Mechanical keyboard,6,129.00,shipped,"Gift, please wrap"
+00814,2026-05-23,Ada Lovelace,Zürich,CH,"27"" monitor",4,289.99,pending,
+00815,2026-05-23,Grace Hopper,東京,JP,Desk lamp,1,42.50,pending,
+00816,2026-05-23,山田 太郎,Dublin,IE,"27"" monitor",2,289.99,shipped,
+00817,2026-05-23,Ada Lovelace,New York,US,Desk lamp,9,42.50,shipped,
+00818,2026-05-24,Grace Hopper,東京,JP,"USB-C cable, 2m",4,11.20,shipped,
+00819,2026-05-24,José Álvarez,London,UK,"USB-C cable, 2m",7,11.20,shipped,
+00820,2026-05-24,Alan Turing,東京,JP,"Notebook, A5",5,6.75,returned,
+00821,2026-05-24,Ada Lovelace,Zürich,CH,"27"" monitor",2,289.99,shipped,"Ring bell twice
+then call"
+00822,2026-05-24,Alan Turing,Zürich,CH,Mechanical keyboard,2,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00823,2026-05-25,Grace Hopper,Madrid,ES,"27"" monitor",2,289.99,shipped,"Gift, please wrap"
+00824,2026-05-25,山田 太郎,London,UK,Espresso machine,2,349.00,shipped,"Gift, please wrap"
+00825,2026-05-25,Katherine Johnson,London,UK,"USB-C cable, 2m",9,11.20,pending,
+00826,2026-05-25,José Álvarez,New York,US,Espresso machine,5,349.00,returned,
+00827,2026-05-25,Alan Turing,Dublin,IE,"USB-C cable, 2m",8,11.20,shipped,
+00828,2026-05-25,Zoë Müller,Zürich,CH,"27"" monitor",1,289.99,returned,
+00829,2026-05-26,山田 太郎,London,UK,Desk lamp,6,42.50,pending,"Customer said ""leave with neighbour"""
+00830,2026-05-26,Grace Hopper,London,UK,Desk lamp,2,42.50,shipped,"Ring bell twice
+then call"
+00831,2026-05-26,José Álvarez,Dublin,IE,Mechanical keyboard,5,129.00,shipped,
+00832,2026-05-26,Grace Hopper,New York,US,"Notebook, A5",1,6.75,returned,
+00833,2026-05-26,Zoë Müller,Dublin,IE,Espresso machine,1,349.00,shipped,
+00834,2026-05-26,Alan Turing,London,UK,"27"" monitor",6,289.99,pending,"Gift, please wrap"
+00835,2026-05-27,Alan Turing,Dublin,IE,Desk lamp,6,42.50,pending,
+00836,2026-05-27,Grace Hopper,Zürich,CH,Desk lamp,4,42.50,shipped,
+00837,2026-05-27,Zoë Müller,Madrid,ES,Espresso machine,4,349.00,shipped,
+00838,2026-05-27,Katherine Johnson,Zürich,CH,Desk lamp,5,42.50,shipped,
+00839,2026-05-27,Niamh O'Brien,London,UK,"USB-C cable, 2m",6,11.20,shipped,
+00840,2026-05-28,Katherine Johnson,London,UK,"Notebook, A5",8,6.75,shipped,
+00841,2026-05-28,Katherine Johnson,Madrid,ES,Mechanical keyboard,2,129.00,returned,
+00842,2026-05-28,Alan Turing,Madrid,ES,"Notebook, A5",4,6.75,returned,
+00843,2026-05-28,Zoë Müller,London,UK,Espresso machine,2,349.00,pending,
+00844,2026-05-28,Zoë Müller,Madrid,ES,"Notebook, A5",6,6.75,shipped,
+00845,2026-05-28,Katherine Johnson,東京,JP,Desk lamp,4,42.50,returned,
+00846,2026-05-29,Ada Lovelace,London,UK,"Notebook, A5",4,6.75,shipped,"Gift, please wrap"
+00847,2026-05-29,Grace Hopper,Zürich,CH,Desk lamp,2,42.50,returned,
+00848,2026-05-29,Alan Turing,Madrid,ES,"Notebook, A5",2,6.75,returned,"Ring bell twice
+then call"
+00849,2026-05-29,Zoë Müller,Zürich,CH,Espresso machine,5,349.00,pending,
+00850,2026-05-29,Katherine Johnson,London,UK,"USB-C cable, 2m",8,11.20,pending,
+00851,2026-05-29,Ada Lovelace,東京,JP,Espresso machine,8,349.00,shipped,"Gift, please wrap"
+00852,2026-05-30,Katherine Johnson,Dublin,IE,Desk lamp,3,42.50,pending,
+00853,2026-05-30,Ada Lovelace,Madrid,ES,"27"" monitor",6,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00854,2026-05-30,Katherine Johnson,New York,US,Espresso machine,2,349.00,returned,
+00855,2026-05-30,Katherine Johnson,London,UK,"27"" monitor",3,289.99,shipped,
+00856,2026-05-30,Zoë Müller,Dublin,IE,"27"" monitor",2,289.99,returned,
+00857,2026-05-30,Ada Lovelace,Dublin,IE,Desk lamp,6,42.50,returned,
+00858,2026-05-31,山田 太郎,London,UK,"Notebook, A5",9,6.75,returned,"Ring bell twice
+then call"
+00859,2026-05-31,Zoë Müller,New York,US,Mechanical keyboard,4,129.00,returned,
+00860,2026-05-31,José Álvarez,Zürich,CH,"Notebook, A5",4,6.75,pending,
+00861,2026-05-31,山田 太郎,Madrid,ES,Desk lamp,7,42.50,shipped,"Customer said ""leave with neighbour"""
+00862,2026-05-31,Zoë Müller,Zürich,CH,Desk lamp,1,42.50,shipped,"Customer said ""leave with neighbour"""
+00863,2026-06-01,Katherine Johnson,Zürich,CH,Mechanical keyboard,8,129.00,returned,
+00864,2026-06-01,Grace Hopper,Zürich,CH,Desk lamp,5,42.50,returned,
+00865,2026-06-01,Alan Turing,New York,US,Mechanical keyboard,6,129.00,shipped,
+00866,2026-06-01,Alan Turing,New York,US,"Notebook, A5",2,6.75,returned,
+00867,2026-06-01,Zoë Müller,Zürich,CH,Mechanical keyboard,3,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00868,2026-06-01,Ada Lovelace,Madrid,ES,Espresso machine,7,349.00,shipped,
+00869,2026-06-02,José Álvarez,Zürich,CH,Espresso machine,3,349.00,shipped,
+00870,2026-06-02,Niamh O'Brien,London,UK,Mechanical keyboard,5,129.00,shipped,
+00871,2026-06-02,山田 太郎,New York,US,"Notebook, A5",9,6.75,shipped,
+00872,2026-06-02,José Álvarez,London,UK,Mechanical keyboard,7,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00873,2026-06-02,Zoë Müller,Zürich,CH,"USB-C cable, 2m",7,11.20,pending,"Gift, please wrap"
+00874,2026-06-02,Grace Hopper,Zürich,CH,"USB-C cable, 2m",1,11.20,returned,
+00875,2026-06-03,Ada Lovelace,Dublin,IE,"27"" monitor",8,289.99,returned,
+00876,2026-06-03,Alan Turing,Dublin,IE,"USB-C cable, 2m",8,11.20,pending,
+00877,2026-06-03,Zoë Müller,Madrid,ES,Espresso machine,9,349.00,returned,
+00878,2026-06-03,Zoë Müller,New York,US,"USB-C cable, 2m",6,11.20,pending,
+00879,2026-06-03,山田 太郎,Dublin,IE,"Notebook, A5",3,6.75,shipped,"Ring bell twice
+then call"
+00880,2026-06-04,Grace Hopper,New York,US,"27"" monitor",1,289.99,shipped,
+00881,2026-06-04,Grace Hopper,東京,JP,"Notebook, A5",8,6.75,returned,
+00882,2026-06-04,山田 太郎,東京,JP,Mechanical keyboard,6,129.00,returned,
+00883,2026-06-04,Ada Lovelace,New York,US,"Notebook, A5",3,6.75,returned,
+00884,2026-06-04,José Álvarez,London,UK,"USB-C cable, 2m",9,11.20,shipped,"Ring bell twice
+then call"
+00885,2026-06-04,Zoë Müller,New York,US,"USB-C cable, 2m",6,11.20,pending,"Ring bell twice
+then call"
+00886,2026-06-05,Grace Hopper,Zürich,CH,Desk lamp,8,42.50,shipped,
+00887,2026-06-05,Niamh O'Brien,London,UK,Mechanical keyboard,9,129.00,pending,
+00888,2026-06-05,Alan Turing,London,UK,Espresso machine,2,349.00,shipped,
+00889,2026-06-05,Alan Turing,New York,US,Desk lamp,5,42.50,shipped,
+00890,2026-06-05,Grace Hopper,London,UK,Espresso machine,2,349.00,shipped,
+00891,2026-06-05,Grace Hopper,Madrid,ES,"27"" monitor",9,289.99,pending,
+00892,2026-06-06,Katherine Johnson,Zürich,CH,"Notebook, A5",5,6.75,pending,
+00893,2026-06-06,Alan Turing,London,UK,"27"" monitor",5,289.99,shipped,
+00894,2026-06-06,José Álvarez,東京,JP,Espresso machine,3,349.00,pending,
+00895,2026-06-06,Alan Turing,東京,JP,"Notebook, A5",4,6.75,shipped,
+00896,2026-06-06,Niamh O'Brien,Dublin,IE,"Notebook, A5",5,6.75,shipped,
+00897,2026-06-06,Katherine Johnson,Zürich,CH,Espresso machine,2,349.00,shipped,"Customer said ""leave with neighbour"""
+00898,2026-06-07,Katherine Johnson,New York,US,Desk lamp,8,42.50,shipped,"Customer said ""leave with neighbour"""
+00899,2026-06-07,Katherine Johnson,London,UK,"USB-C cable, 2m",7,11.20,shipped,
+00900,2026-06-07,Zoë Müller,New York,US,Mechanical keyboard,2,129.00,returned,
+00901,2026-06-07,Niamh O'Brien,Zürich,CH,Mechanical keyboard,9,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00902,2026-06-07,Zoë Müller,London,UK,Espresso machine,1,349.00,shipped,"Gift, please wrap"
+00903,2026-06-08,Katherine Johnson,Zürich,CH,Desk lamp,4,42.50,shipped,
+00904,2026-06-08,José Álvarez,Zürich,CH,"USB-C cable, 2m",3,11.20,shipped,
+00905,2026-06-08,山田 太郎,New York,US,"Notebook, A5",5,6.75,returned,
+00906,2026-06-08,José Álvarez,東京,JP,"USB-C cable, 2m",1,11.20,pending,
+00907,2026-06-08,山田 太郎,Zürich,CH,Espresso machine,9,349.00,shipped,
+00908,2026-06-08,Zoë Müller,New York,US,"USB-C cable, 2m",8,11.20,shipped,
+00909,2026-06-09,山田 太郎,Zürich,CH,Espresso machine,8,349.00,pending,
+00910,2026-06-09,Grace Hopper,London,UK,"USB-C cable, 2m",7,11.20,returned,
+00911,2026-06-09,Zoë Müller,London,UK,"27"" monitor",8,289.99,pending,
+00912,2026-06-09,山田 太郎,Dublin,IE,"Notebook, A5",9,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00913,2026-06-09,Ada Lovelace,Zürich,CH,Mechanical keyboard,2,129.00,returned,
+00914,2026-06-09,Alan Turing,Dublin,IE,"27"" monitor",1,289.99,shipped,
+00915,2026-06-10,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",5,11.20,shipped,"Ring bell twice
+then call"
+00916,2026-06-10,Grace Hopper,Zürich,CH,"Notebook, A5",3,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00917,2026-06-10,Ada Lovelace,London,UK,"USB-C cable, 2m",1,11.20,pending,"Ring bell twice
+then call"
+00918,2026-06-10,Grace Hopper,New York,US,Mechanical keyboard,2,129.00,pending,
+00919,2026-06-10,Niamh O'Brien,東京,JP,Mechanical keyboard,3,129.00,shipped,
+00920,2026-06-11,山田 太郎,Madrid,ES,"Notebook, A5",6,6.75,shipped,
+00921,2026-06-11,Grace Hopper,Madrid,ES,Mechanical keyboard,2,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00922,2026-06-11,Katherine Johnson,Dublin,IE,"Notebook, A5",4,6.75,shipped,"Customer said ""leave with neighbour"""
+00923,2026-06-11,Niamh O'Brien,Zürich,CH,"Notebook, A5",4,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00924,2026-06-11,Grace Hopper,New York,US,"Notebook, A5",9,6.75,pending,
+00925,2026-06-11,Katherine Johnson,London,UK,"27"" monitor",3,289.99,pending,
+00926,2026-06-12,山田 太郎,New York,US,"USB-C cable, 2m",4,11.20,returned,
+00927,2026-06-12,山田 太郎,London,UK,Desk lamp,1,42.50,pending,"Customer said ""leave with neighbour"""
+00928,2026-06-12,山田 太郎,London,UK,Espresso machine,4,349.00,pending,
+00929,2026-06-12,山田 太郎,Zürich,CH,"27"" monitor",6,289.99,returned,
+00930,2026-06-12,Zoë Müller,Zürich,CH,Espresso machine,1,349.00,returned,"Ring bell twice
+then call"
+00931,2026-06-12,Ada Lovelace,東京,JP,Desk lamp,3,42.50,shipped,
+00932,2026-06-13,山田 太郎,Zürich,CH,Mechanical keyboard,7,129.00,returned,
+00933,2026-06-13,山田 太郎,New York,US,Desk lamp,1,42.50,pending,
+00934,2026-06-13,Ada Lovelace,Zürich,CH,Desk lamp,9,42.50,returned,
+00935,2026-06-13,Zoë Müller,Madrid,ES,"Notebook, A5",6,6.75,pending,
+00936,2026-06-13,Grace Hopper,London,UK,Espresso machine,6,349.00,shipped,
+00937,2026-06-13,Grace Hopper,New York,US,"27"" monitor",2,289.99,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+00938,2026-06-14,Katherine Johnson,London,UK,Desk lamp,7,42.50,pending,
+00939,2026-06-14,Katherine Johnson,Madrid,ES,"27"" monitor",6,289.99,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00940,2026-06-14,山田 太郎,Zürich,CH,"USB-C cable, 2m",2,11.20,shipped,
+00941,2026-06-14,Ada Lovelace,Madrid,ES,"Notebook, A5",4,6.75,shipped,
+00942,2026-06-14,山田 太郎,Zürich,CH,Mechanical keyboard,2,129.00,shipped,
+00943,2026-06-15,Niamh O'Brien,東京,JP,Mechanical keyboard,1,129.00,shipped,
+00944,2026-06-15,José Álvarez,London,UK,Desk lamp,9,42.50,pending,
+00945,2026-06-15,Ada Lovelace,New York,US,"USB-C cable, 2m",4,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+00946,2026-06-15,Niamh O'Brien,Madrid,ES,Desk lamp,2,42.50,returned,
+00947,2026-06-15,山田 太郎,Zürich,CH,"27"" monitor",9,289.99,shipped,
+00948,2026-06-15,Ada Lovelace,東京,JP,Mechanical keyboard,3,129.00,returned,"Gift, please wrap"
+00949,2026-06-16,Ada Lovelace,New York,US,Desk lamp,9,42.50,shipped,"Customer said ""leave with neighbour"""
+00950,2026-06-16,Ada Lovelace,Zürich,CH,Espresso machine,4,349.00,shipped,"Gift, please wrap"
+00951,2026-06-16,Zoë Müller,Dublin,IE,"USB-C cable, 2m",9,11.20,returned,
+00952,2026-06-16,Alan Turing,東京,JP,Desk lamp,3,42.50,returned,
+00953,2026-06-16,José Álvarez,Madrid,ES,Desk lamp,5,42.50,shipped,
+00954,2026-06-16,Katherine Johnson,New York,US,Mechanical keyboard,1,129.00,shipped,
+00955,2026-06-17,Alan Turing,Zürich,CH,"USB-C cable, 2m",4,11.20,pending,
+00956,2026-06-17,Zoë Müller,東京,JP,Desk lamp,3,42.50,shipped,"Customer said ""leave with neighbour"""
+00957,2026-06-17,Grace Hopper,Dublin,IE,"USB-C cable, 2m",8,11.20,shipped,
+00958,2026-06-17,Ada Lovelace,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+00959,2026-06-17,Niamh O'Brien,London,UK,Espresso machine,3,349.00,pending,
+00960,2026-06-18,Zoë Müller,New York,US,"USB-C cable, 2m",9,11.20,pending,
+00961,2026-06-18,Zoë Müller,Dublin,IE,Desk lamp,4,42.50,shipped,
+00962,2026-06-18,Niamh O'Brien,Zürich,CH,Mechanical keyboard,5,129.00,pending,
+00963,2026-06-18,Katherine Johnson,Dublin,IE,Desk lamp,2,42.50,shipped,
+00964,2026-06-18,Grace Hopper,東京,JP,"27"" monitor",9,289.99,pending,
+00965,2026-06-18,Katherine Johnson,Madrid,ES,"Notebook, A5",8,6.75,returned,
+00966,2026-06-19,Zoë Müller,Madrid,ES,Mechanical keyboard,8,129.00,shipped,"Gift, please wrap"
+00967,2026-06-19,Grace Hopper,New York,US,Desk lamp,6,42.50,returned,
+00968,2026-06-19,山田 太郎,Madrid,ES,Espresso machine,7,349.00,pending,
+00969,2026-06-19,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",3,11.20,returned,"Customer said ""leave with neighbour"""
+00970,2026-06-19,Ada Lovelace,東京,JP,Espresso machine,8,349.00,pending,"Gift, please wrap"
+00971,2026-06-19,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",7,11.20,pending,
+00972,2026-06-20,Ada Lovelace,東京,JP,"USB-C cable, 2m",3,11.20,pending,"Ring bell twice
+then call"
+00973,2026-06-20,Zoë Müller,Madrid,ES,"27"" monitor",6,289.99,shipped,"Gift, please wrap"
+00974,2026-06-20,Alan Turing,東京,JP,"Notebook, A5",5,6.75,shipped,
+00975,2026-06-20,山田 太郎,London,UK,Mechanical keyboard,8,129.00,returned,
+00976,2026-06-20,Ada Lovelace,Zürich,CH,"27"" monitor",6,289.99,pending,"Ring bell twice
+then call"
+00977,2026-06-20,山田 太郎,Madrid,ES,Espresso machine,5,349.00,returned,"Customer said ""leave with neighbour"""
+00978,2026-06-21,José Álvarez,東京,JP,Mechanical keyboard,1,129.00,pending,
+00979,2026-06-21,Ada Lovelace,London,UK,"27"" monitor",5,289.99,pending,
+00980,2026-06-21,Niamh O'Brien,Madrid,ES,Desk lamp,1,42.50,shipped,
+00981,2026-06-21,Alan Turing,New York,US,Espresso machine,3,349.00,pending,
+00982,2026-06-21,Niamh O'Brien,New York,US,Espresso machine,5,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00983,2026-06-22,Alan Turing,Dublin,IE,Espresso machine,9,349.00,shipped,
+00984,2026-06-22,Ada Lovelace,Madrid,ES,Desk lamp,8,42.50,returned,
+00985,2026-06-22,Alan Turing,London,UK,"USB-C cable, 2m",3,11.20,pending,
+00986,2026-06-22,Alan Turing,London,UK,Espresso machine,2,349.00,shipped,
+00987,2026-06-22,Alan Turing,Zürich,CH,"USB-C cable, 2m",2,11.20,returned,
+00988,2026-06-22,Zoë Müller,London,UK,Desk lamp,6,42.50,shipped,
+00989,2026-06-23,山田 太郎,London,UK,"Notebook, A5",7,6.75,returned,
+00990,2026-06-23,Katherine Johnson,Madrid,ES,Desk lamp,1,42.50,shipped,
+00991,2026-06-23,山田 太郎,New York,US,Desk lamp,1,42.50,returned,"Gift, please wrap"
+00992,2026-06-23,Ada Lovelace,東京,JP,"USB-C cable, 2m",8,11.20,shipped,
+00993,2026-06-23,山田 太郎,Madrid,ES,Espresso machine,7,349.00,shipped,
+00994,2026-06-23,Alan Turing,東京,JP,Mechanical keyboard,8,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+00995,2026-06-24,Ada Lovelace,Madrid,ES,Desk lamp,9,42.50,shipped,
+00996,2026-06-24,Zoë Müller,Madrid,ES,"USB-C cable, 2m",7,11.20,returned,
+00997,2026-06-24,Alan Turing,Madrid,ES,Mechanical keyboard,6,129.00,returned,
+00998,2026-06-24,Ada Lovelace,Zürich,CH,Desk lamp,6,42.50,pending,"Ring bell twice
+then call"
+00999,2026-06-24,山田 太郎,東京,JP,"27"" monitor",3,289.99,returned,
+01000,2026-06-25,Ada Lovelace,London,UK,"Notebook, A5",3,6.75,returned,
+01001,2026-06-25,José Álvarez,東京,JP,"Notebook, A5",9,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01002,2026-06-25,Alan Turing,London,UK,Espresso machine,2,349.00,returned,
+01003,2026-06-25,Niamh O'Brien,London,UK,Mechanical keyboard,8,129.00,pending,
+01004,2026-06-25,山田 太郎,Dublin,IE,"Notebook, A5",2,6.75,shipped,
+01005,2026-06-25,Zoë Müller,Dublin,IE,"27"" monitor",2,289.99,pending,
+01006,2026-06-26,Niamh O'Brien,Zürich,CH,Desk lamp,5,42.50,returned,"Ring bell twice
+then call"
+01007,2026-06-26,Katherine Johnson,Zürich,CH,"Notebook, A5",2,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01008,2026-06-26,José Álvarez,New York,US,"USB-C cable, 2m",1,11.20,shipped,
+01009,2026-06-26,Zoë Müller,Dublin,IE,"Notebook, A5",5,6.75,shipped,
+01010,2026-06-26,Grace Hopper,Madrid,ES,Espresso machine,2,349.00,shipped,
+01011,2026-06-26,Katherine Johnson,Madrid,ES,Mechanical keyboard,2,129.00,pending,
+01012,2026-06-27,Alan Turing,東京,JP,Desk lamp,2,42.50,shipped,"Gift, please wrap"
+01013,2026-06-27,Alan Turing,Zürich,CH,"27"" monitor",3,289.99,shipped,
+01014,2026-06-27,José Álvarez,New York,US,"27"" monitor",1,289.99,shipped,
+01015,2026-06-27,Grace Hopper,東京,JP,"27"" monitor",7,289.99,returned,
+01016,2026-06-27,Katherine Johnson,London,UK,"Notebook, A5",6,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01017,2026-06-27,Katherine Johnson,Madrid,ES,Desk lamp,8,42.50,shipped,
+01018,2026-06-28,Grace Hopper,New York,US,Mechanical keyboard,9,129.00,pending,
+01019,2026-06-28,Katherine Johnson,New York,US,Desk lamp,8,42.50,returned,
+01020,2026-06-28,Grace Hopper,東京,JP,"27"" monitor",9,289.99,returned,"Customer said ""leave with neighbour"""
+01021,2026-06-28,山田 太郎,Zürich,CH,Desk lamp,2,42.50,pending,
+01022,2026-06-28,Katherine Johnson,London,UK,Desk lamp,5,42.50,pending,
+01023,2026-06-29,Alan Turing,東京,JP,Mechanical keyboard,6,129.00,shipped,
+01024,2026-06-29,Grace Hopper,New York,US,"Notebook, A5",5,6.75,returned,"Ring bell twice
+then call"
+01025,2026-06-29,山田 太郎,Zürich,CH,Mechanical keyboard,8,129.00,shipped,"Gift, please wrap"
+01026,2026-06-29,Alan Turing,Dublin,IE,"USB-C cable, 2m",6,11.20,shipped,"Customer said ""leave with neighbour"""
+01027,2026-06-29,José Álvarez,New York,US,"27"" monitor",4,289.99,shipped,
+01028,2026-06-29,Grace Hopper,London,UK,Desk lamp,4,42.50,shipped,
+01029,2026-06-30,José Álvarez,Dublin,IE,Espresso machine,2,349.00,shipped,"Ring bell twice
+then call"
+01030,2026-06-30,Ada Lovelace,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+01031,2026-06-30,山田 太郎,London,UK,"27"" monitor",1,289.99,returned,
+01032,2026-06-30,Alan Turing,Dublin,IE,Mechanical keyboard,1,129.00,shipped,
+01033,2026-06-30,Zoë Müller,New York,US,Espresso machine,2,349.00,pending,"Customer said ""leave with neighbour"""
+01034,2026-06-30,山田 太郎,Dublin,IE,Mechanical keyboard,7,129.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01035,2026-07-01,Niamh O'Brien,London,UK,Espresso machine,2,349.00,pending,"Gift, please wrap"
+01036,2026-07-01,山田 太郎,New York,US,"Notebook, A5",1,6.75,shipped,
+01037,2026-07-01,Niamh O'Brien,Madrid,ES,Mechanical keyboard,3,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01038,2026-07-01,Alan Turing,Zürich,CH,Mechanical keyboard,6,129.00,pending,
+01039,2026-07-01,Alan Turing,東京,JP,Desk lamp,3,42.50,shipped,
+01040,2026-07-02,Grace Hopper,London,UK,Mechanical keyboard,3,129.00,pending,"Gift, please wrap"
+01041,2026-07-02,Grace Hopper,東京,JP,Mechanical keyboard,9,129.00,returned,
+01042,2026-07-02,Ada Lovelace,Madrid,ES,Mechanical keyboard,1,129.00,shipped,
+01043,2026-07-02,Ada Lovelace,New York,US,Desk lamp,4,42.50,pending,
+01044,2026-07-02,Niamh O'Brien,London,UK,"Notebook, A5",7,6.75,pending,
+01045,2026-07-02,Ada Lovelace,London,UK,Desk lamp,8,42.50,shipped,
+01046,2026-07-03,Zoë Müller,東京,JP,Desk lamp,2,42.50,pending,
+01047,2026-07-03,山田 太郎,Zürich,CH,Espresso machine,2,349.00,returned,
+01048,2026-07-03,Katherine Johnson,London,UK,Mechanical keyboard,4,129.00,shipped,
+01049,2026-07-03,山田 太郎,Zürich,CH,"Notebook, A5",2,6.75,returned,
+01050,2026-07-03,Katherine Johnson,東京,JP,Espresso machine,2,349.00,shipped,"Ring bell twice
+then call"
+01051,2026-07-03,Ada Lovelace,London,UK,"27"" monitor",6,289.99,shipped,
+01052,2026-07-04,Zoë Müller,東京,JP,"USB-C cable, 2m",9,11.20,returned,
+01053,2026-07-04,Zoë Müller,New York,US,"USB-C cable, 2m",7,11.20,pending,"Ring bell twice
+then call"
+01054,2026-07-04,Zoë Müller,Madrid,ES,Espresso machine,8,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01055,2026-07-04,Niamh O'Brien,New York,US,"USB-C cable, 2m",2,11.20,shipped,
+01056,2026-07-04,José Álvarez,London,UK,Mechanical keyboard,6,129.00,pending,
+01057,2026-07-04,山田 太郎,Zürich,CH,"USB-C cable, 2m",4,11.20,shipped,
+01058,2026-07-05,Niamh O'Brien,Madrid,ES,"USB-C cable, 2m",2,11.20,shipped,
+01059,2026-07-05,Zoë Müller,London,UK,Espresso machine,5,349.00,shipped,
+01060,2026-07-05,Katherine Johnson,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+01061,2026-07-05,Katherine Johnson,Dublin,IE,"Notebook, A5",5,6.75,shipped,"Customer said ""leave with neighbour"""
+01062,2026-07-05,Alan Turing,Madrid,ES,Desk lamp,2,42.50,returned,
+01063,2026-07-06,Ada Lovelace,New York,US,"USB-C cable, 2m",3,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01064,2026-07-06,山田 太郎,London,UK,Espresso machine,4,349.00,shipped,
+01065,2026-07-06,José Álvarez,東京,JP,"USB-C cable, 2m",6,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01066,2026-07-06,José Álvarez,Zürich,CH,"Notebook, A5",3,6.75,returned,
+01067,2026-07-06,Alan Turing,New York,US,Espresso machine,2,349.00,returned,
+01068,2026-07-06,José Álvarez,Dublin,IE,Desk lamp,2,42.50,shipped,
+01069,2026-07-07,Zoë Müller,London,UK,"USB-C cable, 2m",1,11.20,shipped,
+01070,2026-07-07,José Álvarez,Zürich,CH,Espresso machine,6,349.00,returned,"Ring bell twice
+then call"
+01071,2026-07-07,Zoë Müller,東京,JP,Mechanical keyboard,5,129.00,shipped,
+01072,2026-07-07,Alan Turing,Dublin,IE,"27"" monitor",6,289.99,pending,"Gift, please wrap"
+01073,2026-07-07,Zoë Müller,東京,JP,Mechanical keyboard,5,129.00,shipped,"Gift, please wrap"
+01074,2026-07-07,Niamh O'Brien,London,UK,"Notebook, A5",3,6.75,shipped,"Gift, please wrap"
+01075,2026-07-08,Grace Hopper,Zürich,CH,"27"" monitor",8,289.99,pending,"Gift, please wrap"
+01076,2026-07-08,Niamh O'Brien,Madrid,ES,Desk lamp,9,42.50,pending,
+01077,2026-07-08,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",5,11.20,returned,
+01078,2026-07-08,Zoë Müller,Dublin,IE,"USB-C cable, 2m",8,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01079,2026-07-08,山田 太郎,Zürich,CH,"Notebook, A5",2,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01080,2026-07-09,Zoë Müller,Dublin,IE,Desk lamp,7,42.50,pending,"Ring bell twice
+then call"
+01081,2026-07-09,Ada Lovelace,Zürich,CH,"USB-C cable, 2m",5,11.20,shipped,
+01082,2026-07-09,Ada Lovelace,Zürich,CH,"Notebook, A5",7,6.75,pending,
+01083,2026-07-09,Katherine Johnson,Zürich,CH,"27"" monitor",2,289.99,shipped,
+01084,2026-07-09,Zoë Müller,London,UK,"27"" monitor",5,289.99,returned,
+01085,2026-07-09,山田 太郎,Dublin,IE,Desk lamp,7,42.50,returned,
+01086,2026-07-10,山田 太郎,Madrid,ES,Desk lamp,3,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01087,2026-07-10,José Álvarez,New York,US,"27"" monitor",1,289.99,shipped,
+01088,2026-07-10,Ada Lovelace,London,UK,Desk lamp,7,42.50,returned,
+01089,2026-07-10,Grace Hopper,New York,US,"27"" monitor",2,289.99,pending,
+01090,2026-07-10,José Álvarez,東京,JP,"Notebook, A5",1,6.75,returned,
+01091,2026-07-10,Ada Lovelace,New York,US,"Notebook, A5",6,6.75,shipped,
+01092,2026-07-11,Ada Lovelace,Zürich,CH,Desk lamp,4,42.50,shipped,
+01093,2026-07-11,Zoë Müller,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+01094,2026-07-11,Zoë Müller,Dublin,IE,Desk lamp,8,42.50,pending,
+01095,2026-07-11,山田 太郎,London,UK,Mechanical keyboard,9,129.00,shipped,"Gift, please wrap"
+01096,2026-07-11,Zoë Müller,Madrid,ES,Espresso machine,4,349.00,returned,
+01097,2026-07-11,Ada Lovelace,Madrid,ES,"27"" monitor",4,289.99,shipped,
+01098,2026-07-12,Niamh O'Brien,Madrid,ES,Desk lamp,4,42.50,pending,"Customer said ""leave with neighbour"""
+01099,2026-07-12,Ada Lovelace,New York,US,"Notebook, A5",9,6.75,pending,
+01100,2026-07-12,Katherine Johnson,Madrid,ES,"USB-C cable, 2m",8,11.20,shipped,
+01101,2026-07-12,Katherine Johnson,Dublin,IE,"Notebook, A5",4,6.75,shipped,"Customer said ""leave with neighbour"""
+01102,2026-07-12,Niamh O'Brien,Madrid,ES,Mechanical keyboard,3,129.00,shipped,
+01103,2026-07-13,Grace Hopper,Dublin,IE,"Notebook, A5",5,6.75,returned,
+01104,2026-07-13,Grace Hopper,Dublin,IE,Espresso machine,2,349.00,shipped,
+01105,2026-07-13,Niamh O'Brien,Zürich,CH,Espresso machine,7,349.00,returned,
+01106,2026-07-13,山田 太郎,Dublin,IE,"27"" monitor",3,289.99,shipped,"Gift, please wrap"
+01107,2026-07-13,Grace Hopper,東京,JP,"Notebook, A5",6,6.75,pending,"Gift, please wrap"
+01108,2026-07-13,Niamh O'Brien,New York,US,Desk lamp,6,42.50,pending,"Customer said ""leave with neighbour"""
+01109,2026-07-14,José Álvarez,東京,JP,Mechanical keyboard,5,129.00,shipped,"Customer said ""leave with neighbour"""
+01110,2026-07-14,Grace Hopper,Dublin,IE,"27"" monitor",6,289.99,pending,
+01111,2026-07-14,Grace Hopper,Zürich,CH,"USB-C cable, 2m",6,11.20,shipped,
+01112,2026-07-14,Zoë Müller,London,UK,"27"" monitor",7,289.99,shipped,
+01113,2026-07-14,Katherine Johnson,Dublin,IE,Desk lamp,6,42.50,returned,
+01114,2026-07-14,Katherine Johnson,New York,US,Desk lamp,3,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01115,2026-07-15,Niamh O'Brien,London,UK,Espresso machine,4,349.00,pending,"Ring bell twice
+then call"
+01116,2026-07-15,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",8,11.20,returned,
+01117,2026-07-15,Grace Hopper,東京,JP,Desk lamp,3,42.50,shipped,
+01118,2026-07-15,Alan Turing,Dublin,IE,Mechanical keyboard,3,129.00,pending,
+01119,2026-07-15,Alan Turing,東京,JP,Mechanical keyboard,8,129.00,shipped,
+01120,2026-07-16,José Álvarez,Zürich,CH,"27"" monitor",4,289.99,shipped,"Ring bell twice
+then call"
+01121,2026-07-16,山田 太郎,Madrid,ES,"USB-C cable, 2m",3,11.20,pending,
+01122,2026-07-16,Alan Turing,Madrid,ES,Mechanical keyboard,1,129.00,shipped,
+01123,2026-07-16,Ada Lovelace,東京,JP,Mechanical keyboard,9,129.00,shipped,
+01124,2026-07-16,Ada Lovelace,London,UK,Desk lamp,1,42.50,shipped,
+01125,2026-07-16,Katherine Johnson,London,UK,"USB-C cable, 2m",9,11.20,shipped,
+01126,2026-07-17,山田 太郎,New York,US,"27"" monitor",1,289.99,shipped,
+01127,2026-07-17,Grace Hopper,Zürich,CH,Espresso machine,1,349.00,shipped,
+01128,2026-07-17,José Álvarez,New York,US,"USB-C cable, 2m",5,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01129,2026-07-17,Katherine Johnson,London,UK,Desk lamp,5,42.50,shipped,
+01130,2026-07-17,Zoë Müller,Dublin,IE,"27"" monitor",5,289.99,shipped,"Ring bell twice
+then call"
+01131,2026-07-17,Alan Turing,東京,JP,"Notebook, A5",7,6.75,returned,
+01132,2026-07-18,Zoë Müller,Madrid,ES,Desk lamp,5,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01133,2026-07-18,Alan Turing,東京,JP,Desk lamp,5,42.50,returned,
+01134,2026-07-18,Zoë Müller,New York,US,Espresso machine,8,349.00,pending,
+01135,2026-07-18,Katherine Johnson,東京,JP,"27"" monitor",1,289.99,pending,
+01136,2026-07-18,山田 太郎,New York,US,Desk lamp,8,42.50,returned,
+01137,2026-07-18,Niamh O'Brien,東京,JP,Desk lamp,3,42.50,returned,"Gift, please wrap"
+01138,2026-07-19,Zoë Müller,New York,US,Desk lamp,6,42.50,shipped,
+01139,2026-07-19,Grace Hopper,Zürich,CH,"27"" monitor",8,289.99,pending,
+01140,2026-07-19,Zoë Müller,東京,JP,Mechanical keyboard,6,129.00,returned,
+01141,2026-07-19,Alan Turing,Zürich,CH,"27"" monitor",9,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01142,2026-07-19,Grace Hopper,New York,US,"27"" monitor",7,289.99,returned,
+01143,2026-07-20,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",4,11.20,shipped,
+01144,2026-07-20,Alan Turing,Madrid,ES,Desk lamp,6,42.50,shipped,"Ring bell twice
+then call"
+01145,2026-07-20,José Álvarez,Madrid,ES,"Notebook, A5",3,6.75,shipped,
+01146,2026-07-20,Zoë Müller,Dublin,IE,Mechanical keyboard,3,129.00,returned,"Customer said ""leave with neighbour"""
+01147,2026-07-20,Katherine Johnson,東京,JP,Desk lamp,9,42.50,returned,
+01148,2026-07-20,Katherine Johnson,London,UK,Desk lamp,1,42.50,shipped,"Gift, please wrap"
+01149,2026-07-21,José Álvarez,Madrid,ES,Desk lamp,4,42.50,shipped,"Ring bell twice
+then call"
+01150,2026-07-21,Grace Hopper,Zürich,CH,"27"" monitor",8,289.99,shipped,"Ring bell twice
+then call"
+01151,2026-07-21,José Álvarez,New York,US,"USB-C cable, 2m",3,11.20,pending,"Gift, please wrap"
+01152,2026-07-21,Ada Lovelace,Dublin,IE,Espresso machine,1,349.00,shipped,
+01153,2026-07-21,José Álvarez,New York,US,Espresso machine,5,349.00,shipped,
+01154,2026-07-21,José Álvarez,Madrid,ES,Desk lamp,1,42.50,pending,
+01155,2026-07-22,Zoë Müller,New York,US,"27"" monitor",7,289.99,shipped,
+01156,2026-07-22,山田 太郎,London,UK,Espresso machine,2,349.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01157,2026-07-22,Zoë Müller,Madrid,ES,Espresso machine,4,349.00,pending,
+01158,2026-07-22,Niamh O'Brien,Zürich,CH,"Notebook, A5",9,6.75,returned,
+01159,2026-07-22,Grace Hopper,Zürich,CH,"Notebook, A5",9,6.75,returned,"Ring bell twice
+then call"
+01160,2026-07-23,Katherine Johnson,Madrid,ES,Mechanical keyboard,5,129.00,shipped,
+01161,2026-07-23,Ada Lovelace,Madrid,ES,Desk lamp,9,42.50,shipped,
+01162,2026-07-23,Grace Hopper,東京,JP,Desk lamp,2,42.50,pending,
+01163,2026-07-23,José Álvarez,London,UK,Espresso machine,8,349.00,shipped,
+01164,2026-07-23,José Álvarez,Madrid,ES,Desk lamp,7,42.50,shipped,
+01165,2026-07-23,Ada Lovelace,Dublin,IE,"Notebook, A5",5,6.75,shipped,
+01166,2026-07-24,山田 太郎,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,
+01167,2026-07-24,Ada Lovelace,London,UK,Desk lamp,2,42.50,pending,
+01168,2026-07-24,Alan Turing,Zürich,CH,"27"" monitor",2,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01169,2026-07-24,José Álvarez,Dublin,IE,Espresso machine,1,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01170,2026-07-24,Niamh O'Brien,New York,US,Mechanical keyboard,9,129.00,returned,
+01171,2026-07-24,Katherine Johnson,London,UK,Mechanical keyboard,5,129.00,returned,
+01172,2026-07-25,Niamh O'Brien,Madrid,ES,Espresso machine,4,349.00,returned,
+01173,2026-07-25,Niamh O'Brien,Zürich,CH,"Notebook, A5",7,6.75,pending,
+01174,2026-07-25,Katherine Johnson,東京,JP,Espresso machine,5,349.00,shipped,
+01175,2026-07-25,José Álvarez,Madrid,ES,"Notebook, A5",6,6.75,shipped,"Customer said ""leave with neighbour"""
+01176,2026-07-25,Niamh O'Brien,東京,JP,Desk lamp,3,42.50,pending,
+01177,2026-07-25,Ada Lovelace,London,UK,Mechanical keyboard,7,129.00,shipped,
+01178,2026-07-26,José Álvarez,東京,JP,"Notebook, A5",8,6.75,shipped,
+01179,2026-07-26,José Álvarez,London,UK,"Notebook, A5",9,6.75,shipped,
+01180,2026-07-26,Katherine Johnson,Zürich,CH,Desk lamp,2,42.50,shipped,
+01181,2026-07-26,Zoë Müller,New York,US,Mechanical keyboard,2,129.00,shipped,"Gift, please wrap"
+01182,2026-07-26,Grace Hopper,New York,US,Mechanical keyboard,3,129.00,pending,
+01183,2026-07-27,Zoë Müller,Madrid,ES,"27"" monitor",6,289.99,shipped,"Customer said ""leave with neighbour"""
+01184,2026-07-27,Niamh O'Brien,Dublin,IE,Espresso machine,5,349.00,shipped,
+01185,2026-07-27,Grace Hopper,London,UK,"Notebook, A5",4,6.75,pending,"Ring bell twice
+then call"
+01186,2026-07-27,Alan Turing,Madrid,ES,"27"" monitor",7,289.99,shipped,
+01187,2026-07-27,山田 太郎,Madrid,ES,Mechanical keyboard,5,129.00,pending,"Ring bell twice
+then call"
+01188,2026-07-27,Grace Hopper,Dublin,IE,Mechanical keyboard,2,129.00,returned,
+01189,2026-07-28,Grace Hopper,New York,US,"27"" monitor",6,289.99,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01190,2026-07-28,Zoë Müller,Zürich,CH,"27"" monitor",7,289.99,pending,"Customer said ""leave with neighbour"""
+01191,2026-07-28,Niamh O'Brien,東京,JP,Desk lamp,8,42.50,pending,"Customer said ""leave with neighbour"""
+01192,2026-07-28,Alan Turing,New York,US,Desk lamp,9,42.50,shipped,
+01193,2026-07-28,Alan Turing,Zürich,CH,"USB-C cable, 2m",6,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01194,2026-07-28,Niamh O'Brien,東京,JP,Desk lamp,8,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01195,2026-07-29,José Álvarez,Dublin,IE,Espresso machine,2,349.00,shipped,
+01196,2026-07-29,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",1,11.20,shipped,
+01197,2026-07-29,Niamh O'Brien,Madrid,ES,"USB-C cable, 2m",4,11.20,pending,"Ring bell twice
+then call"
+01198,2026-07-29,José Álvarez,Dublin,IE,Mechanical keyboard,7,129.00,returned,"Gift, please wrap"
+01199,2026-07-29,Niamh O'Brien,Madrid,ES,Desk lamp,3,42.50,pending,"Gift, please wrap"
+01200,2026-07-30,Grace Hopper,Madrid,ES,Espresso machine,4,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01201,2026-07-30,山田 太郎,東京,JP,Desk lamp,5,42.50,returned,
+01202,2026-07-30,山田 太郎,Zürich,CH,"27"" monitor",3,289.99,shipped,
+01203,2026-07-30,Zoë Müller,London,UK,Desk lamp,8,42.50,pending,
+01204,2026-07-30,Alan Turing,東京,JP,Desk lamp,9,42.50,shipped,
+01205,2026-07-30,Grace Hopper,Zürich,CH,"27"" monitor",5,289.99,shipped,
+01206,2026-07-31,Zoë Müller,London,UK,"Notebook, A5",7,6.75,returned,
+01207,2026-07-31,Niamh O'Brien,Madrid,ES,"USB-C cable, 2m",1,11.20,shipped,
+01208,2026-07-31,Zoë Müller,Madrid,ES,"27"" monitor",1,289.99,shipped,
+01209,2026-07-31,Grace Hopper,Dublin,IE,"Notebook, A5",4,6.75,returned,
+01210,2026-07-31,山田 太郎,New York,US,Espresso machine,1,349.00,shipped,"Customer said ""leave with neighbour"""
+01211,2026-07-31,Katherine Johnson,London,UK,"USB-C cable, 2m",9,11.20,shipped,
+01212,2026-08-01,Katherine Johnson,New York,US,Mechanical keyboard,5,129.00,pending,
+01213,2026-08-01,Grace Hopper,New York,US,Desk lamp,6,42.50,returned,
+01214,2026-08-01,山田 太郎,Zürich,CH,Mechanical keyboard,1,129.00,pending,"Gift, please wrap"
+01215,2026-08-01,山田 太郎,London,UK,Espresso machine,5,349.00,pending,"Ring bell twice
+then call"
+01216,2026-08-01,Katherine Johnson,Zürich,CH,"Notebook, A5",8,6.75,returned,
+01217,2026-08-01,Grace Hopper,東京,JP,"27"" monitor",3,289.99,shipped,
+01218,2026-08-02,Alan Turing,Dublin,IE,"USB-C cable, 2m",4,11.20,shipped,
+01219,2026-08-02,山田 太郎,Madrid,ES,"USB-C cable, 2m",4,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01220,2026-08-02,Ada Lovelace,Madrid,ES,"Notebook, A5",3,6.75,shipped,
+01221,2026-08-02,Grace Hopper,Madrid,ES,Espresso machine,8,349.00,shipped,
+01222,2026-08-02,Niamh O'Brien,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,
+01223,2026-08-03,Ada Lovelace,New York,US,Desk lamp,7,42.50,shipped,
+01224,2026-08-03,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",7,11.20,returned,
+01225,2026-08-03,Ada Lovelace,Dublin,IE,Mechanical keyboard,6,129.00,shipped,"Customer said ""leave with neighbour"""
+01226,2026-08-03,Zoë Müller,Madrid,ES,Desk lamp,6,42.50,shipped,
+01227,2026-08-03,Niamh O'Brien,London,UK,Espresso machine,8,349.00,returned,
+01228,2026-08-03,Niamh O'Brien,London,UK,Mechanical keyboard,6,129.00,shipped,
+01229,2026-08-04,Niamh O'Brien,Dublin,IE,"27"" monitor",2,289.99,returned,"Gift, please wrap"
+01230,2026-08-04,Grace Hopper,東京,JP,"Notebook, A5",8,6.75,shipped,
+01231,2026-08-04,Katherine Johnson,Dublin,IE,Espresso machine,7,349.00,shipped,
+01232,2026-08-04,Katherine Johnson,Dublin,IE,Mechanical keyboard,5,129.00,shipped,"Customer said ""leave with neighbour"""
+01233,2026-08-04,José Álvarez,Madrid,ES,"USB-C cable, 2m",1,11.20,returned,
+01234,2026-08-04,Katherine Johnson,Zürich,CH,Mechanical keyboard,7,129.00,shipped,
+01235,2026-08-05,Ada Lovelace,Dublin,IE,Mechanical keyboard,6,129.00,pending,"Gift, please wrap"
+01236,2026-08-05,Niamh O'Brien,New York,US,Mechanical keyboard,1,129.00,returned,
+01237,2026-08-05,Alan Turing,東京,JP,"USB-C cable, 2m",8,11.20,pending,"Ring bell twice
+then call"
+01238,2026-08-05,José Álvarez,東京,JP,Espresso machine,1,349.00,shipped,
+01239,2026-08-05,Ada Lovelace,Dublin,IE,"USB-C cable, 2m",4,11.20,shipped,"Ring bell twice
+then call"
+01240,2026-08-06,Zoë Müller,New York,US,"27"" monitor",7,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01241,2026-08-06,山田 太郎,Dublin,IE,"USB-C cable, 2m",3,11.20,shipped,
+01242,2026-08-06,Niamh O'Brien,Madrid,ES,Mechanical keyboard,6,129.00,shipped,
+01243,2026-08-06,José Álvarez,New York,US,Mechanical keyboard,6,129.00,shipped,"Gift, please wrap"
+01244,2026-08-06,Ada Lovelace,Zürich,CH,"Notebook, A5",2,6.75,shipped,
+01245,2026-08-06,Grace Hopper,Madrid,ES,Mechanical keyboard,6,129.00,pending,
+01246,2026-08-07,Alan Turing,New York,US,"Notebook, A5",5,6.75,shipped,"Customer said ""leave with neighbour"""
+01247,2026-08-07,Alan Turing,London,UK,"Notebook, A5",8,6.75,shipped,
+01248,2026-08-07,Zoë Müller,New York,US,"27"" monitor",1,289.99,shipped,
+01249,2026-08-07,Katherine Johnson,London,UK,Desk lamp,9,42.50,pending,
+01250,2026-08-07,Niamh O'Brien,New York,US,"27"" monitor",3,289.99,returned,
+01251,2026-08-07,Alan Turing,Zürich,CH,Mechanical keyboard,3,129.00,pending,
+01252,2026-08-08,Ada Lovelace,New York,US,"USB-C cable, 2m",2,11.20,shipped,
+01253,2026-08-08,山田 太郎,London,UK,"27"" monitor",2,289.99,pending,"Ring bell twice
+then call"
+01254,2026-08-08,Alan Turing,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+01255,2026-08-08,Alan Turing,Zürich,CH,"Notebook, A5",3,6.75,shipped,
+01256,2026-08-08,Niamh O'Brien,London,UK,Espresso machine,2,349.00,shipped,
+01257,2026-08-08,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",7,11.20,returned,
+01258,2026-08-09,山田 太郎,London,UK,"Notebook, A5",4,6.75,shipped,"Customer said ""leave with neighbour"""
+01259,2026-08-09,山田 太郎,Madrid,ES,"USB-C cable, 2m",8,11.20,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01260,2026-08-09,Grace Hopper,New York,US,"Notebook, A5",5,6.75,returned,
+01261,2026-08-09,Grace Hopper,Zürich,CH,"USB-C cable, 2m",4,11.20,returned,
+01262,2026-08-09,Zoë Müller,Madrid,ES,"27"" monitor",8,289.99,pending,
+01263,2026-08-10,Grace Hopper,東京,JP,Espresso machine,8,349.00,shipped,"Customer said ""leave with neighbour"""
+01264,2026-08-10,José Álvarez,Madrid,ES,"Notebook, A5",8,6.75,pending,
+01265,2026-08-10,Alan Turing,London,UK,Desk lamp,9,42.50,returned,
+01266,2026-08-10,Niamh O'Brien,London,UK,"Notebook, A5",6,6.75,returned,"Ring bell twice
+then call"
+01267,2026-08-10,Grace Hopper,London,UK,Mechanical keyboard,7,129.00,shipped,
+01268,2026-08-10,Alan Turing,Madrid,ES,Mechanical keyboard,5,129.00,pending,
+01269,2026-08-11,Katherine Johnson,Madrid,ES,"27"" monitor",3,289.99,shipped,
+01270,2026-08-11,Ada Lovelace,Dublin,IE,Mechanical keyboard,7,129.00,shipped,
+01271,2026-08-11,山田 太郎,東京,JP,"Notebook, A5",4,6.75,returned,
+01272,2026-08-11,Zoë Müller,Madrid,ES,"Notebook, A5",2,6.75,shipped,"Ring bell twice
+then call"
+01273,2026-08-11,Niamh O'Brien,New York,US,"27"" monitor",4,289.99,returned,
+01274,2026-08-11,Katherine Johnson,東京,JP,"USB-C cable, 2m",7,11.20,pending,
+01275,2026-08-12,Grace Hopper,London,UK,Desk lamp,5,42.50,shipped,"Customer said ""leave with neighbour"""
+01276,2026-08-12,Niamh O'Brien,Dublin,IE,"Notebook, A5",6,6.75,returned,"Ring bell twice
+then call"
+01277,2026-08-12,Niamh O'Brien,New York,US,Desk lamp,6,42.50,pending,
+01278,2026-08-12,Katherine Johnson,Zürich,CH,"Notebook, A5",1,6.75,returned,"Customer said ""leave with neighbour"""
+01279,2026-08-12,Ada Lovelace,東京,JP,Desk lamp,3,42.50,shipped,
+01280,2026-08-13,Zoë Müller,Zürich,CH,Espresso machine,4,349.00,returned,
+01281,2026-08-13,Niamh O'Brien,Madrid,ES,Mechanical keyboard,9,129.00,shipped,
+01282,2026-08-13,Alan Turing,Dublin,IE,Espresso machine,4,349.00,shipped,
+01283,2026-08-13,José Álvarez,New York,US,Mechanical keyboard,6,129.00,shipped,
+01284,2026-08-13,Niamh O'Brien,東京,JP,"27"" monitor",4,289.99,shipped,
+01285,2026-08-13,山田 太郎,London,UK,"Notebook, A5",1,6.75,returned,"Ring bell twice
+then call"
+01286,2026-08-14,山田 太郎,Dublin,IE,"27"" monitor",8,289.99,shipped,
+01287,2026-08-14,Alan Turing,New York,US,"Notebook, A5",3,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01288,2026-08-14,Niamh O'Brien,Zürich,CH,Desk lamp,9,42.50,shipped,
+01289,2026-08-14,José Álvarez,Zürich,CH,"27"" monitor",9,289.99,shipped,"Ring bell twice
+then call"
+01290,2026-08-14,山田 太郎,London,UK,Mechanical keyboard,7,129.00,shipped,"Customer said ""leave with neighbour"""
+01291,2026-08-14,Ada Lovelace,Zürich,CH,Espresso machine,8,349.00,returned,"Ring bell twice
+then call"
+01292,2026-08-15,José Álvarez,Dublin,IE,"27"" monitor",8,289.99,shipped,"Customer said ""leave with neighbour"""
+01293,2026-08-15,José Álvarez,Dublin,IE,Desk lamp,4,42.50,pending,"Gift, please wrap"
+01294,2026-08-15,山田 太郎,Madrid,ES,Mechanical keyboard,7,129.00,shipped,
+01295,2026-08-15,Niamh O'Brien,東京,JP,Espresso machine,6,349.00,returned,
+01296,2026-08-15,Zoë Müller,Madrid,ES,"USB-C cable, 2m",8,11.20,shipped,
+01297,2026-08-15,Katherine Johnson,New York,US,"27"" monitor",1,289.99,pending,
+01298,2026-08-16,Alan Turing,Dublin,IE,"USB-C cable, 2m",8,11.20,shipped,
+01299,2026-08-16,Alan Turing,東京,JP,"Notebook, A5",4,6.75,pending,
+01300,2026-08-16,Grace Hopper,Zürich,CH,Espresso machine,5,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01301,2026-08-16,Alan Turing,New York,US,Mechanical keyboard,3,129.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01302,2026-08-16,山田 太郎,Zürich,CH,Espresso machine,3,349.00,shipped,
+01303,2026-08-17,Niamh O'Brien,Zürich,CH,Mechanical keyboard,5,129.00,returned,
+01304,2026-08-17,山田 太郎,Dublin,IE,"USB-C cable, 2m",5,11.20,shipped,
+01305,2026-08-17,山田 太郎,Zürich,CH,Desk lamp,4,42.50,returned,
+01306,2026-08-17,José Álvarez,Zürich,CH,Espresso machine,5,349.00,shipped,"Gift, please wrap"
+01307,2026-08-17,Zoë Müller,Zürich,CH,Desk lamp,6,42.50,shipped,"Ring bell twice
+then call"
+01308,2026-08-17,Grace Hopper,Zürich,CH,"27"" monitor",9,289.99,shipped,
+01309,2026-08-18,Katherine Johnson,Zürich,CH,Espresso machine,8,349.00,pending,
+01310,2026-08-18,Ada Lovelace,東京,JP,Mechanical keyboard,6,129.00,returned,"Customer said ""leave with neighbour"""
+01311,2026-08-18,Alan Turing,Zürich,CH,Mechanical keyboard,8,129.00,returned,
+01312,2026-08-18,José Álvarez,New York,US,Desk lamp,2,42.50,shipped,
+01313,2026-08-18,Zoë Müller,New York,US,Espresso machine,9,349.00,shipped,
+01314,2026-08-18,Katherine Johnson,東京,JP,"USB-C cable, 2m",6,11.20,returned,
+01315,2026-08-19,Zoë Müller,Dublin,IE,Espresso machine,4,349.00,returned,"Gift, please wrap"
+01316,2026-08-19,Ada Lovelace,Madrid,ES,Desk lamp,6,42.50,shipped,
+01317,2026-08-19,Grace Hopper,Zürich,CH,"27"" monitor",8,289.99,shipped,"Gift, please wrap"
+01318,2026-08-19,Grace Hopper,東京,JP,Desk lamp,9,42.50,shipped,
+01319,2026-08-19,Zoë Müller,New York,US,"27"" monitor",6,289.99,returned,
+01320,2026-08-20,Niamh O'Brien,Madrid,ES,"27"" monitor",4,289.99,pending,
+01321,2026-08-20,Zoë Müller,Madrid,ES,"Notebook, A5",4,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01322,2026-08-20,Zoë Müller,Madrid,ES,"USB-C cable, 2m",2,11.20,pending,
+01323,2026-08-20,山田 太郎,London,UK,Desk lamp,6,42.50,shipped,
+01324,2026-08-20,Ada Lovelace,London,UK,Mechanical keyboard,5,129.00,returned,
+01325,2026-08-20,山田 太郎,Madrid,ES,"27"" monitor",5,289.99,shipped,
+01326,2026-08-21,Grace Hopper,Madrid,ES,Desk lamp,4,42.50,pending,"Ring bell twice
+then call"
+01327,2026-08-21,Zoë Müller,東京,JP,"Notebook, A5",2,6.75,shipped,"Gift, please wrap"
+01328,2026-08-21,Ada Lovelace,Dublin,IE,"USB-C cable, 2m",3,11.20,shipped,"Gift, please wrap"
+01329,2026-08-21,José Álvarez,Madrid,ES,"Notebook, A5",5,6.75,shipped,
+01330,2026-08-21,Ada Lovelace,東京,JP,"27"" monitor",5,289.99,shipped,
+01331,2026-08-21,Zoë Müller,New York,US,"USB-C cable, 2m",4,11.20,shipped,
+01332,2026-08-22,José Álvarez,Dublin,IE,"USB-C cable, 2m",3,11.20,returned,
+01333,2026-08-22,Niamh O'Brien,Zürich,CH,Espresso machine,7,349.00,shipped,"Gift, please wrap"
+01334,2026-08-22,Ada Lovelace,London,UK,"Notebook, A5",7,6.75,shipped,
+01335,2026-08-22,Alan Turing,Madrid,ES,Desk lamp,9,42.50,returned,
+01336,2026-08-22,José Álvarez,東京,JP,"Notebook, A5",5,6.75,shipped,
+01337,2026-08-22,山田 太郎,London,UK,"Notebook, A5",2,6.75,shipped,"Gift, please wrap"
+01338,2026-08-23,Ada Lovelace,New York,US,Desk lamp,2,42.50,pending,
+01339,2026-08-23,Grace Hopper,Zürich,CH,Desk lamp,1,42.50,returned,
+01340,2026-08-23,Katherine Johnson,London,UK,Espresso machine,8,349.00,shipped,
+01341,2026-08-23,Zoë Müller,Zürich,CH,"USB-C cable, 2m",3,11.20,returned,
+01342,2026-08-23,山田 太郎,New York,US,Espresso machine,9,349.00,shipped,
+01343,2026-08-24,Zoë Müller,London,UK,"USB-C cable, 2m",8,11.20,shipped,
+01344,2026-08-24,山田 太郎,Dublin,IE,"USB-C cable, 2m",9,11.20,shipped,"Ring bell twice
+then call"
+01345,2026-08-24,José Álvarez,Dublin,IE,Espresso machine,1,349.00,returned,"Customer said ""leave with neighbour"""
+01346,2026-08-24,Ada Lovelace,Madrid,ES,Mechanical keyboard,3,129.00,pending,
+01347,2026-08-24,Grace Hopper,Dublin,IE,"Notebook, A5",7,6.75,shipped,"Gift, please wrap"
+01348,2026-08-24,Niamh O'Brien,東京,JP,"27"" monitor",3,289.99,returned,
+01349,2026-08-25,Grace Hopper,Zürich,CH,"27"" monitor",8,289.99,shipped,
+01350,2026-08-25,Niamh O'Brien,Dublin,IE,Espresso machine,8,349.00,returned,
+01351,2026-08-25,山田 太郎,東京,JP,Espresso machine,1,349.00,shipped,"Customer said ""leave with neighbour"""
+01352,2026-08-25,Ada Lovelace,London,UK,Desk lamp,5,42.50,returned,"Ring bell twice
+then call"
+01353,2026-08-25,Zoë Müller,Zürich,CH,Espresso machine,4,349.00,returned,
+01354,2026-08-25,Katherine Johnson,Dublin,IE,"Notebook, A5",7,6.75,shipped,
+01355,2026-08-26,Grace Hopper,New York,US,"27"" monitor",6,289.99,returned,
+01356,2026-08-26,Zoë Müller,London,UK,"Notebook, A5",2,6.75,returned,"Ring bell twice
+then call"
+01357,2026-08-26,Alan Turing,東京,JP,"Notebook, A5",2,6.75,shipped,
+01358,2026-08-26,Grace Hopper,Madrid,ES,Desk lamp,4,42.50,returned,
+01359,2026-08-26,山田 太郎,New York,US,Mechanical keyboard,2,129.00,returned,"Customer said ""leave with neighbour"""
+01360,2026-08-27,山田 太郎,New York,US,"USB-C cable, 2m",2,11.20,pending,"Customer said ""leave with neighbour"""
+01361,2026-08-27,José Álvarez,London,UK,Espresso machine,7,349.00,shipped,"Ring bell twice
+then call"
+01362,2026-08-27,Ada Lovelace,東京,JP,"27"" monitor",8,289.99,shipped,
+01363,2026-08-27,Alan Turing,東京,JP,Desk lamp,5,42.50,shipped,"Gift, please wrap"
+01364,2026-08-27,José Álvarez,Zürich,CH,"27"" monitor",8,289.99,shipped,
+01365,2026-08-27,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",4,11.20,shipped,"Customer said ""leave with neighbour"""
+01366,2026-08-28,Alan Turing,New York,US,"Notebook, A5",4,6.75,pending,
+01367,2026-08-28,Niamh O'Brien,Madrid,ES,"27"" monitor",8,289.99,returned,
+01368,2026-08-28,Niamh O'Brien,Zürich,CH,Espresso machine,5,349.00,shipped,"Gift, please wrap"
+01369,2026-08-28,Zoë Müller,Zürich,CH,"USB-C cable, 2m",7,11.20,pending,
+01370,2026-08-28,Katherine Johnson,New York,US,"27"" monitor",9,289.99,shipped,
+01371,2026-08-28,山田 太郎,New York,US,"USB-C cable, 2m",9,11.20,pending,
+01372,2026-08-29,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",3,11.20,shipped,
+01373,2026-08-29,Grace Hopper,London,UK,Desk lamp,5,42.50,returned,
+01374,2026-08-29,José Álvarez,東京,JP,Desk lamp,5,42.50,pending,"Ring bell twice
+then call"
+01375,2026-08-29,Grace Hopper,Dublin,IE,Espresso machine,1,349.00,shipped,
+01376,2026-08-29,Grace Hopper,東京,JP,"27"" monitor",7,289.99,shipped,
+01377,2026-08-29,山田 太郎,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+01378,2026-08-30,Niamh O'Brien,Zürich,CH,Espresso machine,6,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01379,2026-08-30,Zoë Müller,London,UK,"USB-C cable, 2m",6,11.20,pending,
+01380,2026-08-30,Grace Hopper,Zürich,CH,Mechanical keyboard,4,129.00,shipped,
+01381,2026-08-30,山田 太郎,東京,JP,"Notebook, A5",3,6.75,returned,
+01382,2026-08-30,Alan Turing,Zürich,CH,Desk lamp,9,42.50,pending,
+01383,2026-08-31,Alan Turing,東京,JP,Espresso machine,1,349.00,shipped,
+01384,2026-08-31,Katherine Johnson,東京,JP,Mechanical keyboard,3,129.00,returned,"Customer said ""leave with neighbour"""
+01385,2026-08-31,Ada Lovelace,Madrid,ES,Desk lamp,6,42.50,shipped,
+01386,2026-08-31,Alan Turing,Dublin,IE,"27"" monitor",1,289.99,shipped,
+01387,2026-08-31,José Álvarez,New York,US,"27"" monitor",2,289.99,shipped,
+01388,2026-08-31,José Álvarez,Dublin,IE,Desk lamp,6,42.50,shipped,
+01389,2026-09-01,Katherine Johnson,Madrid,ES,Desk lamp,7,42.50,shipped,
+01390,2026-09-01,Alan Turing,Zürich,CH,"Notebook, A5",9,6.75,pending,"Gift, please wrap"
+01391,2026-09-01,山田 太郎,New York,US,"Notebook, A5",2,6.75,pending,"Customer said ""leave with neighbour"""
+01392,2026-09-01,Grace Hopper,Madrid,ES,"USB-C cable, 2m",9,11.20,shipped,"Customer said ""leave with neighbour"""
+01393,2026-09-01,Grace Hopper,Zürich,CH,Mechanical keyboard,3,129.00,pending,
+01394,2026-09-01,Grace Hopper,Madrid,ES,Espresso machine,2,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01395,2026-09-02,山田 太郎,Madrid,ES,"27"" monitor",1,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01396,2026-09-02,Grace Hopper,Zürich,CH,"USB-C cable, 2m",6,11.20,pending,
+01397,2026-09-02,Katherine Johnson,Dublin,IE,Desk lamp,8,42.50,shipped,
+01398,2026-09-02,Grace Hopper,Zürich,CH,"27"" monitor",6,289.99,shipped,
+01399,2026-09-02,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",6,11.20,pending,
+01400,2026-09-03,Grace Hopper,Zürich,CH,Desk lamp,5,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01401,2026-09-03,Niamh O'Brien,New York,US,"USB-C cable, 2m",1,11.20,shipped,"Gift, please wrap"
+01402,2026-09-03,Alan Turing,Zürich,CH,Mechanical keyboard,7,129.00,shipped,
+01403,2026-09-03,Alan Turing,New York,US,Espresso machine,8,349.00,shipped,
+01404,2026-09-03,Ada Lovelace,London,UK,Desk lamp,4,42.50,shipped,
+01405,2026-09-03,Alan Turing,東京,JP,Desk lamp,9,42.50,returned,
+01406,2026-09-04,Zoë Müller,Zürich,CH,Espresso machine,6,349.00,pending,"Gift, please wrap"
+01407,2026-09-04,Ada Lovelace,Dublin,IE,"Notebook, A5",6,6.75,returned,
+01408,2026-09-04,Katherine Johnson,Dublin,IE,Mechanical keyboard,3,129.00,pending,"Ring bell twice
+then call"
+01409,2026-09-04,Katherine Johnson,London,UK,"USB-C cable, 2m",9,11.20,shipped,
+01410,2026-09-04,Niamh O'Brien,Zürich,CH,"Notebook, A5",6,6.75,shipped,"Ring bell twice
+then call"
+01411,2026-09-04,Grace Hopper,Madrid,ES,Espresso machine,8,349.00,shipped,
+01412,2026-09-05,山田 太郎,東京,JP,"Notebook, A5",4,6.75,pending,"Ring bell twice
+then call"
+01413,2026-09-05,Grace Hopper,Madrid,ES,"USB-C cable, 2m",8,11.20,returned,"Customer said ""leave with neighbour"""
+01414,2026-09-05,山田 太郎,Zürich,CH,Mechanical keyboard,8,129.00,shipped,
+01415,2026-09-05,Grace Hopper,London,UK,"Notebook, A5",9,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01416,2026-09-05,Niamh O'Brien,New York,US,Mechanical keyboard,4,129.00,shipped,
+01417,2026-09-05,山田 太郎,New York,US,Desk lamp,1,42.50,returned,
+01418,2026-09-06,Ada Lovelace,Zürich,CH,Espresso machine,9,349.00,returned,
+01419,2026-09-06,Niamh O'Brien,Dublin,IE,Mechanical keyboard,5,129.00,shipped,
+01420,2026-09-06,José Álvarez,Madrid,ES,"Notebook, A5",7,6.75,shipped,
+01421,2026-09-06,山田 太郎,Madrid,ES,Mechanical keyboard,3,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01422,2026-09-06,Zoë Müller,Madrid,ES,Desk lamp,5,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01423,2026-09-07,Grace Hopper,東京,JP,Mechanical keyboard,6,129.00,shipped,"Customer said ""leave with neighbour"""
+01424,2026-09-07,Niamh O'Brien,Zürich,CH,"27"" monitor",2,289.99,pending,
+01425,2026-09-07,José Álvarez,Dublin,IE,"27"" monitor",3,289.99,shipped,
+01426,2026-09-07,Katherine Johnson,東京,JP,Espresso machine,9,349.00,pending,
+01427,2026-09-07,Ada Lovelace,東京,JP,Espresso machine,6,349.00,shipped,
+01428,2026-09-07,山田 太郎,東京,JP,"27"" monitor",5,289.99,shipped,
+01429,2026-09-08,山田 太郎,東京,JP,"27"" monitor",2,289.99,returned,"Customer said ""leave with neighbour"""
+01430,2026-09-08,山田 太郎,Zürich,CH,Espresso machine,7,349.00,shipped,
+01431,2026-09-08,山田 太郎,Zürich,CH,Espresso machine,1,349.00,shipped,
+01432,2026-09-08,Katherine Johnson,東京,JP,"USB-C cable, 2m",2,11.20,pending,
+01433,2026-09-08,José Álvarez,東京,JP,"USB-C cable, 2m",6,11.20,shipped,
+01434,2026-09-08,Katherine Johnson,London,UK,"USB-C cable, 2m",8,11.20,shipped,
+01435,2026-09-09,José Álvarez,Dublin,IE,Mechanical keyboard,9,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01436,2026-09-09,José Álvarez,Madrid,ES,"USB-C cable, 2m",7,11.20,shipped,
+01437,2026-09-09,Ada Lovelace,London,UK,Mechanical keyboard,3,129.00,returned,
+01438,2026-09-09,Niamh O'Brien,New York,US,"Notebook, A5",5,6.75,returned,
+01439,2026-09-09,Grace Hopper,London,UK,"USB-C cable, 2m",9,11.20,shipped,
+01440,2026-09-10,Alan Turing,Zürich,CH,"Notebook, A5",1,6.75,shipped,"Customer said ""leave with neighbour"""
+01441,2026-09-10,Ada Lovelace,Zürich,CH,"27"" monitor",1,289.99,returned,
+01442,2026-09-10,Grace Hopper,New York,US,Desk lamp,8,42.50,shipped,
+01443,2026-09-10,Zoë Müller,Dublin,IE,"USB-C cable, 2m",2,11.20,shipped,
+01444,2026-09-10,Grace Hopper,London,UK,"Notebook, A5",6,6.75,returned,
+01445,2026-09-10,Niamh O'Brien,Madrid,ES,Desk lamp,8,42.50,shipped,
+01446,2026-09-11,Alan Turing,Madrid,ES,"Notebook, A5",9,6.75,shipped,"Ring bell twice
+then call"
+01447,2026-09-11,Katherine Johnson,Dublin,IE,Espresso machine,9,349.00,returned,
+01448,2026-09-11,Zoë Müller,London,UK,"USB-C cable, 2m",6,11.20,shipped,
+01449,2026-09-11,Niamh O'Brien,東京,JP,"USB-C cable, 2m",8,11.20,returned,
+01450,2026-09-11,Niamh O'Brien,Dublin,IE,Desk lamp,8,42.50,shipped,
+01451,2026-09-11,Grace Hopper,Zürich,CH,Mechanical keyboard,9,129.00,shipped,
+01452,2026-09-12,Zoë Müller,Zürich,CH,Desk lamp,4,42.50,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01453,2026-09-12,Katherine Johnson,Madrid,ES,Mechanical keyboard,7,129.00,shipped,
+01454,2026-09-12,山田 太郎,New York,US,"27"" monitor",2,289.99,shipped,
+01455,2026-09-12,Alan Turing,London,UK,"Notebook, A5",8,6.75,returned,
+01456,2026-09-12,Ada Lovelace,Madrid,ES,Espresso machine,9,349.00,returned,
+01457,2026-09-12,Alan Turing,London,UK,Mechanical keyboard,4,129.00,pending,
+01458,2026-09-13,山田 太郎,Zürich,CH,Desk lamp,4,42.50,pending,
+01459,2026-09-13,山田 太郎,London,UK,Desk lamp,9,42.50,shipped,
+01460,2026-09-13,Ada Lovelace,Dublin,IE,"27"" monitor",2,289.99,shipped,
+01461,2026-09-13,Katherine Johnson,東京,JP,"Notebook, A5",6,6.75,shipped,"Ring bell twice
+then call"
+01462,2026-09-13,Katherine Johnson,Dublin,IE,Mechanical keyboard,3,129.00,shipped,
+01463,2026-09-14,Katherine Johnson,Dublin,IE,"USB-C cable, 2m",6,11.20,pending,"Gift, please wrap"
+01464,2026-09-14,José Álvarez,Madrid,ES,Espresso machine,6,349.00,pending,
+01465,2026-09-14,Katherine Johnson,London,UK,Espresso machine,1,349.00,returned,
+01466,2026-09-14,Grace Hopper,Dublin,IE,"Notebook, A5",2,6.75,pending,
+01467,2026-09-14,Zoë Müller,Madrid,ES,Espresso machine,7,349.00,shipped,
+01468,2026-09-14,Ada Lovelace,Dublin,IE,"27"" monitor",9,289.99,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01469,2026-09-15,Alan Turing,東京,JP,Mechanical keyboard,9,129.00,shipped,
+01470,2026-09-15,Zoë Müller,New York,US,Desk lamp,3,42.50,pending,
+01471,2026-09-15,山田 太郎,Madrid,ES,Espresso machine,7,349.00,shipped,"Gift, please wrap"
+01472,2026-09-15,José Álvarez,Madrid,ES,Desk lamp,9,42.50,shipped,
+01473,2026-09-15,Zoë Müller,Zürich,CH,"Notebook, A5",8,6.75,shipped,
+01474,2026-09-15,Niamh O'Brien,London,UK,"27"" monitor",4,289.99,returned,"Customer said ""leave with neighbour"""
+01475,2026-09-16,Grace Hopper,Madrid,ES,Espresso machine,2,349.00,shipped,
+01476,2026-09-16,Katherine Johnson,東京,JP,Espresso machine,1,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01477,2026-09-16,Ada Lovelace,Dublin,IE,Mechanical keyboard,4,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01478,2026-09-16,Zoë Müller,New York,US,Mechanical keyboard,7,129.00,returned,
+01479,2026-09-16,Alan Turing,Zürich,CH,"27"" monitor",6,289.99,returned,
+01480,2026-09-17,Katherine Johnson,Madrid,ES,"27"" monitor",1,289.99,pending,
+01481,2026-09-17,Katherine Johnson,東京,JP,Desk lamp,5,42.50,pending,"Ring bell twice
+then call"
+01482,2026-09-17,Alan Turing,London,UK,"USB-C cable, 2m",2,11.20,shipped,
+01483,2026-09-17,Alan Turing,Dublin,IE,"USB-C cable, 2m",1,11.20,shipped,
+01484,2026-09-17,José Álvarez,New York,US,Espresso machine,6,349.00,returned,
+01485,2026-09-17,José Álvarez,Madrid,ES,Espresso machine,4,349.00,pending,
+01486,2026-09-18,山田 太郎,Madrid,ES,"27"" monitor",6,289.99,pending,
+01487,2026-09-18,José Álvarez,London,UK,Mechanical keyboard,8,129.00,shipped,"Ring bell twice
+then call"
+01488,2026-09-18,Katherine Johnson,New York,US,Espresso machine,8,349.00,shipped,
+01489,2026-09-18,Katherine Johnson,New York,US,Espresso machine,9,349.00,shipped,
+01490,2026-09-18,Zoë Müller,Zürich,CH,Desk lamp,7,42.50,shipped,"Ring bell twice
+then call"
+01491,2026-09-18,José Álvarez,London,UK,Desk lamp,2,42.50,shipped,
+01492,2026-09-19,Grace Hopper,Madrid,ES,"27"" monitor",4,289.99,returned,
+01493,2026-09-19,Niamh O'Brien,New York,US,"27"" monitor",2,289.99,returned,
+01494,2026-09-19,Niamh O'Brien,Zürich,CH,"Notebook, A5",2,6.75,returned,"Gift, please wrap"
+01495,2026-09-19,Alan Turing,New York,US,Desk lamp,5,42.50,shipped,"Ring bell twice
+then call"
+01496,2026-09-19,Alan Turing,Dublin,IE,"USB-C cable, 2m",9,11.20,shipped,
+01497,2026-09-19,Zoë Müller,東京,JP,Desk lamp,4,42.50,shipped,
+01498,2026-09-20,Katherine Johnson,Madrid,ES,Espresso machine,6,349.00,pending,"Ring bell twice
+then call"
+01499,2026-09-20,Zoë Müller,Dublin,IE,Espresso machine,2,349.00,shipped,
+01500,2026-09-20,Grace Hopper,Dublin,IE,Espresso machine,2,349.00,pending,
+01501,2026-09-20,山田 太郎,東京,JP,"Notebook, A5",6,6.75,returned,"Customer said ""leave with neighbour"""
+01502,2026-09-20,Alan Turing,Madrid,ES,Mechanical keyboard,9,129.00,shipped,
+01503,2026-09-21,Alan Turing,New York,US,Desk lamp,7,42.50,returned,
+01504,2026-09-21,Zoë Müller,Madrid,ES,"Notebook, A5",2,6.75,returned,
+01505,2026-09-21,José Álvarez,Madrid,ES,"USB-C cable, 2m",5,11.20,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01506,2026-09-21,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",1,11.20,returned,
+01507,2026-09-21,Ada Lovelace,Zürich,CH,Mechanical keyboard,8,129.00,shipped,"Gift, please wrap"
+01508,2026-09-21,Grace Hopper,Zürich,CH,"27"" monitor",8,289.99,returned,
+01509,2026-09-22,Katherine Johnson,London,UK,Desk lamp,8,42.50,pending,
+01510,2026-09-22,山田 太郎,東京,JP,"27"" monitor",7,289.99,shipped,
+01511,2026-09-22,Grace Hopper,London,UK,"USB-C cable, 2m",6,11.20,pending,
+01512,2026-09-22,山田 太郎,Zürich,CH,"27"" monitor",7,289.99,returned,"Customer said ""leave with neighbour"""
+01513,2026-09-22,Alan Turing,London,UK,Desk lamp,4,42.50,pending,
+01514,2026-09-22,Niamh O'Brien,Madrid,ES,"27"" monitor",3,289.99,returned,"Customer said ""leave with neighbour"""
+01515,2026-09-23,Ada Lovelace,東京,JP,Mechanical keyboard,4,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01516,2026-09-23,Alan Turing,London,UK,"USB-C cable, 2m",9,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01517,2026-09-23,Niamh O'Brien,Zürich,CH,"27"" monitor",8,289.99,pending,
+01518,2026-09-23,Zoë Müller,東京,JP,"27"" monitor",5,289.99,shipped,
+01519,2026-09-23,Alan Turing,Madrid,ES,"27"" monitor",8,289.99,shipped,
+01520,2026-09-24,Niamh O'Brien,Madrid,ES,Espresso machine,9,349.00,pending,
+01521,2026-09-24,山田 太郎,London,UK,Espresso machine,8,349.00,shipped,
+01522,2026-09-24,山田 太郎,London,UK,"Notebook, A5",5,6.75,shipped,
+01523,2026-09-24,Alan Turing,New York,US,Espresso machine,4,349.00,returned,"Customer said ""leave with neighbour"""
+01524,2026-09-24,Katherine Johnson,New York,US,Desk lamp,5,42.50,returned,
+01525,2026-09-24,José Álvarez,London,UK,"Notebook, A5",4,6.75,pending,
+01526,2026-09-25,Ada Lovelace,Zürich,CH,Mechanical keyboard,5,129.00,shipped,
+01527,2026-09-25,Katherine Johnson,Dublin,IE,Desk lamp,3,42.50,returned,
+01528,2026-09-25,山田 太郎,New York,US,Desk lamp,5,42.50,pending,
+01529,2026-09-25,Grace Hopper,Zürich,CH,"Notebook, A5",4,6.75,returned,
+01530,2026-09-25,José Álvarez,Madrid,ES,Desk lamp,2,42.50,shipped,
+01531,2026-09-25,Katherine Johnson,東京,JP,Desk lamp,3,42.50,shipped,
+01532,2026-09-26,Niamh O'Brien,Madrid,ES,"27"" monitor",3,289.99,shipped,
+01533,2026-09-26,Ada Lovelace,Zürich,CH,"Notebook, A5",8,6.75,shipped,
+01534,2026-09-26,Alan Turing,London,UK,"Notebook, A5",4,6.75,shipped,
+01535,2026-09-26,山田 太郎,New York,US,Espresso machine,2,349.00,shipped,
+01536,2026-09-26,Grace Hopper,東京,JP,"27"" monitor",1,289.99,shipped,"Gift, please wrap"
+01537,2026-09-26,Katherine Johnson,東京,JP,Espresso machine,8,349.00,pending,
+01538,2026-09-27,Grace Hopper,Zürich,CH,"USB-C cable, 2m",2,11.20,returned,
+01539,2026-09-27,Zoë Müller,Zürich,CH,Espresso machine,5,349.00,shipped,
+01540,2026-09-27,Katherine Johnson,Zürich,CH,Espresso machine,4,349.00,returned,
+01541,2026-09-27,Alan Turing,New York,US,Desk lamp,1,42.50,shipped,"Customer said ""leave with neighbour"""
+01542,2026-09-27,Ada Lovelace,Dublin,IE,Espresso machine,2,349.00,shipped,
+01543,2026-09-28,Zoë Müller,東京,JP,"27"" monitor",2,289.99,shipped,
+01544,2026-09-28,Ada Lovelace,New York,US,Mechanical keyboard,3,129.00,shipped,"Customer said ""leave with neighbour"""
+01545,2026-09-28,Ada Lovelace,Madrid,ES,Mechanical keyboard,2,129.00,shipped,
+01546,2026-09-28,Ada Lovelace,New York,US,"USB-C cable, 2m",2,11.20,shipped,
+01547,2026-09-28,Niamh O'Brien,Zürich,CH,"USB-C cable, 2m",9,11.20,returned,
+01548,2026-09-28,Zoë Müller,Madrid,ES,Espresso machine,2,349.00,returned,
+01549,2026-09-29,Niamh O'Brien,Zürich,CH,"USB-C cable, 2m",8,11.20,returned,"Customer said ""leave with neighbour"""
+01550,2026-09-29,Alan Turing,Dublin,IE,"Notebook, A5",1,6.75,pending,"Customer said ""leave with neighbour"""
+01551,2026-09-29,Alan Turing,Madrid,ES,Espresso machine,1,349.00,pending,
+01552,2026-09-29,Katherine Johnson,東京,JP,Mechanical keyboard,8,129.00,shipped,
+01553,2026-09-29,Alan Turing,London,UK,"27"" monitor",9,289.99,shipped,"Gift, please wrap"
+01554,2026-09-29,Katherine Johnson,New York,US,"Notebook, A5",4,6.75,pending,
+01555,2026-09-30,José Álvarez,Zürich,CH,Desk lamp,6,42.50,shipped,
+01556,2026-09-30,Ada Lovelace,London,UK,Mechanical keyboard,1,129.00,pending,
+01557,2026-09-30,José Álvarez,東京,JP,"Notebook, A5",5,6.75,shipped,
+01558,2026-09-30,Grace Hopper,Zürich,CH,Desk lamp,8,42.50,shipped,
+01559,2026-09-30,José Álvarez,New York,US,Mechanical keyboard,1,129.00,pending,"Ring bell twice
+then call"
+01560,2026-10-01,Katherine Johnson,Dublin,IE,Mechanical keyboard,8,129.00,returned,
+01561,2026-10-01,山田 太郎,London,UK,Mechanical keyboard,5,129.00,shipped,
+01562,2026-10-01,Niamh O'Brien,London,UK,"Notebook, A5",1,6.75,pending,
+01563,2026-10-01,Ada Lovelace,New York,US,Espresso machine,9,349.00,returned,
+01564,2026-10-01,Grace Hopper,New York,US,Desk lamp,7,42.50,shipped,
+01565,2026-10-01,Grace Hopper,Dublin,IE,"Notebook, A5",9,6.75,shipped,
+01566,2026-10-02,Ada Lovelace,Madrid,ES,"Notebook, A5",3,6.75,shipped,
+01567,2026-10-02,Grace Hopper,London,UK,"USB-C cable, 2m",9,11.20,shipped,
+01568,2026-10-02,Grace Hopper,Dublin,IE,"USB-C cable, 2m",5,11.20,returned,
+01569,2026-10-02,Alan Turing,Zürich,CH,"USB-C cable, 2m",3,11.20,pending,
+01570,2026-10-02,Katherine Johnson,London,UK,Espresso machine,2,349.00,pending,
+01571,2026-10-02,Katherine Johnson,Zürich,CH,Desk lamp,1,42.50,shipped,
+01572,2026-10-03,Niamh O'Brien,London,UK,Espresso machine,6,349.00,returned,
+01573,2026-10-03,Alan Turing,Zürich,CH,"USB-C cable, 2m",9,11.20,shipped,
+01574,2026-10-03,José Álvarez,東京,JP,"27"" monitor",5,289.99,shipped,
+01575,2026-10-03,Niamh O'Brien,東京,JP,"27"" monitor",5,289.99,shipped,
+01576,2026-10-03,Katherine Johnson,New York,US,"27"" monitor",6,289.99,returned,
+01577,2026-10-03,Ada Lovelace,Zürich,CH,"Notebook, A5",5,6.75,pending,
+01578,2026-10-04,Katherine Johnson,London,UK,Espresso machine,3,349.00,pending,
+01579,2026-10-04,Niamh O'Brien,Dublin,IE,Mechanical keyboard,8,129.00,shipped,"Gift, please wrap"
+01580,2026-10-04,Grace Hopper,東京,JP,Desk lamp,8,42.50,shipped,"Ring bell twice
+then call"
+01581,2026-10-04,Grace Hopper,Zürich,CH,"27"" monitor",9,289.99,returned,
+01582,2026-10-04,Ada Lovelace,New York,US,"Notebook, A5",6,6.75,returned,
+01583,2026-10-05,Grace Hopper,Zürich,CH,Mechanical keyboard,6,129.00,shipped,
+01584,2026-10-05,Katherine Johnson,New York,US,"27"" monitor",2,289.99,shipped,"Customer said ""leave with neighbour"""
+01585,2026-10-05,José Álvarez,Dublin,IE,"USB-C cable, 2m",5,11.20,shipped,
+01586,2026-10-05,山田 太郎,London,UK,"Notebook, A5",6,6.75,shipped,"Customer said ""leave with neighbour"""
+01587,2026-10-05,Katherine Johnson,Dublin,IE,"27"" monitor",7,289.99,returned,
+01588,2026-10-05,Grace Hopper,London,UK,"27"" monitor",3,289.99,shipped,
+01589,2026-10-06,Zoë Müller,Dublin,IE,"27"" monitor",1,289.99,pending,
+01590,2026-10-06,山田 太郎,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+01591,2026-10-06,José Álvarez,London,UK,"27"" monitor",2,289.99,shipped,
+01592,2026-10-06,José Álvarez,New York,US,"27"" monitor",1,289.99,shipped,
+01593,2026-10-06,Zoë Müller,Dublin,IE,"USB-C cable, 2m",7,11.20,returned,
+01594,2026-10-06,山田 太郎,東京,JP,"27"" monitor",9,289.99,pending,
+01595,2026-10-07,Grace Hopper,London,UK,Mechanical keyboard,8,129.00,shipped,
+01596,2026-10-07,Katherine Johnson,Dublin,IE,"27"" monitor",1,289.99,shipped,"Customer said ""leave with neighbour"""
+01597,2026-10-07,Ada Lovelace,Dublin,IE,Desk lamp,6,42.50,shipped,
+01598,2026-10-07,山田 太郎,Zürich,CH,Desk lamp,4,42.50,returned,"Ring bell twice
+then call"
+01599,2026-10-07,Alan Turing,Dublin,IE,Mechanical keyboard,6,129.00,shipped,
+01600,2026-10-08,Zoë Müller,Madrid,ES,"USB-C cable, 2m",5,11.20,returned,"Gift, please wrap"
+01601,2026-10-08,Ada Lovelace,London,UK,Espresso machine,8,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01602,2026-10-08,Alan Turing,London,UK,Mechanical keyboard,6,129.00,returned,
+01603,2026-10-08,Zoë Müller,London,UK,Mechanical keyboard,8,129.00,returned,"Gift, please wrap"
+01604,2026-10-08,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",3,11.20,shipped,
+01605,2026-10-08,Grace Hopper,東京,JP,Mechanical keyboard,7,129.00,returned,
+01606,2026-10-09,Alan Turing,London,UK,"Notebook, A5",1,6.75,shipped,
+01607,2026-10-09,Grace Hopper,東京,JP,"Notebook, A5",8,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01608,2026-10-09,Niamh O'Brien,Madrid,ES,"27"" monitor",9,289.99,pending,
+01609,2026-10-09,Alan Turing,東京,JP,Desk lamp,9,42.50,pending,
+01610,2026-10-09,Ada Lovelace,Dublin,IE,"27"" monitor",6,289.99,pending,
+01611,2026-10-09,Zoë Müller,Zürich,CH,"Notebook, A5",6,6.75,shipped,
+01612,2026-10-10,Niamh O'Brien,Dublin,IE,"Notebook, A5",6,6.75,pending,
+01613,2026-10-10,山田 太郎,Madrid,ES,Mechanical keyboard,7,129.00,returned,
+01614,2026-10-10,Katherine Johnson,Zürich,CH,Espresso machine,3,349.00,pending,
+01615,2026-10-10,山田 太郎,東京,JP,Desk lamp,4,42.50,shipped,
+01616,2026-10-10,Alan Turing,New York,US,"Notebook, A5",5,6.75,shipped,
+01617,2026-10-10,Niamh O'Brien,Dublin,IE,"Notebook, A5",9,6.75,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01618,2026-10-11,Katherine Johnson,London,UK,"27"" monitor",6,289.99,shipped,"Ring bell twice
+then call"
+01619,2026-10-11,Niamh O'Brien,London,UK,Espresso machine,2,349.00,pending,
+01620,2026-10-11,José Álvarez,Zürich,CH,Mechanical keyboard,1,129.00,shipped,
+01621,2026-10-11,Zoë Müller,London,UK,"USB-C cable, 2m",6,11.20,returned,
+01622,2026-10-11,Alan Turing,Madrid,ES,Espresso machine,4,349.00,pending,
+01623,2026-10-12,山田 太郎,東京,JP,"27"" monitor",7,289.99,shipped,
+01624,2026-10-12,Katherine Johnson,東京,JP,Desk lamp,5,42.50,shipped,
+01625,2026-10-12,José Álvarez,Zürich,CH,"Notebook, A5",5,6.75,shipped,
+01626,2026-10-12,Alan Turing,New York,US,"USB-C cable, 2m",9,11.20,pending,
+01627,2026-10-12,Katherine Johnson,London,UK,Desk lamp,9,42.50,shipped,
+01628,2026-10-12,José Álvarez,New York,US,Mechanical keyboard,4,129.00,shipped,
+01629,2026-10-13,Alan Turing,New York,US,"USB-C cable, 2m",1,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01630,2026-10-13,山田 太郎,東京,JP,"Notebook, A5",2,6.75,returned,
+01631,2026-10-13,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",7,11.20,shipped,
+01632,2026-10-13,山田 太郎,Dublin,IE,Mechanical keyboard,1,129.00,pending,
+01633,2026-10-13,Ada Lovelace,Dublin,IE,"Notebook, A5",9,6.75,shipped,"Gift, please wrap"
+01634,2026-10-13,Alan Turing,London,UK,Desk lamp,9,42.50,shipped,
+01635,2026-10-14,Zoë Müller,London,UK,Desk lamp,2,42.50,returned,"Gift, please wrap"
+01636,2026-10-14,Niamh O'Brien,New York,US,Espresso machine,8,349.00,shipped,
+01637,2026-10-14,Zoë Müller,Madrid,ES,Espresso machine,2,349.00,returned,
+01638,2026-10-14,Katherine Johnson,東京,JP,Mechanical keyboard,4,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01639,2026-10-14,Niamh O'Brien,Madrid,ES,Desk lamp,8,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01640,2026-10-15,José Álvarez,Madrid,ES,Mechanical keyboard,8,129.00,shipped,
+01641,2026-10-15,Zoë Müller,Zürich,CH,Mechanical keyboard,5,129.00,returned,
+01642,2026-10-15,山田 太郎,London,UK,Desk lamp,9,42.50,shipped,"Ring bell twice
+then call"
+01643,2026-10-15,Katherine Johnson,Madrid,ES,Mechanical keyboard,7,129.00,pending,
+01644,2026-10-15,Zoë Müller,Dublin,IE,Mechanical keyboard,1,129.00,shipped,
+01645,2026-10-15,Grace Hopper,Madrid,ES,Mechanical keyboard,9,129.00,shipped,
+01646,2026-10-16,Zoë Müller,London,UK,Mechanical keyboard,2,129.00,shipped,
+01647,2026-10-16,Ada Lovelace,Dublin,IE,"Notebook, A5",9,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01648,2026-10-16,Niamh O'Brien,東京,JP,Espresso machine,8,349.00,shipped,
+01649,2026-10-16,Grace Hopper,New York,US,"USB-C cable, 2m",8,11.20,shipped,"Gift, please wrap"
+01650,2026-10-16,山田 太郎,Madrid,ES,"27"" monitor",2,289.99,shipped,"Gift, please wrap"
+01651,2026-10-16,Alan Turing,東京,JP,"USB-C cable, 2m",6,11.20,returned,
+01652,2026-10-17,Katherine Johnson,Madrid,ES,Desk lamp,3,42.50,shipped,
+01653,2026-10-17,Zoë Müller,東京,JP,Mechanical keyboard,8,129.00,returned,
+01654,2026-10-17,Ada Lovelace,Madrid,ES,"Notebook, A5",7,6.75,returned,
+01655,2026-10-17,Katherine Johnson,Madrid,ES,"Notebook, A5",6,6.75,returned,
+01656,2026-10-17,José Álvarez,New York,US,"27"" monitor",9,289.99,pending,
+01657,2026-10-17,Grace Hopper,New York,US,Espresso machine,4,349.00,pending,
+01658,2026-10-18,Alan Turing,London,UK,Mechanical keyboard,1,129.00,pending,"Gift, please wrap"
+01659,2026-10-18,José Álvarez,Zürich,CH,Desk lamp,4,42.50,returned,"Gift, please wrap"
+01660,2026-10-18,Grace Hopper,New York,US,Mechanical keyboard,2,129.00,shipped,"Ring bell twice
+then call"
+01661,2026-10-18,Katherine Johnson,東京,JP,Espresso machine,5,349.00,shipped,"Customer said ""leave with neighbour"""
+01662,2026-10-18,Niamh O'Brien,東京,JP,Desk lamp,3,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01663,2026-10-19,Grace Hopper,Dublin,IE,Desk lamp,9,42.50,returned,
+01664,2026-10-19,Ada Lovelace,Zürich,CH,"Notebook, A5",9,6.75,pending,
+01665,2026-10-19,José Álvarez,東京,JP,"Notebook, A5",8,6.75,shipped,"Gift, please wrap"
+01666,2026-10-19,Alan Turing,Dublin,IE,"USB-C cable, 2m",3,11.20,returned,
+01667,2026-10-19,山田 太郎,London,UK,"27"" monitor",9,289.99,shipped,
+01668,2026-10-19,Ada Lovelace,New York,US,Espresso machine,1,349.00,shipped,
+01669,2026-10-20,Grace Hopper,Zürich,CH,Espresso machine,4,349.00,pending,
+01670,2026-10-20,Katherine Johnson,London,UK,Mechanical keyboard,3,129.00,pending,
+01671,2026-10-20,Katherine Johnson,Dublin,IE,Espresso machine,9,349.00,shipped,
+01672,2026-10-20,Zoë Müller,Madrid,ES,Espresso machine,9,349.00,shipped,
+01673,2026-10-20,Grace Hopper,New York,US,"27"" monitor",4,289.99,shipped,
+01674,2026-10-20,山田 太郎,東京,JP,Espresso machine,2,349.00,pending,"Customer said ""leave with neighbour"""
+01675,2026-10-21,山田 太郎,Zürich,CH,Espresso machine,5,349.00,pending,"Ring bell twice
+then call"
+01676,2026-10-21,Niamh O'Brien,New York,US,"USB-C cable, 2m",5,11.20,shipped,
+01677,2026-10-21,Alan Turing,Zürich,CH,Espresso machine,9,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01678,2026-10-21,Ada Lovelace,London,UK,"27"" monitor",8,289.99,returned,"Gift, please wrap"
+01679,2026-10-21,Alan Turing,Dublin,IE,Espresso machine,5,349.00,pending,
+01680,2026-10-22,Zoë Müller,New York,US,Desk lamp,8,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01681,2026-10-22,José Álvarez,London,UK,"USB-C cable, 2m",5,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01682,2026-10-22,Katherine Johnson,Dublin,IE,Espresso machine,8,349.00,pending,"Gift, please wrap"
+01683,2026-10-22,Katherine Johnson,東京,JP,Mechanical keyboard,2,129.00,shipped,
+01684,2026-10-22,José Álvarez,New York,US,"27"" monitor",2,289.99,returned,
+01685,2026-10-22,Zoë Müller,London,UK,"27"" monitor",1,289.99,shipped,
+01686,2026-10-23,Alan Turing,Madrid,ES,"27"" monitor",9,289.99,returned,"Customer said ""leave with neighbour"""
+01687,2026-10-23,Zoë Müller,Madrid,ES,Mechanical keyboard,5,129.00,returned,
+01688,2026-10-23,José Álvarez,Zürich,CH,"USB-C cable, 2m",2,11.20,shipped,"Ring bell twice
+then call"
+01689,2026-10-23,Katherine Johnson,東京,JP,Espresso machine,5,349.00,returned,
+01690,2026-10-23,Ada Lovelace,Zürich,CH,"Notebook, A5",2,6.75,pending,
+01691,2026-10-23,Ada Lovelace,Madrid,ES,Desk lamp,5,42.50,returned,
+01692,2026-10-24,Niamh O'Brien,Zürich,CH,Mechanical keyboard,6,129.00,returned,"Ring bell twice
+then call"
+01693,2026-10-24,Ada Lovelace,東京,JP,"27"" monitor",2,289.99,shipped,
+01694,2026-10-24,Niamh O'Brien,Dublin,IE,"27"" monitor",2,289.99,shipped,
+01695,2026-10-24,Zoë Müller,東京,JP,"USB-C cable, 2m",6,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01696,2026-10-24,Zoë Müller,London,UK,Espresso machine,6,349.00,shipped,
+01697,2026-10-24,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",3,11.20,shipped,
+01698,2026-10-25,Grace Hopper,New York,US,"Notebook, A5",1,6.75,shipped,
+01699,2026-10-25,Alan Turing,Madrid,ES,"USB-C cable, 2m",5,11.20,shipped,
+01700,2026-10-25,山田 太郎,Dublin,IE,"USB-C cable, 2m",9,11.20,shipped,"Customer said ""leave with neighbour"""
+01701,2026-10-25,José Álvarez,東京,JP,"Notebook, A5",5,6.75,pending,"Ring bell twice
+then call"
+01702,2026-10-25,Grace Hopper,Madrid,ES,"27"" monitor",3,289.99,shipped,
+01703,2026-10-26,山田 太郎,東京,JP,"27"" monitor",2,289.99,shipped,
+01704,2026-10-26,Niamh O'Brien,Zürich,CH,Mechanical keyboard,6,129.00,returned,
+01705,2026-10-26,Katherine Johnson,東京,JP,Mechanical keyboard,5,129.00,pending,
+01706,2026-10-26,Grace Hopper,New York,US,"USB-C cable, 2m",9,11.20,shipped,
+01707,2026-10-26,山田 太郎,New York,US,"USB-C cable, 2m",1,11.20,pending,
+01708,2026-10-26,Grace Hopper,Zürich,CH,"Notebook, A5",4,6.75,shipped,"Gift, please wrap"
+01709,2026-10-27,José Álvarez,London,UK,Mechanical keyboard,8,129.00,shipped,
+01710,2026-10-27,Grace Hopper,東京,JP,"27"" monitor",3,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01711,2026-10-27,Ada Lovelace,London,UK,Mechanical keyboard,8,129.00,shipped,"Ring bell twice
+then call"
+01712,2026-10-27,Grace Hopper,東京,JP,"27"" monitor",7,289.99,shipped,
+01713,2026-10-27,山田 太郎,London,UK,Espresso machine,4,349.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01714,2026-10-27,Grace Hopper,London,UK,Mechanical keyboard,7,129.00,shipped,"Ring bell twice
+then call"
+01715,2026-10-28,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",4,11.20,returned,
+01716,2026-10-28,Alan Turing,New York,US,"Notebook, A5",1,6.75,pending,"Customer said ""leave with neighbour"""
+01717,2026-10-28,Katherine Johnson,東京,JP,Desk lamp,9,42.50,pending,
+01718,2026-10-28,Zoë Müller,New York,US,Mechanical keyboard,8,129.00,shipped,
+01719,2026-10-28,Alan Turing,東京,JP,"USB-C cable, 2m",4,11.20,shipped,
+01720,2026-10-29,Katherine Johnson,東京,JP,"USB-C cable, 2m",1,11.20,shipped,
+01721,2026-10-29,Grace Hopper,Dublin,IE,"Notebook, A5",5,6.75,returned,
+01722,2026-10-29,Zoë Müller,Zürich,CH,"27"" monitor",8,289.99,pending,
+01723,2026-10-29,José Álvarez,New York,US,"USB-C cable, 2m",6,11.20,pending,
+01724,2026-10-29,Niamh O'Brien,Dublin,IE,"27"" monitor",9,289.99,shipped,
+01725,2026-10-29,Katherine Johnson,Dublin,IE,Desk lamp,7,42.50,returned,
+01726,2026-10-30,Niamh O'Brien,Zürich,CH,"Notebook, A5",7,6.75,pending,
+01727,2026-10-30,Ada Lovelace,Zürich,CH,Desk lamp,1,42.50,shipped,
+01728,2026-10-30,Katherine Johnson,Zürich,CH,Desk lamp,8,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01729,2026-10-30,Niamh O'Brien,Dublin,IE,"USB-C cable, 2m",4,11.20,shipped,
+01730,2026-10-30,山田 太郎,Dublin,IE,Espresso machine,5,349.00,shipped,
+01731,2026-10-30,José Álvarez,Dublin,IE,"27"" monitor",4,289.99,returned,
+01732,2026-10-31,Ada Lovelace,London,UK,"USB-C cable, 2m",9,11.20,shipped,
+01733,2026-10-31,Niamh O'Brien,London,UK,"27"" monitor",3,289.99,shipped,
+01734,2026-10-31,Alan Turing,Dublin,IE,"USB-C cable, 2m",3,11.20,shipped,
+01735,2026-10-31,Grace Hopper,London,UK,Espresso machine,4,349.00,shipped,
+01736,2026-10-31,José Álvarez,London,UK,Espresso machine,3,349.00,shipped,
+01737,2026-10-31,Grace Hopper,Dublin,IE,Desk lamp,7,42.50,pending,
+01738,2026-11-01,José Álvarez,London,UK,Mechanical keyboard,6,129.00,shipped,
+01739,2026-11-01,Alan Turing,London,UK,Mechanical keyboard,9,129.00,shipped,
+01740,2026-11-01,Zoë Müller,Zürich,CH,"USB-C cable, 2m",2,11.20,shipped,
+01741,2026-11-01,Katherine Johnson,Dublin,IE,Espresso machine,5,349.00,shipped,"Gift, please wrap"
+01742,2026-11-01,Ada Lovelace,Dublin,IE,"USB-C cable, 2m",4,11.20,pending,
+01743,2026-11-02,山田 太郎,Madrid,ES,"USB-C cable, 2m",8,11.20,shipped,
+01744,2026-11-02,Alan Turing,東京,JP,"27"" monitor",7,289.99,returned,
+01745,2026-11-02,Katherine Johnson,London,UK,Desk lamp,7,42.50,shipped,
+01746,2026-11-02,Zoë Müller,Madrid,ES,Espresso machine,5,349.00,shipped,"Ring bell twice
+then call"
+01747,2026-11-02,Alan Turing,Madrid,ES,Desk lamp,2,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01748,2026-11-02,Katherine Johnson,London,UK,"Notebook, A5",3,6.75,returned,"Ring bell twice
+then call"
+01749,2026-11-03,Grace Hopper,London,UK,"27"" monitor",1,289.99,shipped,
+01750,2026-11-03,Alan Turing,Zürich,CH,"USB-C cable, 2m",9,11.20,shipped,
+01751,2026-11-03,Alan Turing,東京,JP,Mechanical keyboard,4,129.00,shipped,
+01752,2026-11-03,José Álvarez,Dublin,IE,"USB-C cable, 2m",8,11.20,pending,"Ring bell twice
+then call"
+01753,2026-11-03,José Álvarez,Madrid,ES,Espresso machine,1,349.00,shipped,"Ring bell twice
+then call"
+01754,2026-11-03,Grace Hopper,Zürich,CH,Mechanical keyboard,5,129.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01755,2026-11-04,Grace Hopper,Dublin,IE,Espresso machine,9,349.00,shipped,"Ring bell twice
+then call"
+01756,2026-11-04,Zoë Müller,東京,JP,"27"" monitor",3,289.99,shipped,
+01757,2026-11-04,山田 太郎,Madrid,ES,Desk lamp,9,42.50,shipped,
+01758,2026-11-04,Ada Lovelace,Madrid,ES,"USB-C cable, 2m",2,11.20,returned,
+01759,2026-11-04,Alan Turing,London,UK,Espresso machine,3,349.00,shipped,
+01760,2026-11-05,山田 太郎,東京,JP,Mechanical keyboard,9,129.00,shipped,
+01761,2026-11-05,Zoë Müller,東京,JP,Espresso machine,4,349.00,returned,
+01762,2026-11-05,Katherine Johnson,London,UK,Mechanical keyboard,6,129.00,shipped,"Customer said ""leave with neighbour"""
+01763,2026-11-05,Grace Hopper,New York,US,Espresso machine,9,349.00,shipped,
+01764,2026-11-05,山田 太郎,London,UK,Desk lamp,5,42.50,shipped,"Customer said ""leave with neighbour"""
+01765,2026-11-05,Niamh O'Brien,Madrid,ES,"27"" monitor",5,289.99,returned,
+01766,2026-11-06,Grace Hopper,東京,JP,"Notebook, A5",7,6.75,shipped,
+01767,2026-11-06,José Álvarez,Madrid,ES,Mechanical keyboard,7,129.00,shipped,
+01768,2026-11-06,Zoë Müller,London,UK,"USB-C cable, 2m",4,11.20,shipped,
+01769,2026-11-06,Alan Turing,東京,JP,Desk lamp,5,42.50,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01770,2026-11-06,Grace Hopper,London,UK,Espresso machine,2,349.00,pending,"Customer said ""leave with neighbour"""
+01771,2026-11-06,Katherine Johnson,London,UK,Mechanical keyboard,1,129.00,shipped,
+01772,2026-11-07,山田 太郎,Dublin,IE,"USB-C cable, 2m",6,11.20,shipped,
+01773,2026-11-07,Niamh O'Brien,London,UK,Espresso machine,9,349.00,returned,
+01774,2026-11-07,Zoë Müller,東京,JP,"27"" monitor",5,289.99,shipped,
+01775,2026-11-07,Niamh O'Brien,Dublin,IE,"Notebook, A5",8,6.75,shipped,
+01776,2026-11-07,José Álvarez,London,UK,Mechanical keyboard,3,129.00,returned,
+01777,2026-11-07,Katherine Johnson,東京,JP,"Notebook, A5",8,6.75,shipped,
+01778,2026-11-08,Zoë Müller,東京,JP,"27"" monitor",1,289.99,returned,"Ring bell twice
+then call"
+01779,2026-11-08,Niamh O'Brien,Zürich,CH,"27"" monitor",9,289.99,shipped,"Gift, please wrap"
+01780,2026-11-08,Alan Turing,Zürich,CH,"Notebook, A5",9,6.75,pending,
+01781,2026-11-08,Niamh O'Brien,Madrid,ES,"27"" monitor",6,289.99,shipped,"Gift, please wrap"
+01782,2026-11-08,Katherine Johnson,New York,US,Desk lamp,1,42.50,shipped,
+01783,2026-11-09,Alan Turing,Madrid,ES,"USB-C cable, 2m",7,11.20,pending,
+01784,2026-11-09,Zoë Müller,東京,JP,"27"" monitor",4,289.99,shipped,"Ring bell twice
+then call"
+01785,2026-11-09,Grace Hopper,Zürich,CH,Espresso machine,8,349.00,returned,
+01786,2026-11-09,山田 太郎,London,UK,"USB-C cable, 2m",7,11.20,returned,
+01787,2026-11-09,Alan Turing,New York,US,"27"" monitor",4,289.99,pending,
+01788,2026-11-09,Grace Hopper,Zürich,CH,"Notebook, A5",7,6.75,shipped,
+01789,2026-11-10,Grace Hopper,Dublin,IE,"Notebook, A5",8,6.75,returned,"Gift, please wrap"
+01790,2026-11-10,Grace Hopper,Madrid,ES,Espresso machine,6,349.00,shipped,"Customer said ""leave with neighbour"""
+01791,2026-11-10,Zoë Müller,London,UK,"Notebook, A5",5,6.75,returned,
+01792,2026-11-10,José Álvarez,New York,US,Desk lamp,6,42.50,pending,"Customer said ""leave with neighbour"""
+01793,2026-11-10,Zoë Müller,Zürich,CH,Espresso machine,2,349.00,pending,"Ring bell twice
+then call"
+01794,2026-11-10,Zoë Müller,Zürich,CH,Espresso machine,4,349.00,shipped,
+01795,2026-11-11,Alan Turing,Madrid,ES,Desk lamp,2,42.50,returned,
+01796,2026-11-11,Alan Turing,Madrid,ES,"USB-C cable, 2m",2,11.20,pending,
+01797,2026-11-11,Katherine Johnson,London,UK,"USB-C cable, 2m",1,11.20,shipped,
+01798,2026-11-11,José Álvarez,New York,US,"USB-C cable, 2m",4,11.20,pending,"Ring bell twice
+then call"
+01799,2026-11-11,Zoë Müller,Madrid,ES,Mechanical keyboard,9,129.00,shipped,
+01800,2026-11-12,Ada Lovelace,Dublin,IE,Espresso machine,8,349.00,shipped,
+01801,2026-11-12,Alan Turing,東京,JP,"USB-C cable, 2m",7,11.20,shipped,
+01802,2026-11-12,Zoë Müller,Dublin,IE,"27"" monitor",8,289.99,pending,
+01803,2026-11-12,山田 太郎,London,UK,"27"" monitor",2,289.99,shipped,"Ring bell twice
+then call"
+01804,2026-11-12,Zoë Müller,Dublin,IE,Mechanical keyboard,1,129.00,pending,
+01805,2026-11-12,José Álvarez,New York,US,Espresso machine,8,349.00,returned,
+01806,2026-11-13,Grace Hopper,London,UK,Mechanical keyboard,5,129.00,returned,
+01807,2026-11-13,Niamh O'Brien,Zürich,CH,"27"" monitor",5,289.99,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01808,2026-11-13,山田 太郎,Madrid,ES,Desk lamp,6,42.50,shipped,
+01809,2026-11-13,Zoë Müller,Zürich,CH,"USB-C cable, 2m",4,11.20,shipped,
+01810,2026-11-13,Alan Turing,Dublin,IE,"27"" monitor",6,289.99,returned,
+01811,2026-11-13,山田 太郎,Dublin,IE,"USB-C cable, 2m",3,11.20,returned,
+01812,2026-11-14,Niamh O'Brien,Madrid,ES,"27"" monitor",9,289.99,shipped,"Gift, please wrap"
+01813,2026-11-14,Grace Hopper,東京,JP,"27"" monitor",1,289.99,shipped,
+01814,2026-11-14,Alan Turing,Madrid,ES,Espresso machine,3,349.00,shipped,
+01815,2026-11-14,Alan Turing,東京,JP,"27"" monitor",4,289.99,returned,
+01816,2026-11-14,Katherine Johnson,Madrid,ES,Espresso machine,2,349.00,returned,"Ring bell twice
+then call"
+01817,2026-11-14,山田 太郎,東京,JP,Mechanical keyboard,9,129.00,shipped,"Ring bell twice
+then call"
+01818,2026-11-15,Niamh O'Brien,New York,US,"USB-C cable, 2m",2,11.20,shipped,
+01819,2026-11-15,Niamh O'Brien,Zürich,CH,"27"" monitor",7,289.99,shipped,"Gift, please wrap"
+01820,2026-11-15,Ada Lovelace,New York,US,"USB-C cable, 2m",6,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01821,2026-11-15,山田 太郎,Zürich,CH,Mechanical keyboard,7,129.00,pending,"Ring bell twice
+then call"
+01822,2026-11-15,山田 太郎,Dublin,IE,Espresso machine,3,349.00,returned,
+01823,2026-11-16,Niamh O'Brien,Zürich,CH,"27"" monitor",7,289.99,returned,
+01824,2026-11-16,Grace Hopper,Zürich,CH,Desk lamp,3,42.50,returned,
+01825,2026-11-16,Grace Hopper,Zürich,CH,"Notebook, A5",5,6.75,shipped,"Customer said ""leave with neighbour"""
+01826,2026-11-16,Ada Lovelace,Madrid,ES,"27"" monitor",2,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01827,2026-11-16,Alan Turing,Zürich,CH,"USB-C cable, 2m",3,11.20,shipped,
+01828,2026-11-16,山田 太郎,New York,US,"27"" monitor",6,289.99,shipped,
+01829,2026-11-17,Grace Hopper,東京,JP,"USB-C cable, 2m",7,11.20,returned,"Gift, please wrap"
+01830,2026-11-17,山田 太郎,Zürich,CH,"Notebook, A5",1,6.75,shipped,
+01831,2026-11-17,Ada Lovelace,Dublin,IE,Mechanical keyboard,8,129.00,shipped,
+01832,2026-11-17,Katherine Johnson,東京,JP,"Notebook, A5",6,6.75,shipped,
+01833,2026-11-17,Zoë Müller,Madrid,ES,"USB-C cable, 2m",6,11.20,shipped,
+01834,2026-11-17,José Álvarez,Zürich,CH,"Notebook, A5",8,6.75,pending,
+01835,2026-11-18,山田 太郎,東京,JP,Espresso machine,3,349.00,returned,
+01836,2026-11-18,Niamh O'Brien,Zürich,CH,Desk lamp,3,42.50,returned,
+01837,2026-11-18,Grace Hopper,東京,JP,"USB-C cable, 2m",1,11.20,shipped,
+01838,2026-11-18,Katherine Johnson,Madrid,ES,"27"" monitor",3,289.99,shipped,
+01839,2026-11-18,Katherine Johnson,New York,US,"27"" monitor",2,289.99,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01840,2026-11-19,Katherine Johnson,Dublin,IE,Desk lamp,3,42.50,shipped,
+01841,2026-11-19,Alan Turing,New York,US,Desk lamp,1,42.50,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01842,2026-11-19,Ada Lovelace,東京,JP,"27"" monitor",2,289.99,pending,
+01843,2026-11-19,José Álvarez,Zürich,CH,Espresso machine,2,349.00,pending,
+01844,2026-11-19,Zoë Müller,東京,JP,"27"" monitor",7,289.99,pending,
+01845,2026-11-19,Niamh O'Brien,New York,US,"USB-C cable, 2m",8,11.20,returned,
+01846,2026-11-20,Katherine Johnson,Dublin,IE,Desk lamp,4,42.50,shipped,
+01847,2026-11-20,山田 太郎,Zürich,CH,"Notebook, A5",6,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01848,2026-11-20,Alan Turing,東京,JP,"Notebook, A5",1,6.75,pending,"Gift, please wrap"
+01849,2026-11-20,Ada Lovelace,Zürich,CH,"27"" monitor",3,289.99,shipped,
+01850,2026-11-20,Ada Lovelace,Madrid,ES,"27"" monitor",6,289.99,shipped,"Ring bell twice
+then call"
+01851,2026-11-20,Katherine Johnson,Dublin,IE,"27"" monitor",2,289.99,shipped,"Customer said ""leave with neighbour"""
+01852,2026-11-21,Alan Turing,Dublin,IE,"Notebook, A5",7,6.75,returned,
+01853,2026-11-21,Katherine Johnson,Madrid,ES,Mechanical keyboard,8,129.00,pending,"Customer said ""leave with neighbour"""
+01854,2026-11-21,Niamh O'Brien,New York,US,"Notebook, A5",1,6.75,shipped,
+01855,2026-11-21,Ada Lovelace,Zürich,CH,"Notebook, A5",9,6.75,pending,"Gift, please wrap"
+01856,2026-11-21,Zoë Müller,London,UK,Mechanical keyboard,6,129.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01857,2026-11-21,Niamh O'Brien,London,UK,"Notebook, A5",2,6.75,shipped,"Gift, please wrap"
+01858,2026-11-22,Zoë Müller,New York,US,"USB-C cable, 2m",8,11.20,returned,"Gift, please wrap"
+01859,2026-11-22,Katherine Johnson,Zürich,CH,"Notebook, A5",7,6.75,returned,"Ring bell twice
+then call"
+01860,2026-11-22,Alan Turing,New York,US,"USB-C cable, 2m",4,11.20,shipped,
+01861,2026-11-22,山田 太郎,東京,JP,Mechanical keyboard,5,129.00,shipped,
+01862,2026-11-22,Grace Hopper,Madrid,ES,Mechanical keyboard,5,129.00,shipped,
+01863,2026-11-23,Grace Hopper,Zürich,CH,Espresso machine,4,349.00,returned,
+01864,2026-11-23,Katherine Johnson,Madrid,ES,"Notebook, A5",4,6.75,pending,
+01865,2026-11-23,山田 太郎,Zürich,CH,"27"" monitor",3,289.99,returned,
+01866,2026-11-23,Alan Turing,Dublin,IE,Espresso machine,2,349.00,pending,
+01867,2026-11-23,Zoë Müller,Madrid,ES,"Notebook, A5",5,6.75,shipped,"Gift, please wrap"
+01868,2026-11-23,Katherine Johnson,Dublin,IE,Mechanical keyboard,3,129.00,shipped,
+01869,2026-11-24,José Álvarez,Dublin,IE,Mechanical keyboard,3,129.00,shipped,"Gift, please wrap"
+01870,2026-11-24,José Álvarez,London,UK,"27"" monitor",6,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01871,2026-11-24,Zoë Müller,Dublin,IE,"Notebook, A5",1,6.75,shipped,"Gift, please wrap"
+01872,2026-11-24,Niamh O'Brien,Dublin,IE,Mechanical keyboard,9,129.00,returned,
+01873,2026-11-24,Niamh O'Brien,東京,JP,"Notebook, A5",6,6.75,shipped,
+01874,2026-11-24,Ada Lovelace,東京,JP,Desk lamp,3,42.50,returned,"Customer said ""leave with neighbour"""
+01875,2026-11-25,Zoë Müller,New York,US,"Notebook, A5",5,6.75,shipped,
+01876,2026-11-25,Grace Hopper,London,UK,Espresso machine,5,349.00,pending,
+01877,2026-11-25,Alan Turing,東京,JP,"USB-C cable, 2m",8,11.20,pending,
+01878,2026-11-25,山田 太郎,Zürich,CH,Espresso machine,6,349.00,shipped,
+01879,2026-11-25,Katherine Johnson,London,UK,"Notebook, A5",2,6.75,shipped,
+01880,2026-11-26,山田 太郎,Zürich,CH,"USB-C cable, 2m",2,11.20,pending,
+01881,2026-11-26,Alan Turing,Dublin,IE,Espresso machine,7,349.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01882,2026-11-26,山田 太郎,London,UK,Espresso machine,1,349.00,returned,"Customer said ""leave with neighbour"""
+01883,2026-11-26,Katherine Johnson,Zürich,CH,Mechanical keyboard,7,129.00,pending,
+01884,2026-11-26,山田 太郎,東京,JP,"USB-C cable, 2m",6,11.20,pending,
+01885,2026-11-26,Grace Hopper,Madrid,ES,Desk lamp,6,42.50,shipped,"Ring bell twice
+then call"
+01886,2026-11-27,José Álvarez,Madrid,ES,Desk lamp,2,42.50,shipped,
+01887,2026-11-27,Zoë Müller,東京,JP,"Notebook, A5",4,6.75,shipped,
+01888,2026-11-27,José Álvarez,New York,US,Mechanical keyboard,6,129.00,pending,
+01889,2026-11-27,Zoë Müller,Madrid,ES,"USB-C cable, 2m",8,11.20,returned,
+01890,2026-11-27,Zoë Müller,Madrid,ES,Mechanical keyboard,5,129.00,returned,"Customer said ""leave with neighbour"""
+01891,2026-11-27,Niamh O'Brien,London,UK,Desk lamp,8,42.50,pending,
+01892,2026-11-28,Ada Lovelace,Zürich,CH,"27"" monitor",4,289.99,returned,
+01893,2026-11-28,Grace Hopper,London,UK,Mechanical keyboard,2,129.00,shipped,"Ring bell twice
+then call"
+01894,2026-11-28,Niamh O'Brien,Madrid,ES,"Notebook, A5",2,6.75,pending,
+01895,2026-11-28,Grace Hopper,東京,JP,Mechanical keyboard,8,129.00,shipped,"Ring bell twice
+then call"
+01896,2026-11-28,Ada Lovelace,Zürich,CH,"Notebook, A5",9,6.75,shipped,
+01897,2026-11-28,Alan Turing,New York,US,"Notebook, A5",2,6.75,shipped,"Gift, please wrap"
+01898,2026-11-29,Grace Hopper,東京,JP,"USB-C cable, 2m",4,11.20,shipped,
+01899,2026-11-29,Niamh O'Brien,Zürich,CH,Desk lamp,4,42.50,shipped,
+01900,2026-11-29,山田 太郎,New York,US,Desk lamp,8,42.50,pending,
+01901,2026-11-29,José Álvarez,東京,JP,Espresso machine,6,349.00,shipped,
+01902,2026-11-29,Niamh O'Brien,London,UK,Desk lamp,3,42.50,returned,
+01903,2026-11-30,山田 太郎,London,UK,"USB-C cable, 2m",2,11.20,shipped,
+01904,2026-11-30,Katherine Johnson,Dublin,IE,"USB-C cable, 2m",3,11.20,shipped,
+01905,2026-11-30,Katherine Johnson,Madrid,ES,Espresso machine,3,349.00,returned,
+01906,2026-11-30,Ada Lovelace,Zürich,CH,Espresso machine,5,349.00,shipped,"Gift, please wrap"
+01907,2026-11-30,José Álvarez,New York,US,Desk lamp,4,42.50,pending,"Ring bell twice
+then call"
+01908,2026-11-30,Grace Hopper,New York,US,"USB-C cable, 2m",7,11.20,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01909,2026-12-01,José Álvarez,Zürich,CH,"27"" monitor",3,289.99,returned,"Gift, please wrap"
+01910,2026-12-01,Ada Lovelace,Zürich,CH,Mechanical keyboard,5,129.00,shipped,"Ring bell twice
+then call"
+01911,2026-12-01,Ada Lovelace,New York,US,Mechanical keyboard,5,129.00,pending,
+01912,2026-12-01,José Álvarez,London,UK,"27"" monitor",2,289.99,returned,"Gift, please wrap"
+01913,2026-12-01,Katherine Johnson,Dublin,IE,Espresso machine,1,349.00,returned,
+01914,2026-12-01,Niamh O'Brien,New York,US,Espresso machine,2,349.00,pending,"Gift, please wrap"
+01915,2026-12-02,Niamh O'Brien,London,UK,"27"" monitor",7,289.99,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01916,2026-12-02,Alan Turing,Madrid,ES,Espresso machine,7,349.00,pending,"Customer said ""leave with neighbour"""
+01917,2026-12-02,Ada Lovelace,Zürich,CH,Espresso machine,5,349.00,shipped,"Ring bell twice
+then call"
+01918,2026-12-02,José Álvarez,Dublin,IE,Desk lamp,3,42.50,shipped,
+01919,2026-12-02,Grace Hopper,New York,US,"USB-C cable, 2m",5,11.20,pending,
+01920,2026-12-03,Katherine Johnson,Madrid,ES,Mechanical keyboard,1,129.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01921,2026-12-03,José Álvarez,Madrid,ES,Mechanical keyboard,4,129.00,shipped,
+01922,2026-12-03,Niamh O'Brien,London,UK,"USB-C cable, 2m",2,11.20,shipped,"Ring bell twice
+then call"
+01923,2026-12-03,Niamh O'Brien,Zürich,CH,Desk lamp,1,42.50,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01924,2026-12-03,Grace Hopper,London,UK,"Notebook, A5",2,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01925,2026-12-03,山田 太郎,London,UK,"USB-C cable, 2m",4,11.20,returned,"Ring bell twice
+then call"
+01926,2026-12-04,Alan Turing,London,UK,Desk lamp,5,42.50,returned,"Ring bell twice
+then call"
+01927,2026-12-04,Grace Hopper,東京,JP,"Notebook, A5",9,6.75,pending,
+01928,2026-12-04,山田 太郎,Dublin,IE,Desk lamp,2,42.50,shipped,"Ring bell twice
+then call"
+01929,2026-12-04,Katherine Johnson,Madrid,ES,Desk lamp,9,42.50,shipped,
+01930,2026-12-04,Zoë Müller,Dublin,IE,Espresso machine,7,349.00,shipped,
+01931,2026-12-04,Zoë Müller,Dublin,IE,Mechanical keyboard,4,129.00,returned,"Customer said ""leave with neighbour"""
+01932,2026-12-05,Katherine Johnson,New York,US,Mechanical keyboard,7,129.00,shipped,
+01933,2026-12-05,Katherine Johnson,Madrid,ES,Espresso machine,9,349.00,returned,
+01934,2026-12-05,Katherine Johnson,London,UK,Mechanical keyboard,5,129.00,returned,
+01935,2026-12-05,Niamh O'Brien,Madrid,ES,Espresso machine,2,349.00,returned,
+01936,2026-12-05,Alan Turing,New York,US,"27"" monitor",2,289.99,pending,
+01937,2026-12-05,Zoë Müller,Zürich,CH,Mechanical keyboard,6,129.00,shipped,"Customer said ""leave with neighbour"""
+01938,2026-12-06,Katherine Johnson,New York,US,"USB-C cable, 2m",3,11.20,returned,
+01939,2026-12-06,José Álvarez,東京,JP,Espresso machine,7,349.00,shipped,"Gift, please wrap"
+01940,2026-12-06,José Álvarez,東京,JP,Mechanical keyboard,2,129.00,shipped,
+01941,2026-12-06,Niamh O'Brien,London,UK,"27"" monitor",6,289.99,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01942,2026-12-06,Katherine Johnson,London,UK,Desk lamp,5,42.50,shipped,
+01943,2026-12-07,Ada Lovelace,Zürich,CH,Mechanical keyboard,6,129.00,returned,
+01944,2026-12-07,Niamh O'Brien,東京,JP,Espresso machine,6,349.00,returned,"Customer said ""leave with neighbour"""
+01945,2026-12-07,Niamh O'Brien,Dublin,IE,"Notebook, A5",3,6.75,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01946,2026-12-07,Zoë Müller,東京,JP,Espresso machine,3,349.00,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01947,2026-12-07,Grace Hopper,Zürich,CH,"USB-C cable, 2m",6,11.20,pending,
+01948,2026-12-07,José Álvarez,Zürich,CH,Mechanical keyboard,7,129.00,shipped,
+01949,2026-12-08,Alan Turing,New York,US,"Notebook, A5",3,6.75,shipped,
+01950,2026-12-08,Katherine Johnson,London,UK,Espresso machine,7,349.00,shipped,
+01951,2026-12-08,Alan Turing,Zürich,CH,Espresso machine,9,349.00,pending,
+01952,2026-12-08,Alan Turing,London,UK,Mechanical keyboard,7,129.00,pending,"Ring bell twice
+then call"
+01953,2026-12-08,Zoë Müller,Madrid,ES,Espresso machine,7,349.00,pending,
+01954,2026-12-08,山田 太郎,Madrid,ES,"27"" monitor",9,289.99,pending,
+01955,2026-12-09,Grace Hopper,Zürich,CH,Mechanical keyboard,1,129.00,returned,"Ring bell twice
+then call"
+01956,2026-12-09,Niamh O'Brien,Madrid,ES,Mechanical keyboard,8,129.00,returned,
+01957,2026-12-09,Grace Hopper,Dublin,IE,Mechanical keyboard,1,129.00,pending,
+01958,2026-12-09,Grace Hopper,New York,US,Desk lamp,7,42.50,shipped,
+01959,2026-12-09,Niamh O'Brien,London,UK,Desk lamp,4,42.50,shipped,
+01960,2026-12-10,José Álvarez,London,UK,Mechanical keyboard,4,129.00,pending,
+01961,2026-12-10,Niamh O'Brien,Madrid,ES,Desk lamp,3,42.50,pending,"Ring bell twice
+then call"
+01962,2026-12-10,Zoë Müller,Zürich,CH,"Notebook, A5",7,6.75,pending,"Late delivery, refunded shipping after a long conversation with the courier"
+01963,2026-12-10,Alan Turing,Dublin,IE,Mechanical keyboard,1,129.00,shipped,
+01964,2026-12-10,Zoë Müller,東京,JP,Espresso machine,7,349.00,returned,"Gift, please wrap"
+01965,2026-12-10,Grace Hopper,London,UK,"27"" monitor",3,289.99,shipped,
+01966,2026-12-11,Grace Hopper,Zürich,CH,Desk lamp,9,42.50,shipped,
+01967,2026-12-11,山田 太郎,Dublin,IE,Desk lamp,1,42.50,pending,
+01968,2026-12-11,山田 太郎,London,UK,Mechanical keyboard,7,129.00,returned,
+01969,2026-12-11,Zoë Müller,東京,JP,"USB-C cable, 2m",5,11.20,shipped,
+01970,2026-12-11,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",9,11.20,returned,
+01971,2026-12-11,山田 太郎,Dublin,IE,"USB-C cable, 2m",8,11.20,shipped,
+01972,2026-12-12,Niamh O'Brien,Madrid,ES,Desk lamp,5,42.50,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01973,2026-12-12,Niamh O'Brien,Madrid,ES,"Notebook, A5",2,6.75,pending,
+01974,2026-12-12,Katherine Johnson,Zürich,CH,"USB-C cable, 2m",8,11.20,returned,
+01975,2026-12-12,Ada Lovelace,London,UK,Desk lamp,7,42.50,returned,
+01976,2026-12-12,Ada Lovelace,東京,JP,Mechanical keyboard,5,129.00,returned,"Customer said ""leave with neighbour"""
+01977,2026-12-12,Ada Lovelace,東京,JP,"Notebook, A5",1,6.75,shipped,
+01978,2026-12-13,José Álvarez,London,UK,Mechanical keyboard,9,129.00,returned,"Late delivery, refunded shipping after a long conversation with the courier"
+01979,2026-12-13,Katherine Johnson,Madrid,ES,"27"" monitor",3,289.99,returned,"Ring bell twice
+then call"
+01980,2026-12-13,Ada Lovelace,Dublin,IE,Espresso machine,7,349.00,shipped,
+01981,2026-12-13,Ada Lovelace,London,UK,"27"" monitor",6,289.99,returned,
+01982,2026-12-13,Grace Hopper,London,UK,Espresso machine,5,349.00,pending,
+01983,2026-12-14,Grace Hopper,Madrid,ES,"Notebook, A5",8,6.75,pending,
+01984,2026-12-14,Zoë Müller,New York,US,"27"" monitor",5,289.99,returned,
+01985,2026-12-14,Grace Hopper,Dublin,IE,"USB-C cable, 2m",1,11.20,shipped,"Ring bell twice
+then call"
+01986,2026-12-14,Zoë Müller,Dublin,IE,Espresso machine,7,349.00,pending,
+01987,2026-12-14,山田 太郎,London,UK,Mechanical keyboard,6,129.00,returned,
+01988,2026-12-14,Zoë Müller,Zürich,CH,"27"" monitor",8,289.99,pending,
+01989,2026-12-15,山田 太郎,Madrid,ES,Mechanical keyboard,9,129.00,pending,"Ring bell twice
+then call"
+01990,2026-12-15,Alan Turing,Dublin,IE,"USB-C cable, 2m",7,11.20,returned,
+01991,2026-12-15,Alan Turing,Zürich,CH,Mechanical keyboard,7,129.00,pending,
+01992,2026-12-15,Zoë Müller,東京,JP,Espresso machine,4,349.00,returned,"Customer said ""leave with neighbour"""
+01993,2026-12-15,Grace Hopper,New York,US,Desk lamp,1,42.50,pending,
+01994,2026-12-15,山田 太郎,New York,US,Mechanical keyboard,6,129.00,shipped,"Late delivery, refunded shipping after a long conversation with the courier"
+01995,2026-12-16,山田 太郎,London,UK,"Notebook, A5",1,6.75,returned,"Ring bell twice
+then call"
+01996,2026-12-16,José Álvarez,Dublin,IE,"Notebook, A5",1,6.75,pending,
+01997,2026-12-16,Katherine Johnson,Zürich,CH,Mechanical keyboard,7,129.00,shipped,
+01998,2026-12-16,José Álvarez,Madrid,ES,"Notebook, A5",7,6.75,pending,
+01999,2026-12-16,Niamh O'Brien,東京,JP,"USB-C cable, 2m",7,11.20,shipped,
+02000,2026-12-17,Katherine Johnson,New York,US,Espresso machine,8,349.00,returned,"Ring bell twice
+then call"
