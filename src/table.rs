@@ -6,7 +6,7 @@ use std::io::Write;
 use std::ops::Range;
 use std::sync::Arc;
 
-use anyhow::Result;
+use anyhow::{Result, bail};
 use regex::bytes::Regex;
 
 use crate::format::{Format, split_ending};
@@ -14,6 +14,7 @@ use crate::source::Source;
 
 const SMALL_ROW_EDITS: usize = 8;
 const WRITE_FLUSH_THRESHOLD: usize = 64 * 1024;
+const MAX_REPLACED_CELLS: usize = 5_000_000;
 
 /// Identifies a row or column independently of where it is currently displayed.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -215,6 +216,7 @@ pub struct Table {
 }
 
 pub struct Row<'a> {
+    id: Id,
     fields: Vec<&'a [u8]>,
     edits: Option<&'a RowEdits>,
     format: Format,
@@ -465,6 +467,39 @@ impl Table {
         self.commit_with_data(layout, row, col, data);
     }
 
+    /// Replaces every match within the given cells as one change, returning how many cells changed.
+    pub fn replace(
+        &mut self,
+        rows: Range<usize>,
+        cols: Range<usize>,
+        regex: &regex::Regex,
+        replacement: &str,
+    ) -> Result<usize> {
+        let cols = &self.layout.cols[cols];
+        let mut cells = Vec::new();
+        for row in self.rows_in(rows) {
+            for &col in cols {
+                let text = row.text(col);
+                let replaced = regex.replace_all(&text, replacement);
+                if replaced == text {
+                    continue;
+                }
+                if cells.len() == MAX_REPLACED_CELLS {
+                    bail!("Too many matches to replace (over {MAX_REPLACED_CELLS} cells)");
+                }
+                cells.push((row.id, col, Some(replaced.into_owned())));
+            }
+        }
+        let count = cells.len();
+        if count > 0 {
+            self.commit(Change {
+                layout: None,
+                cells,
+            });
+        }
+        Ok(count)
+    }
+
     pub fn insert_rows(&mut self, at: usize, first_col: usize, data: Vec<Vec<String>>) {
         let run = Run {
             first: self.new_ids(data.len()),
@@ -625,6 +660,7 @@ impl Table {
             Vec::new()
         };
         Row {
+            id,
             fields,
             edits: self.edits.get(id),
             format,

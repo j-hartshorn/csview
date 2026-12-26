@@ -602,9 +602,20 @@ fn regex_may_match_quote(pattern: &str, quote: u8) -> bool {
     false
 }
 
+fn ignores_case(pattern: &str) -> bool {
+    !pattern.chars().any(char::is_uppercase)
+}
+
+/// Matches the same text as `compile`, for replacing rather than finding.
+pub fn compile_for_replace(pattern: &str) -> Result<regex::Regex> {
+    Ok(regex::RegexBuilder::new(pattern)
+        .case_insensitive(ignores_case(pattern))
+        .build()?)
+}
+
 /// Case-insensitive unless the pattern contains a capital.
 pub fn compile(pattern: &str) -> Result<Pattern> {
-    let ignore_case = !pattern.chars().any(char::is_uppercase);
+    let ignore_case = ignores_case(pattern);
 
     let (anchor_start, rest) = match pattern.strip_prefix('^') {
         Some(r) => (true, r),

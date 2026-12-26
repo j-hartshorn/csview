@@ -53,8 +53,11 @@ A few to start with:
 | `v` `jjl` `y` | Select a range and copy it as CSV |
 | `x` `p` | Paste what you copied as new rows (`X` for columns) |
 | `/zürich` `n` | Search by regex, then jump to the next match |
+| `X` `:s/kg$/g/` | Find and replace by regex in the selection (`%` first for the whole file) |
 | `]j` | Next blank cell down |
 | `u` / `U` | Undo / redo |
+
+In a replacement, `$1` inserts a capture group (`${1}` if a letter, digit or underscore follows), `$$` is a dollar sign, and `\/` is a slash.
 
 `csview --help` lists the keys too, along with flags for setting the delimiter, quote character and header.
 

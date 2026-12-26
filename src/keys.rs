@@ -33,6 +33,7 @@ pub const COMMANDS: Section = Section {
         (":wq", "save and close"),
         (":123", "go to row 123"),
         (":header", "toggle header row"),
+        (":s/a/b/", "replace in selection"),
         (":sql [query]", "editor, or run directly"),
     ],
 };
@@ -77,8 +78,7 @@ pub const ALL: &[Section] = &[
             ("y", "copy as CSV"),
             ("d", "delete, and copy"),
             ("p P", "paste after, before"),
-            ("x then p", "paste as new rows"),
-            ("X then p", "paste as new columns"),
+            ("x X then p", "paste as new rows, columns"),
             ("u U", "undo, redo"),
         ],
     },

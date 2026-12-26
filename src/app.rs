@@ -456,6 +456,9 @@ impl App {
     }
 
     fn run_command(&mut self, command: &str) -> Result<()> {
+        if let Some(args) = command.strip_prefix("s/") {
+            return self.replace(args);
+        }
         let (name, arg) = command.split_once(' ').unwrap_or((command, ""));
         let target = Some(arg.trim())
             .filter(|arg| !arg.is_empty())
@@ -480,6 +483,38 @@ impl App {
                 Err(_) => bail!("Unknown command: {name}"),
             },
         }
+        Ok(())
+    }
+
+    fn replace(&mut self, args: &str) -> Result<()> {
+        let parts = split_slashes(args);
+        let (pattern, replacement) = match parts.as_slice() {
+            [find, replace, end] if !find.is_empty() && end.is_empty() => (find, replace),
+            _ => bail!("Use :s/find/replace/"),
+        };
+        let regex = search::compile_for_replace(pattern)?;
+        if self.table.rows() == 0 {
+            bail!("Nothing to replace");
+        }
+        if !self.table.source().is_indexed() {
+            bail!("Still indexing, try again shortly");
+        }
+        if self.kind == Kind::Rows {
+            let Rect { from, to } = self.selection();
+            self.table.reveal_rows(from.row..to.row + 1);
+        }
+        let Rect { from, to } = self.selection();
+        let count = self.table.replace(
+            from.row..to.row + 1,
+            from.col..to.col + 1,
+            &regex,
+            replacement,
+        )?;
+        self.message = Some(match count {
+            0 => "No match in selection".into(),
+            1 => "Replaced in 1 cell".into(),
+            _ => format!("Replaced in {count} cells"),
+        });
         Ok(())
     }
 
@@ -788,6 +823,24 @@ impl App {
     }
 }
 
+/// Splits on `/`, with `\/` for a literal slash. Other escapes are left for the regex.
+fn split_slashes(text: &str) -> Vec<String> {
+    let mut parts = vec![String::new()];
+    let mut chars = text.chars();
+    while let Some(c) = chars.next() {
+        let part = parts.last_mut().expect("never empty");
+        match c {
+            '/' => parts.push(String::new()),
+            '\\' => match chars.next() {
+                Some('/') => part.push('/'),
+                next => part.extend([c].into_iter().chain(next)),
+            },
+            _ => part.push(c),
+        }
+    }
+    parts
+}
+
 fn to_csv(data: &[Vec<String>]) -> Result<String> {
     let est: usize = data
         .iter()
@@ -1016,6 +1069,60 @@ pub mod tests {
         assert_eq!(find("/NAME|name<ret>"), (0, 1, wrapped.into()));
         assert_eq!(find("jcedited<esc>gg/edited<ret>").2, wrapped);
         assert!(find("/(<ret>").2.contains("unclosed group"));
+    }
+
+    #[test]
+    fn replaces_within_the_selection() {
+        assert_eq!(after("a,b\nxx,x\n", ":s/x/y/<ret>"), "a,b\nyy,x\n");
+        assert_eq!(after("a,b\nx,x\nx,x\n", "X:s/x/y/<ret>"), "a,b\ny,x\ny,x\n");
+        assert_eq!(after("a,b\nx,x\nx,x\n", "vl:s/x/y/<ret>"), "a,b\ny,y\nx,x\n");
+        assert_eq!(after("x,b\nx,\"q\"\n", "%:s/x/y/<ret>"), "y,b\ny,\"q\"\n");
+        let ragged = format!("{}1,2,x\n", "a,b\n".repeat(150));
+        assert!(after(&ragged, "%:s/x/y/<ret>").ends_with("1,2,y\n"));
+    }
+
+    #[test]
+    fn replaces_by_regex() {
+        for (cell, command, expected) in [
+            ("2024-05", r"s/(\d+)-(\d+)/$2.$1/", "05.2024"),
+            ("Bob bob", "s/bob/al/", "al al"),
+            ("Bob bob", "s/Bob/al/", "al bob"),
+            ("1/2", r"s/\// \/ /", "1 / 2"),
+            (r"a\b", r"s/\\/-/", "a-b"),
+            ("new york", "s/new york/NY/", "NY"),
+            ("abc", "s/b//", "ac"),
+        ] {
+            let typed = format!(":{command}<ret>");
+            assert_eq!(after(&format!("h\n{cell}\n"), &typed), format!("h\n{expected}\n"), "{command}");
+        }
+    }
+
+    #[test]
+    fn replacing_is_one_undo_step() {
+        let mut app = app(ABC);
+        keys(&mut app, r"%:s/\d/n/<ret>");
+        assert_eq!(app.message.as_deref(), Some("Replaced in 6 cells"));
+        assert_eq!(output(&app.table), "a,b,c\nn,n,n\nn,n,n\n");
+        keys(&mut app, "u");
+        assert_eq!(output(&app.table), ABC);
+        assert!(!app.table.is_modified());
+    }
+
+    #[test]
+    fn rejected_replacements_change_nothing() {
+        for (command, message) in [
+            ("s/zzz/y/", "No match in selection"),
+            ("s/1/1/", "No match in selection"),
+            ("s/1/2", "Use :s/find/replace/"),
+            ("s//2/", "Use :s/find/replace/"),
+            ("s/1/2/g", "Use :s/find/replace/"),
+            ("s/(/2/", "unclosed group"),
+        ] {
+            let mut app = app(ABC);
+            keys(&mut app, &format!(":{command}<ret>"));
+            assert!(app.message.as_deref().unwrap().contains(message), "{command}");
+            assert!(!app.table.is_modified(), "{command}");
+        }
     }
 
     #[test]
