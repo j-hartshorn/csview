@@ -1,4 +1,5 @@
 pub mod app;
+pub mod editor;
 pub mod format;
 pub mod keys;
 pub mod query;
