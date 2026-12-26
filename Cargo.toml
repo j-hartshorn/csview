@@ -2,6 +2,10 @@
 name = "csview"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.90"
+description = "A fast, modal CSV viewer and editor for the terminal"
+license = "MIT"
+repository = "https://github.com/j-hartshorn/csview"
 
 [dependencies]
 anyhow = "1.0.105"
